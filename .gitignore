@@ -8,6 +8,5 @@ test-report.md
 *.log
 .wrangler
 art/raw/
-shots/
 docs/story/
 art/*.png
