@@ -270,7 +270,7 @@ VAR cucumber = false
 }
 お礼に、ぼくの好きな着メロを送るね。おふろで聞くと最高だよ。 # tone: sento # dex: akaname # en: As thanks, I'll send you my favourite ringtone. It's the best in the bath.
 あ、そうだ。今月のはじめに、灯ちゃんからメールが来たんだ。「お湯は、あたたかい？」って。 # en: Oh, right. At the start of this month I got a mail from Akari. "Is the water warm?"
-いつもは最後に顔文字があるのに、あの日はなかったんだよね。元気だといいな。 # en: She always puts a little text face at the end, but that day there wasn't one. I hope she's okay.
+でも、いつもの灯ちゃんのメールと、ちょっと感じが違ったんだよね。元気だといいな。 # en: But it felt a bit different from her usual mails. I hope she's okay.
 -> DONE
 
 === unknown ===
