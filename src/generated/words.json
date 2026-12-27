@@ -1,0 +1,4756 @@
+{
+  "entries": {
+    "1000420": {
+      "word": "あの",
+      "reading": "あの",
+      "meaning": "that; those; the",
+      "example": ["あの家はよさそうね。", "That house looks nice.", "212103"]
+    },
+    "1000450": {
+      "word": "あの方",
+      "reading": "あのかた",
+      "meaning": "that gentleman; that lady; he",
+      "example": ["あの方は私たちの先生です。", "She's our teacher.", "230460"]
+    },
+    "1000580": {
+      "word": "あれ",
+      "reading": "あれ",
+      "meaning": "that; that thing",
+      "example": ["あれがこの町の大通りだ。", "That is the main street of this city.", "229770"]
+    },
+    "1001640": {
+      "word": "おかげ",
+      "reading": "おかげ",
+      "meaning": "grace (of God); benevolence (of Buddha); blessing",
+      "example": [
+        "私が今日あるのは両親のおかげである。",
+        "I owe what I am to my parents.",
+        "167729"
+      ]
+    },
+    "1001770": {
+      "word": "お客様",
+      "reading": "おきゃくさま",
+      "meaning": "guest; visitor",
+      "example": ["お客様がお着きになった。", "Our guests have arrived.", "227318"]
+    },
+    "1002420": {
+      "word": "お知らせ",
+      "reading": "おしらせ",
+      "meaning": "notice; notification",
+      "example": ["状況をお知らせください。", "Please let me know the status.", "146018"]
+    },
+    "1002510": {
+      "word": "お湯",
+      "reading": "おゆ",
+      "meaning": "hot water",
+      "example": ["お湯を全部使わないで。", "Don't use all the hot water.", "226793"]
+    },
+    "1003430": {
+      "word": "きっと",
+      "reading": "きっと",
+      "meaning": "surely; undoubtedly; almost certainly",
+      "example": ["彼はきっと来る。", "He is certain to come.", "113998"]
+    },
+    "1004540": {
+      "word": "ことがある",
+      "reading": "ことがある",
+      "meaning": "(for something) to have occurred; to have done (something)",
+      "example": ["私は彼に会ったことがある。", "I have met him before.", "154184"]
+    },
+    "1005900": {
+      "word": "じゃあ",
+      "reading": "じゃ",
+      "meaning": "then; well; so",
+      "example": ["じゃ、諦めるんだね？", "So you give up, right?", "215914"]
+    },
+    "1006110": {
+      "word": "すっかり",
+      "reading": "すっかり",
+      "meaning": "all; completely; totally",
+      "example": ["すっかり忘れたよ。", "I've clean forgotten.", "214667"]
+    },
+    "1006380": {
+      "word": "ずっと",
+      "reading": "ずっと",
+      "meaning": "continuously; the whole time; all the way",
+      "example": ["この一週間ずっとよい天気です。", "It has been fine for a week.", "222952"]
+    },
+    "1006610": {
+      "word": "そう",
+      "reading": "そう",
+      "meaning": "appearing that; seeming that; looking like",
+      "example": ["彼は若そうだ。", "He looks young.", "104533"]
+    },
+    "1006650": {
+      "word": "そうだ",
+      "reading": "そうだ",
+      "meaning": "that is so; that is right; it looks to me",
+      "example": ["そう言えばそうだ。", "Now that you say it, I think you're right.", "213799"]
+    },
+    "1006730": {
+      "word": "そして",
+      "reading": "そして",
+      "meaning": "and; and then; thus",
+      "example": [
+        "私は京都と、そして奈良にも訪れる計画を立てている。",
+        "I am planning to visit Kyoto, and Nara as well.",
+        "157634"
+      ]
+    },
+    "1006830": {
+      "word": "その",
+      "reading": "その",
+      "meaning": "that; the",
+      "example": ["その鍵をいじるな！", "Don't play with that key!", "210924"]
+    },
+    "1006970": {
+      "word": "それ",
+      "reading": "それ",
+      "meaning": "that; it",
+      "example": ["それに触るな。", "Don't touch it.", "205634"]
+    },
+    "1007000": {
+      "word": "それで",
+      "reading": "それで",
+      "meaning": "so; therefore; and",
+      "example": ["それで彼女はどうなりましたか。", "Well, what happened to her?", "205720"]
+    },
+    "1007130": {
+      "word": "そんな",
+      "reading": "そんな",
+      "meaning": "such; that sort of; that kind of",
+      "example": ["そんな本読むな。", "Do not read such a book.", "204028"]
+    },
+    "1008450": {
+      "word": "では",
+      "reading": "では",
+      "meaning": "then; well; so",
+      "example": ["では始めましょう。", "Then let us begin.", "202136"]
+    },
+    "1008460": {
+      "word": "でも",
+      "reading": "でも",
+      "meaning": "but; however; though",
+      "example": ["でも高いよ。", "It's expensive though.", "202087"]
+    },
+    "1008910": {
+      "word": "どう",
+      "reading": "どう",
+      "meaning": "how; in what way; how about",
+      "example": [
+        "あなたはあの車をどう処理したのですか？",
+        "What did you do with that car?",
+        "232868"
+      ]
+    },
+    "1009470": {
+      "word": "ならば",
+      "reading": "なら",
+      "meaning": "if; in case; if it is the case that",
+      "example": [
+        "お金がいるなら貸してあげましょう。",
+        "If you want any money, I will lend you some.",
+        "227290"
+      ]
+    },
+    "1010080": {
+      "word": "はい",
+      "reading": "はい",
+      "meaning": "yes; that is correct",
+      "example": [
+        "「もしもし、ブラウンさんですか」「はい、そうです」",
+        "\"Hello, is this Mrs. Brown?\" \"Yes, this is Mrs. Brown.\"",
+        "236422"
+      ]
+    },
+    "1010830": {
+      "word": "ピカピカ",
+      "reading": "ピカピカ",
+      "meaning": "with a glitter; with a sparkle",
+      "example": ["床がピカピカに光っていた。", "The floor had a good shine.", "146486"]
+    },
+    "1012050": {
+      "word": "まあ",
+      "reading": "まあ",
+      "meaning": "just (e.g. \"just wait here\"); come now; now, now",
+      "example": ["まあ落ち着け。", "OK, calm down.", "3506570"]
+    },
+    "1012480": {
+      "word": "もう",
+      "reading": "もう",
+      "meaning": "already; yet; by now",
+      "example": ["彼はもう帰宅しました。", "He has already gone home.", "110604"]
+    },
+    "1012980": {
+      "word": "やる",
+      "reading": "やる",
+      "meaning": "to do; to undertake; to perform",
+      "example": ["ああ、君がやったんだね。", "Aha, you did it, didn't you?", "234748"]
+    },
+    "1123730": {
+      "word": "ボイラー",
+      "reading": "ボイラー",
+      "meaning": "boiler",
+      "example": ["ボイラは湯あかがびっしりついた。", "The boiler was heavily scaled.", "76444"]
+    },
+    "1132620": {
+      "word": "メール",
+      "reading": "メール",
+      "meaning": "email",
+      "example": [
+        "電話には出なかったからメールしておきました。",
+        "He didn't answer the phone, so I left him an email.",
+        "449040"
+      ]
+    },
+    "1133830": {
+      "word": "メモ",
+      "reading": "メモ",
+      "meaning": "note; memo; memorandum",
+      "example": ["彼は私にメモをそっと渡した。", "He slipped me a note.", "106142"]
+    },
+    "1154840": { "word": "案山子", "reading": "かかし", "meaning": "scarecrow" },
+    "1155090": {
+      "word": "以外",
+      "reading": "いがい",
+      "meaning": "excluding; except (for); apart from",
+      "example": ["ジム以外全員が来た。", "All but Jim came.", "215921"]
+    },
+    "1156800": {
+      "word": "意味",
+      "reading": "いみ",
+      "meaning": "meaning; significance; sense",
+      "example": ["この文の意味は曖昧だ。", "The meaning of this sentence is ambiguous.", "76725"]
+    },
+    "1157170": {
+      "word": "する",
+      "reading": "する",
+      "meaning": "to do; to carry out; to perform",
+      "example": ["日曜日には洗濯をする。", "I do the laundry on Sundays.", "122161"]
+    },
+    "1158880": {
+      "word": "違う",
+      "reading": "ちがう",
+      "meaning": "to differ (from); to be different; to be distinct",
+      "example": ["野球はクリケットとは違うよ。", "Baseball is different from cricket.", "79645"]
+    },
+    "1160820": {
+      "word": "一つ",
+      "reading": "ひとつ",
+      "meaning": "one",
+      "example": ["卵を一つ茹でてよ。", "Boil one egg.", "78479"]
+    },
+    "1166600": {
+      "word": "一本",
+      "reading": "いっぽん",
+      "meaning": "one long cylindrical thing; one film, TV show, etc.; one goal, home run, etc.",
+      "example": [
+        "「もう一本くれ」と彼が言った。",
+        "\"Give me a fresh bottle,\" he said.",
+        "236427"
+      ]
+    },
+    "1171900": {
+      "word": "雨",
+      "reading": "あめ",
+      "meaning": "rain",
+      "example": ["雨のために彼らは気力をそがれた。", "The rain dampened their spirits.", "189587"]
+    },
+    "1173470": {
+      "word": "営業中",
+      "reading": "えいぎょうちゅう",
+      "meaning": "open (for business)"
+    },
+    "1184140": {
+      "word": "下",
+      "reading": "した",
+      "meaning": "below; down; under",
+      "example": [
+        "「ところでよ、そのおめーのお父さんはどこにいんのさ？」「横転したトラックの下なんよ」",
+        "\"By the way, where's your old man?\" \"Under that over-turned truck.\"",
+        "236489"
+      ]
+    },
+    "1188410": {
+      "word": "何と",
+      "reading": "なんと",
+      "meaning": "what; how",
+      "example": [
+        "英語でこの昆虫を何といいますか。",
+        "What do you call this insect in English?",
+        "189231"
+      ]
+    },
+    "1188890": {
+      "word": "いつも",
+      "reading": "いつも",
+      "meaning": "always; all the time; at all times",
+      "example": ["私はいつも早く起きる。", "I always get up early.", "161369"]
+    },
+    "1189370": {
+      "word": "どなた",
+      "reading": "どなた",
+      "meaning": "who",
+      "example": ["担当の方はどなたですか。", "Who is the person in charge?", "127419"]
+    },
+    "1191730": {
+      "word": "家",
+      "reading": "いえ",
+      "meaning": "house; residence; dwelling",
+      "example": ["木立の間に家が見える。", "I see a house among the trees.", "80048"]
+    },
+    "1193540": {
+      "word": "河童",
+      "reading": "かっぱ",
+      "meaning": "kappa; mythical water-dwelling creature"
+    },
+    "1194500": {
+      "word": "花",
+      "reading": "はな",
+      "meaning": "flower; blossom; bloom",
+      "example": [
+        "私たちは梅の花で有名な水戸公園を見に行った。",
+        "We visited Mito Park, which is famous for its plum blossoms.",
+        "165351"
+      ]
+    },
+    "1194580": {
+      "word": "花火",
+      "reading": "はなび",
+      "meaning": "fireworks",
+      "example": ["すごい花火だ！", "These fireworks are spectacular!", "214724"]
+    },
+    "1198180": {
+      "word": "会う",
+      "reading": "あう",
+      "meaning": "to meet; to encounter; to see",
+      "example": [
+        "彼は街を歩いていて、古い友達に会った。",
+        "While walking down a street, he ran into an old friend of his.",
+        "108921"
+      ]
+    },
+    "1202150": {
+      "word": "みんな",
+      "reading": "みな",
+      "meaning": "everyone; everybody; all",
+      "example": ["彼女はみんなに愛されている。", "She is loved by everybody.", "91423"]
+    },
+    "1203250": {
+      "word": "外",
+      "reading": "そと",
+      "meaning": "outside; exterior",
+      "example": ["家の外で待っていてください。", "Please wait outside of the house.", "187048"]
+    },
+    "1206050": {
+      "word": "覚える",
+      "reading": "おぼえる",
+      "meaning": "to memorize; to memorise; to commit to memory",
+      "example": [
+        "彼は１日に英単語を１０語覚えた。",
+        "He memorized ten English words a day.",
+        "115223"
+      ]
+    },
+    "1209650": {
+      "word": "乾く",
+      "reading": "かわく",
+      "meaning": "to get dry",
+      "example": ["ペンキはまだかわいてない。", "The paint hasn't dried yet.", "196639"]
+    },
+    "1212250": {
+      "word": "感じ",
+      "reading": "かんじ",
+      "meaning": "feeling; sense; impression",
+      "example": ["その部屋は居心地の良い感じがした。", "The room had a nice cozy feel.", "206959"]
+    },
+    "1213170": {
+      "word": "漢字",
+      "reading": "かんじ",
+      "meaning": "kanji; Chinese character",
+      "example": [
+        "漢字を書くときは点やはらいに気をつけて、なるべく早くていねいに書きましょう。",
+        "When drawing kanji be careful of dots and sweeps, write as carefully and quickly as possible.",
+        "76263"
+      ]
+    },
+    "1213770": {
+      "word": "看る",
+      "reading": "みる",
+      "meaning": "to look after (often medically); to take care of",
+      "example": [
+        "病気のお母さんを看てあげなさい。",
+        "You should take care of your sick mother.",
+        "10616288"
+      ]
+    },
+    "1213990": {
+      "word": "看板",
+      "reading": "かんばん",
+      "meaning": "signboard; sign; billboard",
+      "example": [
+        "日光で看板の文字があせた。",
+        "The sun had faded the lettering on the sign.",
+        "122883"
+      ]
+    },
+    "1217730": {
+      "word": "顔",
+      "reading": "かお",
+      "meaning": "face; visage; looks",
+      "example": ["私は毎朝顔を洗います。", "I wash my face every morning.", "152712"]
+    },
+    "1218760": {
+      "word": "喜ぶ",
+      "reading": "よろこぶ",
+      "meaning": "to be delighted; to be glad; to be pleased",
+      "example": ["彼は母親の到着を喜んだ。", "He rejoiced at his mother's arrival.", "100063"]
+    },
+    "1221750": {
+      "word": "気のせい",
+      "reading": "きのせい",
+      "meaning": "(just) one's imagination",
+      "example": ["気のせいだよ。", "It's just your imagination.", "183261"]
+    },
+    "1223615": {
+      "word": "あなた",
+      "reading": "あなた",
+      "meaning": "you",
+      "example": ["あなた次第です。", "It's up to you.", "231410"]
+    },
+    "1226200": { "word": "すくう", "reading": "すくう", "meaning": "to scoop; to ladle out" },
+    "1227700": {
+      "word": "休業",
+      "reading": "きゅうぎょう",
+      "meaning": "suspension of business; temporary closure (of a store, school, etc.); shutdown",
+      "example": ["その店は月曜日には休業です。", "The store is closed Mondays.", "207628"]
+    },
+    "1230380": {
+      "word": "旧",
+      "reading": "きゅう",
+      "meaning": "old; former; ex-",
+      "example": [
+        "新トンネルは旧トンネルの２倍の長さだ。",
+        "The new tunnel is twice as long as the old one.",
+        "145302"
+      ]
+    },
+    "1231690": {
+      "word": "去年",
+      "reading": "きょねん",
+      "meaning": "last year",
+      "example": ["ビルは去年の秋に私に会いに来た。", "Bill came to see me last autumn.", "197333"]
+    },
+    "1236900": {
+      "word": "教える",
+      "reading": "おしえる",
+      "meaning": "to teach; to instruct",
+      "example": [
+        "ジョーンズ先生が私たちに英会話を教えてくれます。",
+        "Mr Jones teaches us English conversation.",
+        "215583"
+      ]
+    },
+    "1237410": {
+      "word": "橋",
+      "reading": "はし",
+      "meaning": "bridge",
+      "example": ["あの橋は大変美しい。", "That bridge is very beautiful.", "231083"]
+    },
+    "1244470": {
+      "word": "苦手",
+      "reading": "にがて",
+      "meaning": "poor (at); weak (in); not very good (at)",
+      "example": ["彼は英語が苦手だ。", "He is weak in English.", "109745"]
+    },
+    "1250220": {
+      "word": "形",
+      "reading": "かたち",
+      "meaning": "(physical) form; shape; figure",
+      "example": [
+        "物質は温度によって形を変える。",
+        "Matter changes its form according to temperature.",
+        "83744"
+      ]
+    },
+    "1250690": {
+      "word": "携帯電話",
+      "reading": "けいたいでんわ",
+      "meaning": "mobile phone; cell phone",
+      "example": [
+        "この型の携帯電話はよく売れています。",
+        "This type of mobile phone sells well.",
+        "222237"
+      ]
+    },
+    "1252390": {
+      "word": "警察",
+      "reading": "けいさつ",
+      "meaning": "police",
+      "example": ["その場合には警察を呼びなさい。", "In that case, call the police.", "208946"]
+    },
+    "1259140": {
+      "word": "見える",
+      "reading": "みえる",
+      "meaning": "to be seen; to be visible; to be in sight",
+      "example": ["あの小さな家が見えますか？", "Can you see that small house?", "232866"]
+    },
+    "1259290": {
+      "word": "見る",
+      "reading": "みる",
+      "meaning": "to see; to look; to watch",
+      "example": ["テレビみようよ。", "Let's watch TV.", "201975"]
+    },
+    "1260500": {
+      "word": "鍵をかける",
+      "reading": "かぎをかける",
+      "meaning": "to lock (a door, etc.); to lock up",
+      "example": ["ドアに鍵をかけてくださいませんか。", "Would you please lock the door?", "201877"]
+    },
+    "1260720": {
+      "word": "元気",
+      "reading": "げんき",
+      "meaning": "lively; full of spirit; energetic",
+      "example": ["僕は今日は元気がない。", "I have no energy today.", "81893"]
+    },
+    "1265070": {
+      "word": "古い",
+      "reading": "ふるい",
+      "meaning": "old; aged; ancient",
+      "example": [
+        "湖畔の古い教会はとても美しい。",
+        "The old church by the lake is very beautiful.",
+        "174499"
+      ]
+    },
+    "1266440": {
+      "word": "呼ぶ",
+      "reading": "よぶ",
+      "meaning": "to call out (to); to call; to invoke",
+      "example": ["彼は助けを呼んだ。", "He called for help.", "104239"]
+    },
+    "1268990": {
+      "word": "午後",
+      "reading": "ごご",
+      "meaning": "afternoon; p.m.",
+      "example": ["その急行は午後六時三十分着だ。", "The express arrives at 6:30 p.m.", "211448"]
+    },
+    "1270660": {
+      "word": "ご迷惑",
+      "reading": "ごめいわく",
+      "meaning": "trouble; bother; annoyance",
+      "example": [
+        "皆様にご迷惑をおかけしております。",
+        "Excuse us for the inconvenience.",
+        "184955"
+      ]
+    },
+    "1270810": {
+      "word": "お礼",
+      "reading": "おれい",
+      "meaning": "thanks; gratitude",
+      "example": [
+        "息子に成り代わってお礼を申し上げます。",
+        "I thank you on behalf of my son.",
+        "140082"
+      ]
+    },
+    "1272820": {
+      "word": "光る",
+      "reading": "ひかる",
+      "meaning": "to shine; to glitter; to be bright",
+      "example": ["星が空に光っています。", "The stars are shining in the sky.", "143046"]
+    },
+    "1273170": { "word": "公", "reading": "おおやけ", "meaning": "official; governmental; formal" },
+    "1273810": {
+      "word": "公示",
+      "reading": "こうじ",
+      "meaning": "public announcement; official notice; edict"
+    },
+    "1277140": {
+      "word": "向こう",
+      "reading": "むこう",
+      "meaning": "opposite side; other side",
+      "example": [
+        "彼女は背が低すぎて塀の向こうがみえなかった。",
+        "She was too short to see over the fence.",
+        "87561"
+      ]
+    },
+    "1277150": {
+      "word": "向こう岸",
+      "reading": "むこうぎし",
+      "meaning": "opposite bank; farther shore",
+      "example": [
+        "この事があったのは、ヨルダンの向こう岸のベタニヤであって、ヨハネはそこで、バプテスマを授けていた。",
+        "This all happened at Bethany on the other side of Jordan, where John was baptizing.",
+        "221690"
+      ]
+    },
+    "1277420": {
+      "word": "垢",
+      "reading": "あか",
+      "meaning": "dirt; filth; grime",
+      "example": [
+        "いつもあかだらけで、食事も満足に与えられていない様子でした。",
+        "He was always filthy and looked like he wasn't given enough food.",
+        "76864"
+      ]
+    },
+    "1277450": {
+      "word": "好き",
+      "reading": "すき",
+      "meaning": "liking; being fond of; to one's liking",
+      "example": ["私は猫が好きだ。", "I like cats.", "154664"]
+    },
+    "1278130": {
+      "word": "工事",
+      "reading": "こうじ",
+      "meaning": "construction work",
+      "example": [
+        "工事は着々と完成に近づいている。",
+        "The construction work is steadily nearing completion.",
+        "173738"
+      ]
+    },
+    "1279890": {
+      "word": "江戸時代",
+      "reading": "えどじだい",
+      "meaning": "Edo period (1603-1868)",
+      "example": [
+        "この習慣は江戸時代に始まった。",
+        "This custom began in the Edo Period.",
+        "221253"
+      ]
+    },
+    "1280310": {
+      "word": "甲羅",
+      "reading": "こうら",
+      "meaning": "shell (of a crab, tortoise, etc.); carapace; plastron"
+    },
+    "1281020": {
+      "word": "考える",
+      "reading": "かんがえる",
+      "meaning": "to think (about, of); to think over; to ponder",
+      "example": ["彼女は２、３分考えた。", "She thought for a few minutes.", "93590"]
+    },
+    "1288810": {
+      "word": "ここ",
+      "reading": "ここ",
+      "meaning": "here; this place",
+      "example": ["昔ここに橋があった。", "There used to be a bridge here.", "142439"]
+    },
+    "1288850": {
+      "word": "今",
+      "reading": "いま",
+      "meaning": "now; the present time; just now",
+      "example": [
+        "今のアナウンスは何だったのですか。",
+        "What did the announcement just say?",
+        "172752"
+      ]
+    },
+    "1289100": {
+      "word": "今月",
+      "reading": "こんげつ",
+      "meaning": "this month",
+      "example": ["今月の売り上げはよくない。", "Sales have been off this month.", "172460"]
+    },
+    "1289590": {
+      "word": "困る",
+      "reading": "こまる",
+      "meaning": "to be troubled; to have difficulty; to be in a fix",
+      "example": ["彼は返事に困った。", "He was at a loss for an answer.", "100128"]
+    },
+    "1292390": {
+      "word": "再会",
+      "reading": "さいかい",
+      "meaning": "meeting again; reunion",
+      "example": [
+        "私たちは全く偶然に再会した。",
+        "We met each other again completely by accident.",
+        "165515"
+      ]
+    },
+    "1292400": {
+      "word": "再開",
+      "reading": "さいかい",
+      "meaning": "reopening; resumption; restarting",
+      "example": ["学校は九月に再開される。", "School reopens in September.", "184399"]
+    },
+    "1293810": {
+      "word": "最後",
+      "reading": "さいご",
+      "meaning": "end; conclusion",
+      "example": [
+        "大丈夫、誠実でいれば最後には報われるよ。",
+        "I can assure you that honesty pays in the long run.",
+        "137498"
+      ]
+    },
+    "1293850": {
+      "word": "最高",
+      "reading": "さいこう",
+      "meaning": "best; supreme; wonderful",
+      "example": ["最高の気分だ。", "I feel on top of the world.", "170540"]
+    },
+    "1295060": {
+      "word": "すみません",
+      "reading": "すみません",
+      "meaning": "excuse me; pardon me; I'm sorry",
+      "example": ["遅刻してすみません。", "Excuse me for being late.", "126671"]
+    },
+    "1296400": {
+      "word": "ある",
+      "reading": "ある",
+      "meaning": "to be; to exist; to live",
+      "example": ["港には、たくさんの船がある。", "There are many ships in the harbor.", "173529"]
+    },
+    "1298790": {
+      "word": "撮る",
+      "reading": "とる",
+      "meaning": "to take (a photograph)",
+      "example": ["これは私の妹を撮った写真です。", "This is a picture of my sister.", "218296"]
+    },
+    "1299680": {
+      "word": "皿",
+      "reading": "さら",
+      "meaning": "plate; dish; platter",
+      "example": [
+        "あなたが皿を洗っている間に、私は床を掃除します。",
+        "I'll sweep the floor while you wash the dishes.",
+        "234061"
+      ]
+    },
+    "1299685": {
+      "word": "お皿",
+      "reading": "おさら",
+      "meaning": "plate; dish",
+      "example": ["給仕は新しいお皿を持ってきた。", "The waiter brought a new plate.", "182363"]
+    },
+    "1300250": {
+      "word": "三月",
+      "reading": "さんがつ",
+      "meaning": "March",
+      "example": ["３月になると多くの花が咲く。", "In March, many flowers come out.", "235330"]
+    },
+    "1301330": {
+      "word": "三日",
+      "reading": "みっか",
+      "meaning": "3rd day of the month",
+      "example": ["１０月３日です。", "It's the third of October.", "236068"]
+    },
+    "1304510": {
+      "word": "残る",
+      "reading": "のこる",
+      "meaning": "to remain; to be left; to stay",
+      "example": ["もう３ページ残っている。", "I have three more pages to go.", "194523"]
+    },
+    "1307040": {
+      "word": "四つ",
+      "reading": "よっつ",
+      "meaning": "four; 4",
+      "example": ["正方形には四つの辺がある。", "A square has four sides.", "142870"]
+    },
+    "1307180": {
+      "word": "四月",
+      "reading": "しがつ",
+      "meaning": "April",
+      "example": ["１学期は４月から始まる。", "The first term starts in April.", "235811"]
+    },
+    "1307320": {
+      "word": "四日",
+      "reading": "よっか",
+      "meaning": "4th day of the month",
+      "example": [
+        "７月４日はアメリカでは記念すべき日だ。",
+        "July 4th is a red-letter day in America.",
+        "234999"
+      ]
+    },
+    "1310620": {
+      "word": "止まる",
+      "reading": "とまる",
+      "meaning": "to stop (moving); to come to a stop",
+      "example": ["車は滑らかに止まった。", "The car came to a smooth stop.", "149000"]
+    },
+    "1310670": {
+      "word": "止める",
+      "reading": "とめる",
+      "meaning": "to stop; to turn off",
+      "example": [
+        "ラジオをとめてくれないかなぁ。",
+        "I wish they would turn off the radio.",
+        "231238"
+      ]
+    },
+    "1310680": {
+      "word": "やめる",
+      "reading": "やめる",
+      "meaning": "to stop (an activity); to cease; to discontinue",
+      "example": ["彼は話をやめた。", "He stopped talking.", "98847"]
+    },
+    "1311530": {
+      "word": "紙",
+      "reading": "かみ",
+      "meaning": "paper",
+      "example": ["紙は木から作られる。", "Paper is made from wood.", "151205"]
+    },
+    "1313580": {
+      "word": "こと",
+      "reading": "こと",
+      "meaning": "thing; matter",
+      "example": ["ささいな事だ。", "It is a trivial matter.", "216836"]
+    },
+    "1315130": {
+      "word": "字",
+      "reading": "じ",
+      "meaning": "character (esp. kanji); letter; written text",
+      "example": ["君は字がうまいね。", "You write very neatly, don't you?", "177217"]
+    },
+    "1315720": {
+      "word": "持つ",
+      "reading": "もつ",
+      "meaning": "to hold (in one's hand); to take; to carry",
+      "example": ["花瓶は両手で持ちなさい。", "Hold the vase in both hands.", "186559"]
+    },
+    "1315920": {
+      "word": "時間",
+      "reading": "じかん",
+      "meaning": "time",
+      "example": [
+        "いつだって読書の時間は見つけられる。",
+        "We can always find time for reading.",
+        "228889"
+      ]
+    },
+    "1316380": {
+      "word": "次",
+      "reading": "つぎ",
+      "meaning": "next; following; subsequent",
+      "example": [
+        "この次来るときは、花を持ってきてあげよう。",
+        "Next time I come, I'll bring you some flowers.",
+        "221566"
+      ]
+    },
+    "1320230": {
+      "word": "失礼",
+      "reading": "しつれい",
+      "meaning": "discourtesy; impoliteness",
+      "example": ["人を指すのは失礼です。", "It is rude to point at people.", "144395"]
+    },
+    "1320830": {
+      "word": "実は",
+      "reading": "じつは",
+      "meaning": "as a matter of fact; by the way; to tell you the truth",
+      "example": ["実はお願いがあるのです。", "Actually, I have a favor to ask of you.", "149476"]
+    },
+    "1321900": {
+      "word": "写真",
+      "reading": "しゃしん",
+      "meaning": "photograph; photo; picture",
+      "example": [
+        "あなたに何枚かの写真を見せましょう。",
+        "I will show you some pictures.",
+        "233720"
+      ]
+    },
+    "1322990": {
+      "word": "者",
+      "reading": "もの",
+      "meaning": "person",
+      "example": ["じっくり彼に耳を貸す者はいない。", "No one stops to listen to him.", "216160"]
+    },
+    "1327190": {
+      "word": "手",
+      "reading": "て",
+      "meaning": "hand; arm",
+      "example": [
+        "こちらに来るように手で合図した。",
+        "I made motions at him to come here with my hand.",
+        "224173"
+      ]
+    },
+    "1329000": {
+      "word": "趣味",
+      "reading": "しゅみ",
+      "meaning": "hobby; pastime",
+      "example": [
+        "私の趣味は、魚釣りとテレビを見る事です。",
+        "My hobbies are fishing and watching television.",
+        "182069"
+      ]
+    },
+    "1332400": {
+      "word": "修理",
+      "reading": "しゅうり",
+      "meaning": "repair; mending; fixing",
+      "example": ["私は時計を修理に出した。", "I put my watch in for repair.", "156401"]
+    },
+    "1332570": {
+      "word": "拾う",
+      "reading": "ひろう",
+      "meaning": "to pick up; to gather",
+      "example": ["床からペンを拾って下さい。", "Please pick up the pen from the floor.", "146484"]
+    },
+    "1332950": {
+      "word": "終点",
+      "reading": "しゅうてん",
+      "meaning": "terminus; last stop (e.g. train)",
+      "example": ["この線の終点はどこですか。", "Where is the end of this line?", "220781"]
+    },
+    "1333070": {
+      "word": "習う",
+      "reading": "ならう",
+      "meaning": "to take lessons in; to be taught; to learn (from a teacher)",
+      "example": ["お花を習っています。", "I take lessons in flower arrangement.", "227391"]
+    },
+    "1333560": {
+      "word": "集める",
+      "reading": "あつめる",
+      "meaning": "to gather; to collect; to assemble",
+      "example": ["趣味は切手を集めることです。", "My hobby is collecting stamps.", "163365"]
+    },
+    "1334040": {
+      "word": "住む",
+      "reading": "すむ",
+      "meaning": "to live (of humans); to reside; to inhabit",
+      "example": ["彼は両親と住んでいる。", "He lives with his parents.", "98984"]
+    },
+    "1338240": {
+      "word": "出る",
+      "reading": "でる",
+      "meaning": "to leave; to exit; to go out",
+      "example": [
+        "女性が働きに出る事はごく普通のことだ。",
+        "It is quite common for women to go out to work.",
+        "147271"
+      ]
+    },
+    "1340450": {
+      "word": "できる",
+      "reading": "できる",
+      "meaning": "to be able to do; to be possible; to be permitted (to do)",
+      "example": ["どこに駐車できますか。", "Where can I park?", "200917"]
+    },
+    "1342550": {
+      "word": "初めて",
+      "reading": "はじめて",
+      "meaning": "for the first time",
+      "example": ["私は３年前に初めて彼に会った。", "I first met him three years ago.", "161946"]
+    },
+    "1343110": {
+      "word": "ところで",
+      "reading": "ところで",
+      "meaning": "by the way; incidentally; well",
+      "example": ["ところで、何歳ですか。", "By the way, how old are you?", "200860"]
+    },
+    "1343950": {
+      "word": "書く",
+      "reading": "かく",
+      "meaning": "to write; to compose; to pen",
+      "example": [
+        "トムはエントリーシートを書いている。",
+        "Tom is filling out a job application form.",
+        "2903639"
+      ]
+    },
+    "1348870": {
+      "word": "少し",
+      "reading": "すこし",
+      "meaning": "a little; a bit; a small amount",
+      "example": ["彼女は時折ワインを少し飲む。", "She drinks a little wine at times.", "92002"]
+    },
+    "1350040": {
+      "word": "消える",
+      "reading": "きえる",
+      "meaning": "to disappear; to vanish; to go out of sight",
+      "example": ["列車が視界から消えた。", "The train disappeared from view.", "77572"]
+    },
+    "1350880": {
+      "word": "照れる",
+      "reading": "てれる",
+      "meaning": "to be shy; to be bashful; to feel awkward",
+      "example": [
+        "彼女はうふふと照れながらコンドームを差し出した。",
+        "Giggling with embarrassment, she held out the condom.",
+        "75755"
+      ]
+    },
+    "1351360": {
+      "word": "笑う",
+      "reading": "わらう",
+      "meaning": "to laugh",
+      "example": ["学童たちはどっと笑った。", "The pupils burst out laughing.", "184190"]
+    },
+    "1351600": {
+      "word": "証拠",
+      "reading": "しょうこ",
+      "meaning": "evidence; proof",
+      "example": ["この証拠は彼にとって不利だった。", "This evidence was against him.", "221114"]
+    },
+    "1355540": {
+      "word": "冗談",
+      "reading": "じょうだん",
+      "meaning": "joke; jest; funny story",
+      "example": ["冗談はもうたくさんだ。", "No more of your jokes, please.", "146106"]
+    },
+    "1360930": {
+      "word": "心配",
+      "reading": "しんぱい",
+      "meaning": "worry; concern; anxiety",
+      "example": ["彼の健康が心配だ。", "I am concerned about his health.", "117682"]
+    },
+    "1362640": {
+      "word": "深い",
+      "reading": "ふかい",
+      "meaning": "deep (hole, forest, snow, etc.)",
+      "example": [
+        "どんな事情があってもその深い川で泳いではいけません。",
+        "Under no circumstances must you swim in the deep river!",
+        "199424"
+      ]
+    },
+    "1362970": {
+      "word": "申し遅れる",
+      "reading": "もうしおくれる",
+      "meaning": "to be slow in saying"
+    },
+    "1363190": {
+      "word": "真っ暗",
+      "reading": "まっくら",
+      "meaning": "pitch-dark; pitch-black; completely dark",
+      "example": ["外は真っ暗だった。", "It was pitch black outside.", "184864"]
+    },
+    "1366770": {
+      "word": "人間",
+      "reading": "にんげん",
+      "meaning": "human being; human; person",
+      "example": [
+        "どんなに財産があっても、貪欲な人間は満足できない。世界中の財宝を集めても幸福にはなれない。",
+        "No amount of wealth can satisfy a covetous man. All the treasure in the world won't make him happy.",
+        "199527"
+      ]
+    },
+    "1367120": {
+      "word": "人形",
+      "reading": "にんぎょう",
+      "meaning": "doll; puppet; marionette",
+      "example": [
+        "メアリーは私にアメリカの人形をくれた。",
+        "Mary gave me an American doll.",
+        "194756"
+      ]
+    },
+    "1369900": {
+      "word": "ごみ",
+      "reading": "ゴミ",
+      "meaning": "rubbish; trash; garbage",
+      "example": ["彼女は玄関のごみをはいた。", "She swept the dirt from the porch.", "90216"]
+    },
+    "1371260": {
+      "word": "水",
+      "reading": "みず",
+      "meaning": "water (esp. cool or cold)",
+      "example": [
+        "水を加えてペースト状になるまでかき回しなさい。",
+        "Add water and stir to a paste.",
+        "143709"
+      ]
+    },
+    "1373060": {
+      "word": "数字",
+      "reading": "すうじ",
+      "meaning": "numeral; digit; numeric character",
+      "example": [
+        "小切手の金額は数字と文字の両方で書いて下さい。",
+        "Write the amount on the check in letters as well as figures.",
+        "146949"
+      ]
+    },
+    "1375610": {
+      "word": "なる",
+      "reading": "なる",
+      "meaning": "to become; to get; to grow",
+      "example": ["風が強くなった。", "The wind grew stronger.", "84052"]
+    },
+    "1375820": {
+      "word": "なるほど",
+      "reading": "なるほど",
+      "meaning": "I see; that's right!; indeed",
+      "example": ["ああ、なるほど！", "Ah, gotcha!", "9611877"]
+    },
+    "1378600": {
+      "word": "生き返る",
+      "reading": "いきかえる",
+      "meaning": "to revive; to come to oneself; to be restored to life",
+      "example": ["私は一杯の水で生き返った。", "I was revived by a glass of water.", "158429"]
+    },
+    "1384830": {
+      "word": "切る",
+      "reading": "きる",
+      "meaning": "to cut; to cut through; to perform (surgery)",
+      "example": ["指を切りました。", "I just cut my finger.", "168244"]
+    },
+    "1387010": {
+      "word": "舌",
+      "reading": "した",
+      "meaning": "tongue",
+      "example": [
+        "コーヒーは舌が焼けるほど熱かった。",
+        "The coffee was so hot that I nearly burned my tongue.",
+        "224901"
+      ]
+    },
+    "1390020": {
+      "word": "川",
+      "reading": "かわ",
+      "meaning": "river; stream",
+      "example": [
+        "この川はあの川の３倍長い。",
+        "This river is three times longer than that one.",
+        "220818"
+      ]
+    },
+    "1392420": { "word": "銭湯", "reading": "せんとう", "meaning": "public bath; bathhouse" },
+    "1392580": {
+      "word": "前",
+      "reading": "まえ",
+      "meaning": "in front (of); before (e.g. a building)",
+      "example": [
+        "我が家の前には狭い庭があります。",
+        "There is a small garden in front of my house.",
+        "186438"
+      ]
+    },
+    "1394680": {
+      "word": "そういう",
+      "reading": "そういう",
+      "meaning": "such; like that; that sort of",
+      "example": ["そういう人は必ず失敗する。", "Such a man is bound to fail.", "213918"]
+    },
+    "1396130": {
+      "word": "全部",
+      "reading": "ぜんぶ",
+      "meaning": "all; entire; whole",
+      "example": ["かばん全部に荷札をつけなさい。", "Attach labels to all the bags.", "226243"]
+    },
+    "1402730": {
+      "word": "送る",
+      "reading": "おくる",
+      "meaning": "to send; to dispatch; to forward",
+      "example": ["彼に小包を送った。", "I mailed a parcel to him.", "118566"]
+    },
+    "1407460": {
+      "word": "多い",
+      "reading": "おおい",
+      "meaning": "many; numerous; a lot",
+      "example": ["当市には橋が多い。", "There are many bridges in this city.", "124098"]
+    },
+    "1410590": {
+      "word": "待つ",
+      "reading": "まつ",
+      "meaning": "to wait",
+      "example": ["誰を待っているの？", "Who are you waiting for?", "231736"]
+    },
+    "1413660": {
+      "word": "大好き",
+      "reading": "だいすき",
+      "meaning": "liking very much; loving (something or someone); adoring",
+      "example": ["彼は釣りが大好きだ。", "He loves fishing.", "2287342"]
+    },
+    "1416220": {
+      "word": "たち",
+      "reading": "たち",
+      "meaning": "pluralizing suffix (esp. for people and animals; formerly honorific)",
+      "example": ["１０人の囚人たちが脱獄した。", "Ten prisoners broke out of jail.", "236036"]
+    },
+    "1420410": {
+      "word": "知らせる",
+      "reading": "しらせる",
+      "meaning": "to notify; to advise; to inform",
+      "example": ["私は彼に結果を知らせた。", "I informed him of the result.", "154158"]
+    },
+    "1420420": {
+      "word": "知らない",
+      "reading": "しらない",
+      "meaning": "unknown; strange",
+      "example": [
+        "しらない人のなかにいると、私はどうもくつろげない。",
+        "I can never feel at ease among strangers.",
+        "215201"
+      ]
+    },
+    "1420470": {
+      "word": "知る",
+      "reading": "しる",
+      "meaning": "to know; to be aware (of); to be conscious (of)",
+      "example": ["彼は秘密を知っている。", "He knows the secret.", "100737"]
+    },
+    "1421700": {
+      "word": "池",
+      "reading": "いけ",
+      "meaning": "pond",
+      "example": [
+        "この前の夏にこの池は水がなくなりました。",
+        "The pond dried up last summer.",
+        "220757"
+      ]
+    },
+    "1421850": {
+      "word": "置く",
+      "reading": "おく",
+      "meaning": "to put; to place",
+      "example": ["通路に物を置くな。", "Don't put your things in the passage.", "125570"]
+    },
+    "1421900": {
+      "word": "いたす",
+      "reading": "いたす",
+      "meaning": "to do",
+      "example": ["ご忠告どおりいたします。", "I'll do as you advise.", "217071"]
+    },
+    "1423310": {
+      "word": "中",
+      "reading": "なか",
+      "meaning": "inside; interior",
+      "example": [
+        "彼は自分のお金を全部箱の中に入れた。",
+        "He put all his money in the box.",
+        "105095"
+      ]
+    },
+    "1428280": {
+      "word": "朝",
+      "reading": "あさ",
+      "meaning": "morning",
+      "example": ["６月にしては寒い朝だ。", "It is a cold morning for June.", "235070"]
+    },
+    "1429750": {
+      "word": "永い",
+      "reading": "ながい",
+      "meaning": "long (distance, length)",
+      "example": ["彼に長い手紙を書いた。", "I wrote a long letter to him.", "118529"]
+    },
+    "1430250": {
+      "word": "鳥",
+      "reading": "とり",
+      "meaning": "bird",
+      "example": [
+        "彼は森の中を歩いた。頭上では鳥が楽しくさえずっていた。",
+        "He walked in the forest, with birds singing cheerfully above his head.",
+        "103739"
+      ]
+    },
+    "1430610": {
+      "word": "すぐ",
+      "reading": "すぐ",
+      "meaning": "immediately; at once; right away",
+      "example": ["薬はすぐ効いた。", "The medicine had an immediate effect.", "79487"]
+    },
+    "1433030": {
+      "word": "通る",
+      "reading": "とおる",
+      "meaning": "to go by; to go past; to go along",
+      "example": ["私は毎日その教会の前を通る。", "I go by that church every day.", "152721"]
+    },
+    "1437720": {
+      "word": "撤去",
+      "reading": "てっきょ",
+      "meaning": "removal; taking away; dismantling (a building, facilities, etc.)",
+      "example": ["歩道から自転車を撤去してくれ。", "Clear the sidewalk of the bicycles.", "83196"]
+    },
+    "1438690": {
+      "word": "天気",
+      "reading": "てんき",
+      "meaning": "weather",
+      "example": [
+        "彼は天気のよい日を利用して壁を塗った。",
+        "He took advantage of the fine weather to paint the wall.",
+        "101934"
+      ]
+    },
+    "1441390": {
+      "word": "点",
+      "reading": "てん",
+      "meaning": "dot; spot; point",
+      "example": ["どんな小さな点でも見ることができる。", "I can see the tiniest spot.", "199403"]
+    },
+    "1443720": {
+      "word": "電波",
+      "reading": "でんぱ",
+      "meaning": "radio wave; reception; signal",
+      "example": [
+        "彼の携帯電話は他の電話を妨害する電波を出した。",
+        "His mobile phone produced radio emissions that interfered with other phones.",
+        "117733"
+      ]
+    },
+    "1444680": {
+      "word": "渡る",
+      "reading": "わたる",
+      "meaning": "to cross over; to go across",
+      "example": ["彼は道路を渡った。", "He crossed the street.", "101626"]
+    },
+    "1445690": {
+      "word": "怒る",
+      "reading": "おこる",
+      "meaning": "to get angry; to get mad; to lose one's temper",
+      "example": ["怒るなよ。", "Don't be angry.", "124410"]
+    },
+    "1446740": {
+      "word": "塔",
+      "reading": "とう",
+      "meaning": "tower; steeple; spire",
+      "example": ["家からその塔が見える。", "I see the tower from my house.", "187146"]
+    },
+    "1449890": {
+      "word": "とうとう",
+      "reading": "とうとう",
+      "meaning": "finally; at last; in the end",
+      "example": ["私はとうとうタバコをやめた。", "I finally gave up smoking.", "159348"]
+    },
+    "1451150": {
+      "word": "働く",
+      "reading": "はたらく",
+      "meaning": "to work; to labor; to labour",
+      "example": ["私は農場で働いた。", "I worked on a farm.", "154640"]
+    },
+    "1451750": {
+      "word": "同じ",
+      "reading": "おなじ",
+      "meaning": "same; identical; equal",
+      "example": ["二人は同じ結論に到達した。", "The two came to the same conclusion.", "123063"]
+    },
+    "1454080": {
+      "word": "道",
+      "reading": "みち",
+      "meaning": "road; path; street",
+      "example": [
+        "道は急斜面をジグザグにのぼっていた。",
+        "The path zigzagged up the steep slope.",
+        "75838"
+      ]
+    },
+    "1454670": {
+      "word": "特に",
+      "reading": "とくに",
+      "meaning": "particularly; especially; in particular",
+      "example": ["今朝は特に寒い。", "It is especially cold this morning.", "172252"]
+    },
+    "1456330": {
+      "word": "読み方",
+      "reading": "よみかた",
+      "meaning": "pronunciation; reading (e.g. of a kanji)",
+      "example": [
+        "私は彼の名前の読み方がわからない。",
+        "I don't know how to pronounce his name.",
+        "153790"
+      ]
+    },
+    "1457200": {
+      "word": "届く",
+      "reading": "とどく",
+      "meaning": "to reach; to touch; to get to",
+      "example": ["棚の本に届きませんか。", "Can't you reach the book on the shelf?", "137150"]
+    },
+    "1461160": {
+      "word": "二つ",
+      "reading": "ふたつ",
+      "meaning": "two",
+      "example": ["ビールを２つください。", "Two beers, please.", "197660"]
+    },
+    "1461990": {
+      "word": "二週間",
+      "reading": "にしゅうかん",
+      "meaning": "two weeks; fortnight",
+      "example": [
+        "あと１、２週間も休めば、すっかりよくなりますよ。",
+        "Just stay off your feet for the next couple of weeks, and you'll be just fine.",
+        "236809"
+      ]
+    },
+    "1463770": {
+      "word": "日",
+      "reading": "ひ",
+      "meaning": "day; days",
+      "example": [
+        "この服は寒い冬の日には向かない。",
+        "These clothes are not appropriate for a cold winter day.",
+        "219955"
+      ]
+    },
+    "1465590": {
+      "word": "入る",
+      "reading": "はいる",
+      "meaning": "to enter; to come in; to go in",
+      "example": ["目に砂が入りました。", "I got some sand in my eye.", "79972"]
+    },
+    "1465610": {
+      "word": "入れる",
+      "reading": "いれる",
+      "meaning": "to put in; to let in; to take in",
+      "example": ["もう少し砂糖を入れてください。", "Put in a little more sugar.", "194097"]
+    },
+    "1476430": {
+      "word": "はず",
+      "reading": "はず",
+      "meaning": "should (be); bound (to be); expected (to be)",
+      "example": ["彼はすぐ戻るはずです。", "He should be back any minute.", "113406"]
+    },
+    "1476520": {
+      "word": "畑",
+      "reading": "はたけ",
+      "meaning": "field (for growing wheat, fruit, vegetables, etc.); cultivated land; vegetable plot",
+      "example": [
+        "春になると畑をほりかえして種をまきます。",
+        "When spring comes, they dig up the fields and plant seeds.",
+        "147634"
+      ]
+    },
+    "1476730": {
+      "word": "八月",
+      "reading": "はちがつ",
+      "meaning": "August",
+      "example": ["８月には授業がない。", "There is no school during August.", "234947"]
+    },
+    "1481350": {
+      "word": "板",
+      "reading": "いた",
+      "meaning": "board; plank",
+      "example": ["矢が厚い板を貫通した。", "The arrow pierced the thick board.", "79578"]
+    },
+    "1481480": {
+      "word": "版",
+      "reading": "はん",
+      "meaning": "edition; version; printing",
+      "example": ["この辞書は簡約版だ。", "This dictionary is an abridged edition.", "221513"]
+    },
+    "1481510": {
+      "word": "版画",
+      "reading": "はんが",
+      "meaning": "woodcut; woodblock print; art print"
+    },
+    "1487400": {
+      "word": "必ず",
+      "reading": "かならず",
+      "meaning": "always; without exception; necessarily",
+      "example": ["あの歌は必ずヒットするよ。", "That song's bound to be a hit.", "231158"]
+    },
+    "1488000": {
+      "word": "百",
+      "reading": "ひゃく",
+      "meaning": "hundred; 100",
+      "example": ["彼は口座から百ドル下ろした。", "He drew $100 from his account.", "107412"]
+    },
+    "1488840": {
+      "word": "氷",
+      "reading": "こおり",
+      "meaning": "ice",
+      "example": [
+        "その氷は薄過ぎてあなたの体重に耐えられない。",
+        "The ice is too thin to bear your weight.",
+        "207074"
+      ]
+    },
+    "1495770": {
+      "word": "つける",
+      "reading": "つける",
+      "meaning": "to attach; to join; to connect",
+      "example": ["かばん全部に荷札をつけなさい。", "Attach labels to all the bags.", "226243"]
+    },
+    "1499720": {
+      "word": "風",
+      "reading": "かぜ",
+      "meaning": "wind; breeze; draught",
+      "example": ["カーテンが風になびいた。", "The curtains blew in the wind.", "226491"]
+    },
+    "1500140": {
+      "word": "風呂場",
+      "reading": "ふろば",
+      "meaning": "bathroom",
+      "example": ["母は私に風呂場の掃除をさせた。", "Mother made me clean the bathroom.", "82954"]
+    },
+    "1505990": {
+      "word": "しかし",
+      "reading": "しかし",
+      "meaning": "however; but",
+      "example": ["冬は寒い、しかし私は好きだ。", "Winter is cold, but I like it.", "124351"]
+    },
+    "1507180": {
+      "word": "平気",
+      "reading": "へいき",
+      "meaning": "cool; calm; composed",
+      "example": ["彼は平気でうそをつく。", "He has no scruples about lying.", "100177"]
+    },
+    "1512130": {
+      "word": "返す",
+      "reading": "かえす",
+      "meaning": "to return (something); to restore; to put back",
+      "example": ["お金は明日返すよ。", "I'll give you back the money tomorrow.", "227236"]
+    },
+    "1512220": {
+      "word": "返事",
+      "reading": "へんじ",
+      "meaning": "reply; answer; response",
+      "example": ["彼は返事に困った。", "He was at a loss for an answer.", "100128"]
+    },
+    "1514320": {
+      "word": "歩く",
+      "reading": "あるく",
+      "meaning": "to walk",
+      "example": ["彼は歩くのが速い。", "He's a quick walker.", "100083"]
+    },
+    "1519210": {
+      "word": "忘れる",
+      "reading": "わすれる",
+      "meaning": "to forget; to forget about; to fail to remember",
+      "example": ["電車に傘を忘れた。", "I left my umbrella on the train.", "124806"]
+    },
+    "1523180": {
+      "word": "本物",
+      "reading": "ほんもの",
+      "meaning": "genuine article; real thing; real deal",
+      "example": [
+        "これは本物のダイヤではないかもしれない。",
+        "This may not be a real diamond.",
+        "218082"
+      ]
+    },
+    "1524730": {
+      "word": "毎晩",
+      "reading": "まいばん",
+      "meaning": "every night",
+      "example": ["私は毎晩家にいます。", "I am at home every evening.", "152681"]
+    },
+    "1524930": {
+      "word": "また",
+      "reading": "また",
+      "meaning": "again; once more; once again",
+      "example": ["また会えて嬉しいよ。", "Nice to see you again!", "195461"]
+    },
+    "1526960": {
+      "word": "味",
+      "reading": "あじ",
+      "meaning": "flavor; flavour; taste",
+      "example": ["このチーズはピリッとした味がする。", "This cheese has a sharp taste.", "223564"]
+    },
+    "1529520": {
+      "word": "ない",
+      "reading": "ない",
+      "meaning": "nonexistent; not being (there)",
+      "example": [
+        "引退するつもりは毛頭ない。",
+        "I have no intention whatever of resigning.",
+        "81997"
+      ]
+    },
+    "1529550": {
+      "word": "なくなる",
+      "reading": "なくなる",
+      "meaning": "to be lost (e.g. luggage); to be missing",
+      "example": [
+        "それで疑いをさしはさむ余地はなくなる。",
+        "That leaves no room for doubt.",
+        "205740"
+      ]
+    },
+    "1531710": {
+      "word": "名前",
+      "reading": "なまえ",
+      "meaning": "name",
+      "example": [
+        "あなたの名前はリストからはずされた。",
+        "Your name was dropped from the list.",
+        "232988"
+      ]
+    },
+    "1534520": {
+      "word": "木",
+      "reading": "き",
+      "meaning": "tree; shrub; bush",
+      "example": ["その木には実がたわわになっていた。", "The tree was heavy with fruit.", "206562"]
+    },
+    "1535880": {
+      "word": "戻る",
+      "reading": "もどる",
+      "meaning": "to turn back (e.g. half-way)",
+      "example": ["来た道を戻りましょう。", "Let's go back the way we came.", "226051"]
+    },
+    "1535910": {
+      "word": "もらう",
+      "reading": "もらう",
+      "meaning": "to receive; to take; to accept",
+      "example": [
+        "それじゃ、僕はチキンをもらいましょう。",
+        "Well then, I'll have chicken.",
+        "205822"
+      ]
+    },
+    "1536350": {
+      "word": "夜",
+      "reading": "よる",
+      "meaning": "night; evening",
+      "example": ["あなたは夜よく寝れませんか。", "Don't you sleep well at night?", "231522"]
+    },
+    "1537100": { "word": "夜分", "reading": "やぶん", "meaning": "evening; night; nighttime" },
+    "1538130": {
+      "word": "約束",
+      "reading": "やくそく",
+      "meaning": "promise; agreement; arrangement",
+      "example": ["約束は守るべきです。", "You ought to keep your promise.", "79534"]
+    },
+    "1540590": {
+      "word": "幽霊",
+      "reading": "ゆうれい",
+      "meaning": "ghost; specter; spectre",
+      "example": ["その家には幽霊が出るといわれる。", "The house is said to be haunted.", "212127"]
+    },
+    "1541040": {
+      "word": "ありがとうございます",
+      "reading": "ありがとうございます",
+      "meaning": "thank you",
+      "example": ["助けていただいてありがとうございます。", "Thank you for your help.", "147385"]
+    },
+    "1543240": {
+      "word": "予定",
+      "reading": "よてい",
+      "meaning": "plans; arrangement; schedule",
+      "example": ["何か予定はあるの？", "Have you got any plans?", "187882"]
+    },
+    "1547720": {
+      "word": "来る",
+      "reading": "くる",
+      "meaning": "to come (spatially or temporally); to approach; to arrive",
+      "example": ["彼は朝早く来た。", "He came early in the morning.", "102097"]
+    },
+    "1548550": {
+      "word": "落ちる",
+      "reading": "おちる",
+      "meaning": "to fall; to drop; to come down",
+      "example": ["彼は川に落ちた。", "He fell into the river.", "103019"]
+    },
+    "1554820": {
+      "word": "力",
+      "reading": "ちから",
+      "meaning": "force; strength; might",
+      "example": ["あなたは私の２倍の力がある。", "You are twice as strong as I.", "231961"]
+    },
+    "1557490": {
+      "word": "礼儀正しい",
+      "reading": "れいぎただしい",
+      "meaning": "courteous; decorous; polite",
+      "example": [
+        "それはあまり礼儀正しくもありません。",
+        "It is not very polite, either.",
+        "205557"
+      ]
+    },
+    "1557650": {
+      "word": "こぼれる",
+      "reading": "こぼれる",
+      "meaning": "to spill; to fall out of; to overflow",
+      "example": ["ミルクは全部こぼれた。", "All of the milk was spilled.", "195039"]
+    },
+    "1562300": {
+      "word": "話しかける",
+      "reading": "はなしかける",
+      "meaning": "to address (someone); to accost a person; to talk (to someone)",
+      "example": ["男が近づいて私に話しかけた。", "A man came up and spoke to me.", "127278"]
+    },
+    "1562350": {
+      "word": "話す",
+      "reading": "はなす",
+      "meaning": "to talk; to speak; to converse",
+      "example": ["俺に話してるのか？", "Are you talking to me?", "188394"]
+    },
+    "1567230": {
+      "word": "つめる",
+      "reading": "つねる",
+      "meaning": "to pinch; to nip",
+      "example": ["彼女は私の腕をきつくつねった。", "She pinched my arm sharply.", "89308"]
+    },
+    "1576400": {
+      "word": "右側",
+      "reading": "みぎがわ",
+      "meaning": "right side; right-hand side",
+      "example": [
+        "急いでいない人はエスカレーターの右側に立ちなさい。",
+        "People who are not in a hurry stand on the right side of the escalator.",
+        "182599"
+      ]
+    },
+    "1577100": {
+      "word": "何",
+      "reading": "なに",
+      "meaning": "what",
+      "example": [
+        "今のアナウンスは何だったのですか。",
+        "What did the announcement just say?",
+        "172752"
+      ]
+    },
+    "1577120": {
+      "word": "なぜ",
+      "reading": "なぜ",
+      "meaning": "why; how; for what reason",
+      "example": ["なぜ日本に来たのですか。", "Why did you come to Japan?", "199162"]
+    },
+    "1577140": {
+      "word": "どこ",
+      "reading": "どこ",
+      "meaning": "where; what place",
+      "example": ["駅はどこですか。", "Where is the railroad station?", "188894"]
+    },
+    "1577980": {
+      "word": "いる",
+      "reading": "いる",
+      "meaning": "to be (of animate objects); to exist",
+      "example": ["台所に猫がいる。", "There is a cat in the kitchen.", "137826"]
+    },
+    "1578850": {
+      "word": "行く",
+      "reading": "いく",
+      "meaning": "to go; to move (towards); to head (towards)",
+      "example": ["彼は店に行った。", "He went to the store.", "101917"]
+    },
+    "1579080": {
+      "word": "ごろ",
+      "reading": "ころ",
+      "meaning": "(approximate) time; around; about",
+      "example": [
+        "大抵の晩餐は１１時頃に終わります。",
+        "Most dinner parties break up about eleven o'clock.",
+        "137388"
+      ]
+    },
+    "1579350": {
+      "word": "三",
+      "reading": "さん",
+      "meaning": "three; 3",
+      "example": ["彼は手荷物が三個あった。", "He had three pieces of baggage.", "104473"]
+    },
+    "1579630": {
+      "word": "七日",
+      "reading": "なのか",
+      "meaning": "7th day of the month",
+      "example": [
+        "１月７日付けのお手紙、ありがとうございました。",
+        "Thank you very much for your letter of January 7th.",
+        "235802"
+      ]
+    },
+    "1580600": {
+      "word": "まっすぐ",
+      "reading": "まっすぐ",
+      "meaning": "straight (ahead); direct; upright",
+      "example": ["この道をまっすぐ行きなさい。", "Go straight along this street.", "220294"]
+    },
+    "1580640": {
+      "word": "人",
+      "reading": "ひと",
+      "meaning": "person; someone; somebody",
+      "example": ["この人は画家だ！", "This fellow is an artist!", "221002"]
+    },
+    "1582310": {
+      "word": "頭",
+      "reading": "あたま",
+      "meaning": "head",
+      "example": ["彼は柱に頭をぶつけた。", "He bumped his head against a post.", "102133"]
+    },
+    "1582820": {
+      "word": "入口",
+      "reading": "いりぐち",
+      "meaning": "entrance; entry; gate",
+      "example": ["１台の車が入り口に止まった。", "A car stopped at the entrance.", "235719"]
+    },
+    "1582920": {
+      "word": "この",
+      "reading": "この",
+      "meaning": "this",
+      "example": [
+        "この曲は眠りを促してくれます。",
+        "This music helps me to fall asleep.",
+        "11495611"
+      ]
+    },
+    "1584360": {
+      "word": "毎年",
+      "reading": "まいとし",
+      "meaning": "every year; yearly; annually",
+      "example": ["その会は毎年開かれる。", "The meeting is held annually.", "211898"]
+    },
+    "1584800": {
+      "word": "門",
+      "reading": "もん",
+      "meaning": "gate",
+      "example": [
+        "２人の兵士が、門のところで見張りをしていた。",
+        "Two soldiers kept guard at the gate.",
+        "235442"
+      ]
+    },
+    "1585650": {
+      "word": "箱",
+      "reading": "はこ",
+      "meaning": "box; case; chest",
+      "example": [
+        "その取っ手を右にねじると箱は開きます。",
+        "Twist that knob to the right and the box will open.",
+        "209521"
+      ]
+    },
+    "1586210": {
+      "word": "灯り",
+      "reading": "あかり",
+      "meaning": "light; glow; gleam",
+      "example": [
+        "この明かりで字を読もうとすれば目が悪くなるよ。",
+        "You'll strain your eyes trying to read in this light.",
+        "219463"
+      ]
+    },
+    "1587040": {
+      "word": "言う",
+      "reading": "いう",
+      "meaning": "to say; to utter; to declare",
+      "example": [
+        "「みんなひと休みしようぜ」とジョンは言った。",
+        "John said, \"Hey guys, let's take a break.\"",
+        "236431"
+      ]
+    },
+    "1588880": {
+      "word": "大きい",
+      "reading": "おおきい",
+      "meaning": "big; large; great",
+      "example": ["彼は手が大きい。", "He has big hands.", "104507"]
+    },
+    "1589350": {
+      "word": "思う",
+      "reading": "おもう",
+      "meaning": "to think; to consider; to believe",
+      "example": ["晴れだと思うよ。", "I think it will be sunny.", "143025"]
+    },
+    "1589600": {
+      "word": "終わる",
+      "reading": "おわる",
+      "meaning": "to end; to come to an end; to finish",
+      "example": ["祭が終わった。", "The festival came to an end.", "170292"]
+    },
+    "1590770": {
+      "word": "代わり",
+      "reading": "かわり",
+      "meaning": "substitute; replacement; substituting",
+      "example": [
+        "自分で行く代わりに手紙を送りました。",
+        "Instead of going myself, I sent a letter.",
+        "190489"
+      ]
+    },
+    "1591420": {
+      "word": "決まる",
+      "reading": "きまる",
+      "meaning": "to be decided; to be settled; to be fixed",
+      "example": ["工場の閉鎖が決まった。", "They decided to shut down the factory.", "173729"]
+    },
+    "1591500": {
+      "word": "きゅうり",
+      "reading": "きゅうり",
+      "meaning": "cucumber (Cucumis sativus)",
+      "example": ["キュウリはスイカの親戚だ。", "Cucumbers are related to watermelons.", "225802"]
+    },
+    "1595070": {
+      "word": "知り合い",
+      "reading": "しりあい",
+      "meaning": "acquaintance",
+      "example": ["どこで彼女と知り合いになったのか。", "Where did you get to know her?", "200947"]
+    },
+    "1597040": {
+      "word": "立つ",
+      "reading": "たつ",
+      "meaning": "to stand (up); to rise; to get to one's feet",
+      "example": ["立って下さい。", "Stand up, please.", "78276"]
+    },
+    "1597890": {
+      "word": "作る",
+      "reading": "つくる",
+      "meaning": "to make; to produce; to manufacture",
+      "example": ["彼らは橋を造った。", "They constructed a bridge.", "97320"]
+    },
+    "1599390": {
+      "word": "直す",
+      "reading": "なおす",
+      "meaning": "to repair; to mend; to fix",
+      "example": ["いまそれを直そうったって無駄だ。", "It's no use trying to fix it now.", "228547"]
+    },
+    "1600900": {
+      "word": "話",
+      "reading": "はなし",
+      "meaning": "talk; speech; chat",
+      "example": [
+        "人の話に水を差さないでくれ。",
+        "Don't throw a wet blanket over our conversation.",
+        "144570"
+      ]
+    },
+    "1605840": {
+      "word": "よう",
+      "reading": "よう",
+      "meaning": "appearing ...; looking ...",
+      "example": ["ケンは人懐っこい人であるようだ。", "Ken appears a friendly person.", "225122"]
+    },
+    "1606560": {
+      "word": "分かる",
+      "reading": "わかる",
+      "meaning": "to understand; to comprehend; to grasp",
+      "example": ["メアリーは中国語がわかります。", "Mary understands Chinese.", "194727"]
+    },
+    "1609660": {
+      "word": "決まり",
+      "reading": "きまり",
+      "meaning": "rule; regulation",
+      "example": ["学校の決まりは守らないといけないぞ。", "You must follow school rules.", "184439"]
+    },
+    "1611580": {
+      "word": "本当に",
+      "reading": "ほんとうに",
+      "meaning": "really; truly",
+      "example": ["本当にいい天気だ。", "It's such a lovely day.", "81558"]
+    },
+    "1612030": {
+      "word": "申し訳ありません",
+      "reading": "もうしわけありません",
+      "meaning": "I'm sorry; (it's) inexcusable",
+      "example": ["遅刻して申し訳ありません。", "Please excuse me for coming late.", "126656"]
+    },
+    "1612750": {
+      "word": "いけません",
+      "reading": "いけません",
+      "meaning": "wrong; not good; of no use",
+      "example": [
+        "「悪い風邪を引きました」「それはいけませんね」",
+        "\"I caught a bad cold.\" \"That's too bad.\"",
+        "191456"
+      ]
+    },
+    "1621770": {
+      "word": "頭が痛い",
+      "reading": "あたまがいたい",
+      "meaning": "having a headache",
+      "example": ["息子のことを考えると頭が痛い。", "My son is my biggest headache.", "140078"]
+    },
+    "1628260": {
+      "word": "いただける",
+      "reading": "いただける",
+      "meaning": "to be able to receive; to be able to take; to be able to accept",
+      "example": ["鍵をいただけますか。", "May I have the key?", "175065"]
+    },
+    "1725280": {
+      "word": "この先",
+      "reading": "このさき",
+      "meaning": "beyond this point; ahead",
+      "example": ["この先の道は凍結してるよ。", "The road ahead is frozen.", "220844"]
+    },
+    "1776790": {
+      "word": "町内会",
+      "reading": "ちょうないかい",
+      "meaning": "neighborhood association; neighbourhood association"
+    },
+    "1864140": {
+      "word": "帰ってくる",
+      "reading": "かえってくる",
+      "meaning": "to return; to come back",
+      "example": ["１時間かそこらで帰ってきます。", "I'll be back in an hour or so.", "235791"]
+    },
+    "1881690": {
+      "word": "写真を撮る",
+      "reading": "しゃしんをとる",
+      "meaning": "to take a picture; to take a photo",
+      "example": ["私は家族の写真を撮った。", "I took a picture of my family.", "158010"]
+    },
+    "1911830": {
+      "word": "目が悪い",
+      "reading": "めがわるい",
+      "meaning": "having poor eyesight",
+      "example": [
+        "この明かりで字を読もうとすれば目が悪くなるよ。",
+        "You'll strain your eyes trying to read in this light.",
+        "219463"
+      ]
+    },
+    "2002400": {
+      "word": "うーん",
+      "reading": "ううん",
+      "meaning": "um; er; well",
+      "example": [
+        "ウーン、どっちの道に行っても迷いそうな気がする。",
+        "Hmm. I have a feeling I'm going to get lost whichever road I take.",
+        "228316"
+      ]
+    },
+    "2005860": {
+      "word": "もう一度",
+      "reading": "もういちど",
+      "meaning": "once more; again",
+      "example": ["もう一度そこへ行きたい。", "I want to go there once more.", "194329"]
+    },
+    "2005870": {
+      "word": "もう少し",
+      "reading": "もうすこし",
+      "meaning": "a bit more; a bit longer",
+      "example": ["もう少しケーキを召し上がりませんか。", "Will you have some more cake?", "194141"]
+    },
+    "2008670": {
+      "word": "そうですね",
+      "reading": "そうですね",
+      "meaning": "that's so, isn't it",
+      "example": [
+        "そう言われてみると、そうですね。",
+        "Now that you've mentioned it, you're right.",
+        "213784"
+      ]
+    },
+    "2016840": {
+      "word": "やったー",
+      "reading": "やった",
+      "meaning": "hooray; yay; whee",
+      "example": ["やったと思った。", "I felt I had hit the jackpot.", "193098"]
+    },
+    "2029080": {
+      "word": "ねえ",
+      "reading": "ね",
+      "meaning": "right?; isn't it?; doesn't it?",
+      "example": ["嘘をついているね。", "You are lying.", "189502"]
+    },
+    "2059360": {
+      "word": "やってみる",
+      "reading": "やってみる",
+      "meaning": "to have a go; to try and do (something); to take a chance with something",
+      "example": ["とにかくやってみる価値がある。", "It's worth trying at all events.", "200460"]
+    },
+    "2078760": {
+      "word": "話をする",
+      "reading": "はなしをする",
+      "meaning": "to have a talk; to tell a story",
+      "example": [
+        "コーヒーでも飲みながら話をするのはどうですか。",
+        "Why don't we talk over coffee?",
+        "224932"
+      ]
+    },
+    "2084750": {
+      "word": "やめておく",
+      "reading": "やめておく",
+      "meaning": "to pass; to pass on; to give (something) a miss",
+      "example": [
+        "おい、いい加減パンツネタはやめとけよな、読者が退く、ドンビキ。",
+        "Hey, it's about time you quit it with the panty jokes. You'll put off the readers, you creeper!",
+        "76833"
+      ]
+    },
+    "2089660": {
+      "word": "どうしよう",
+      "reading": "どうしよう",
+      "meaning": "what to do",
+      "example": [
+        "彼らは立ち去る以外どうしようもなかった。",
+        "They had no choice but to leave.",
+        "96046"
+      ]
+    },
+    "2089720": {
+      "word": "鍵がかかる",
+      "reading": "かぎがかかる",
+      "meaning": "to become locked; to lock",
+      "example": [
+        "正面のドアは鍵がかかったままだった。",
+        "The front door remained locked.",
+        "142868"
+      ]
+    },
+    "2100680": {
+      "word": "約束を守る",
+      "reading": "やくそくをまもる",
+      "meaning": "to keep a promise; to keep one's word",
+      "example": [
+        "人は自分の約束を守らなければならない。",
+        "One should keep one's promise.",
+        "144481"
+      ]
+    },
+    "2100690": {
+      "word": "約束を破る",
+      "reading": "やくそくをやぶる",
+      "meaning": "to break a promise; to go back on one's word; to renege",
+      "example": [
+        "彼は私が約束を破ったことを許してくれた。",
+        "He forgave me breaking my promise.",
+        "106374"
+      ]
+    },
+    "2110850": {
+      "word": "二度と",
+      "reading": "にどと",
+      "meaning": "never again",
+      "example": [
+        "あいつには二度と会いたくない。",
+        "I never want to see that guy again.",
+        "2290031"
+      ]
+    },
+    "2123250": {
+      "word": "もう一回",
+      "reading": "もういっかい",
+      "meaning": "one more time; once more; once again",
+      "example": [
+        "ハムレットをもう１回読めば、私は３回読んだことになります。",
+        "I will have read Hamlet three times if I read it again.",
+        "197905"
+      ]
+    },
+    "2135470": {
+      "word": "当分の間",
+      "reading": "とうぶんのあいだ",
+      "meaning": "for the present; for the time being"
+    },
+    "2158960": {
+      "word": "分かんない",
+      "reading": "わかんない",
+      "meaning": "not understanding; not knowing",
+      "example": [
+        "バグだか何だか分かんないけど、このソフトはちゃんと動かない。",
+        "I dunno if it's a bug or what, but this software doesn't work right.",
+        "459807"
+      ]
+    },
+    "2172760": {
+      "word": "行ってくる",
+      "reading": "いってくる",
+      "meaning": "I'm off (and will be back later); see you later"
+    },
+    "2269820": {
+      "word": "される",
+      "reading": "される",
+      "meaning": "to be done (to someone or something)",
+      "example": ["彼は笑いものにされた。", "He was made a fool of.", "104046"]
+    },
+    "2394370": {
+      "word": "あ",
+      "reading": "あっ",
+      "meaning": "ah; oh",
+      "example": [
+        "あ！まずい！ガソリンが切れてきた。",
+        "Oh, no! We're running out of gas.",
+        "234772"
+      ]
+    },
+    "2415430": {
+      "word": "やっほー",
+      "reading": "ヤッホー",
+      "meaning": "yoo-hoo; halloo; hi-de-ho"
+    },
+    "2670060": {
+      "word": "目を閉じる",
+      "reading": "めをとじる",
+      "meaning": "to close one's eyes; to lower one's eyelids; to shut one's eyes"
+    },
+    "2670990": {
+      "word": "力が入る",
+      "reading": "ちからがはいる",
+      "meaning": "to be filled with strength; to be filled with effort; to be under strain"
+    },
+    "2820690": {
+      "word": "いい",
+      "reading": "いい",
+      "meaning": "good; excellent; fine",
+      "example": ["彼はいいやつだ。", "He is a good fellow.", "114728"]
+    },
+    "2835033": {
+      "word": "取りのける",
+      "reading": "とりのける",
+      "meaning": "to remove; to clear away"
+    },
+    "2839008": {
+      "word": "ような気がする",
+      "reading": "ようなきがする",
+      "meaning": "I feel that ...; I feel as though ...; I have a feeling that ...",
+      "example": [
+        "彼、最近、私に冷たくなったような気がする。",
+        "I feel like he's grown cold toward me lately.",
+        "121149"
+      ]
+    },
+    "2840218": {
+      "word": "元に戻る",
+      "reading": "もとにもどる",
+      "meaning": "to return to normal; to revert to the starting point; to go back to how it was",
+      "example": [
+        "彼は一年近くもアルコール類を断っていたが、お正月の頃に禁を破ってまた元に戻ってしまった。",
+        "He had been dry for almost a year, but he fell off the wagon around New Year's Day.",
+        "109875"
+      ]
+    },
+    "2842661": {
+      "word": "お店",
+      "reading": "おみせ",
+      "meaning": "store; shop; establishment",
+      "example": [
+        "角を曲がった所にそのお店はありますよ。",
+        "You'll find the shop around the corner.",
+        "184539"
+      ]
+    },
+    "2842833": { "word": "いつの間に", "reading": "いつのまに", "meaning": "when; at what point" },
+    "2845363": {
+      "word": "七時",
+      "reading": "しちじ",
+      "meaning": "seven o'clock",
+      "example": ["７時に起きました。", "I got up at seven.", "234982"]
+    },
+    "2850805": {
+      "word": "ですが",
+      "reading": "ですが",
+      "meaning": "but; however; (and) yet",
+      "example": [
+        "ですが、いつもそうだとは限りません。",
+        "But this is not always the case.",
+        "10946947"
+      ]
+    },
+    "2859455": {
+      "word": "読める",
+      "reading": "よめる",
+      "meaning": "to be able to read; to be legible; to be decipherable"
+    },
+    "灯さん": {
+      "word": "灯さん",
+      "reading": "あかりさん",
+      "meaning": "Akari-san (name); 灯 also means lamplight"
+    },
+    "沼尻": { "word": "沼尻", "reading": "ぬまじり", "meaning": "Numajiri (name)" },
+    "1250680-1": {
+      "word": "携帯",
+      "reading": "けいたい",
+      "meaning": "mobile phone; cell phone",
+      "example": [
+        "最近の女子高生は、携帯でメールしているらしい。",
+        "Lately high school girls are using their cell phones to exchange e-mail.",
+        "170689"
+      ]
+    },
+    "沼尻さん": { "word": "沼尻さん", "reading": "ぬまじりさん", "meaning": "Numajiri-san (name)" },
+    "お送りします": {
+      "word": "お送りします",
+      "reading": "おおくりします",
+      "meaning": "I will send (humble)"
+    },
+    "大変": { "word": "大変", "reading": "たいへん", "meaning": "greatly; serious" },
+    "動けません": { "word": "動けません", "reading": "うごけません", "meaning": "cannot move" },
+    "頭の皿": {
+      "word": "頭の皿",
+      "reading": "あたまのさら",
+      "meaning": "the dish on a kappa's head"
+    },
+    "思い出せません": {
+      "word": "思い出せません",
+      "reading": "おもいだせません",
+      "meaning": "cannot remember"
+    },
+    "ああ": { "word": "ああ", "reading": "ああ", "meaning": "ah; oh" },
+    "待てません": { "word": "待てません", "reading": "まてません", "meaning": "cannot wait" },
+    "せい": { "word": "せい", "reading": "せい", "meaning": "fault; blame" },
+    "下げる": { "word": "下げる", "reading": "さげる", "meaning": "to lower" },
+    "だれ": { "word": "だれ", "reading": "だれ", "meaning": "who" },
+    "下げています": {
+      "word": "下げています",
+      "reading": "さげています",
+      "meaning": "is lowering (from 下げる)"
+    },
+    "下げていた": {
+      "word": "下げていた",
+      "reading": "さげていた",
+      "meaning": "was lowering (from 下げる)"
+    },
+    "1157080-1": {
+      "word": "ため",
+      "reading": "ため",
+      "meaning": "sake; purpose; objective",
+      "example": [
+        "１月３０日、３１日は葬式のため休みます。",
+        "I'm taking bereavement leave on Jan. 30 and 31.",
+        "235805"
+      ]
+    },
+    "1604890-16": {
+      "word": "目",
+      "reading": "め",
+      "meaning": "ordinal number suffix",
+      "example": ["２つ目の角を右に曲がりなさい。", "Turn right at the second corner.", "235532"]
+    },
+    "垢田くん": { "word": "垢田くん", "reading": "あかだくん", "meaning": "Akada (name)" },
+    "そんなもの": { "word": "そんなもの", "reading": "そんなもの", "meaning": "such a thing" },
+    "下げて": { "word": "下げて", "reading": "さげて", "meaning": "lowering (from 下げる)" },
+    "1264540-1": {
+      "word": "言葉",
+      "reading": "ことば",
+      "meaning": "word; phrase; expression",
+      "example": ["言葉が出てこなかった。", "Words failed me.", "174713"]
+    },
+    "下げ続ける": {
+      "word": "下げ続ける",
+      "reading": "さげつづける",
+      "meaning": "to keep lowering"
+    },
+    "ぶり": { "word": "ぶり", "reading": "ぶり", "meaning": "for the first time in (a period)" },
+    "お話し": { "word": "お話し", "reading": "おはなし", "meaning": "talking; telling (polite)" },
+    "三十一日": { "word": "三十一日", "reading": "さんじゅういちにち", "meaning": "the 31st" },
+    "1466940-1": {
+      "word": "どうして",
+      "reading": "どうして",
+      "meaning": "why; for what reason; for what purpose",
+      "example": ["どうして逃げたの。", "Why did you run away?", "201440"]
+    },
+    "1591110-2": {
+      "word": "聞く",
+      "reading": "きく",
+      "meaning": "to ask; to enquire; to query",
+      "example": ["彼女は私に大丈夫か聞いた。", "She asked me whether I was all right.", "89469"]
+    },
+    "花火大会": {
+      "word": "花火大会",
+      "reading": "はなびたいかい",
+      "meaning": "fireworks festival"
+    },
+    "二人": { "word": "二人", "reading": "ふたり", "meaning": "two people" },
+    "開きました": { "word": "開きました", "reading": "あきました", "meaning": "opened" },
+    "語": { "word": "語", "reading": "ご", "meaning": "word; language" },
+    "つめる": { "word": "つめる", "reading": "つめる", "meaning": "to pack; to stuff in" },
+    "百物語": {
+      "word": "百物語",
+      "reading": "ひゃくものがたり",
+      "meaning": "the Hundred Tales, a gathering where ghost stories are told one by one"
+    },
+    "九十九": { "word": "九十九", "reading": "きゅうじゅうきゅう", "meaning": "ninety-nine" },
+    "九十八": { "word": "九十八", "reading": "きゅうじゅうはち", "meaning": "ninety-eight" },
+    "灯ちゃん": {
+      "word": "灯ちゃん",
+      "reading": "あかりちゃん",
+      "meaning": "Akari (name, familiar)"
+    },
+    "垢田": { "word": "垢田", "reading": "あかだ", "meaning": "Akada (name)" },
+    "夜中": { "word": "夜中", "reading": "よなか", "meaning": "middle of the night" },
+    "垢嘗": {
+      "word": "垢嘗",
+      "reading": "あかなめ",
+      "meaning": "akaname; a yokai that licks bath grime"
+    },
+    "もん": { "word": "もん", "reading": "もん", "meaning": "because (casual, a little childish)" },
+    "亀の湯": {
+      "word": "亀の湯",
+      "reading": "かめのゆ",
+      "meaning": "Kame-no-yu, 'Turtle Bath' (name of a bathhouse)"
+    },
+    "はって": { "word": "はって", "reading": "はって", "meaning": "stuck on; posted (from 貼る)" },
+    "開かない": { "word": "開かない", "reading": "あかない", "meaning": "does not open" },
+    "きゅうぎょう": {
+      "word": "きゅうぎょう",
+      "reading": "きゅうぎょう",
+      "meaning": "closed for a while (休業)"
+    },
+    "休むってこと": {
+      "word": "休むってこと",
+      "reading": "やすむってこと",
+      "meaning": "it means they are resting (休む, to rest)"
+    },
+    "開く": { "word": "開く", "reading": "あく", "meaning": "to open" },
+    "線": { "word": "線", "reading": "せん", "meaning": "line; stroke; (phone) line" },
+    "はいぎょうって": {
+      "word": "はいぎょうって",
+      "reading": "はいぎょうって",
+      "meaning": "\"closed for good\" (廃業)..."
+    },
+    "うそ": { "word": "うそ", "reading": "うそ", "meaning": "a lie; no way" },
+    "得意": { "word": "得意", "reading": "とくい", "meaning": "good at; one's strong point" },
+    "着メロ": { "word": "着メロ", "reading": "ちゃくメロ", "meaning": "ringtone melody" },
+    "顔文字": { "word": "顔文字", "reading": "かおもじ", "meaning": "text emoticon" },
+    "小梅": { "word": "小梅", "reading": "こうめ", "meaning": "Koume (name)" },
+    "川辺": { "word": "川辺", "reading": "かわべ", "meaning": "riverside" },
+    "基地局": {
+      "word": "基地局",
+      "reading": "きちきょく",
+      "meaning": "base station (mobile network)"
+    },
+    "二十五日": { "word": "二十五日", "reading": "にじゅうごにち", "meaning": "the 25th" },
+    "三十日": { "word": "三十日", "reading": "さんじゅうにち", "meaning": "the 30th" },
+    "十五日": { "word": "十五日", "reading": "じゅうごにち", "meaning": "the 15th" },
+    "一人": { "word": "一人", "reading": "ひとり", "meaning": "one person; alone" },
+    "妖怪": {
+      "word": "妖怪",
+      "reading": "ようかい",
+      "meaning": "yokai; a supernatural being of Japanese folklore"
+    },
+    "鳥山石燕": {
+      "word": "鳥山石燕",
+      "reading": "とりやませきえん",
+      "meaning": "Toriyama Sekien (name; 18th-century artist)"
+    },
+    "川沿い": { "word": "川沿い", "reading": "かわぞい", "meaning": "along the river" }
+  },
+  "lines": {
+    "灯さん。沼尻です。夜分に失礼いたします。": [
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["。"]]],
+      [[["沼尻", "ぬまじり"]], "沼尻"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["夜分", "やぶん"]], "1537100"],
+      [[["に"]]],
+      [[["失礼", "しつれい"]], "1320230"],
+      [[["いたし"], ["ます"]], "1421900"],
+      [[["。"]]]
+    ],
+    "最後のメールから、もう七日になります。お返事がないので、心配しております。": [
+      [[["最後", "さいご"]], "1293810"],
+      [[["の"]]],
+      [[["メール"]], "1132620"],
+      [[["から"]]],
+      [[["、"]]],
+      [[["もう"]], "1012480"],
+      [[["七日", "なのか"]], "1579630"],
+      [[["に"]]],
+      [[["なり"], ["ます"]], "1375610"],
+      [[["。"]]],
+      [[["お"]]],
+      [[["返事", "へんじ"]], "1512220"],
+      [[["が"]]],
+      [[["ない"]], "1529520"],
+      [[["ので"]]],
+      [[["、"]]],
+      [[["心配", "しんぱい"]], "1360930"],
+      [[["し"], ["て"], ["おり"], ["ます"]], "1157170"],
+      [[["。"]]]
+    ],
+    "すみません、灯さんではありません。この携帯を拾った者です。": [
+      [[["すみません"]], "1295060"],
+      [[["、"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["で"]]],
+      [[["は"]]],
+      [[["あり"], ["ませ"], ["ん"]], "1296400"],
+      [[["。"]]],
+      [[["この"]], "1582920"],
+      [[["携帯", "けいたい"]], "1250680-1"],
+      [[["を"]]],
+      [[["拾", "ひろ"], ["っ"], ["た"]], "1332570"],
+      [[["者", "もの"]], "1322990"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "拾った……？　では、灯さんは、どこに。": [
+      [[["拾", "ひろ"], ["っ"], ["た"]], "1332570"],
+      [[["…"]]],
+      [[["…"]]],
+      [[["？"]]],
+      [[["　"]]],
+      [[["では"]], "1008450"],
+      [[["、"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["どこ"]], "1577140"],
+      [[["に"]]],
+      [[["。"]]]
+    ],
+    "沼尻さんは、どなたですか。": [
+      [[["沼尻", "ぬまじり"], ["さん"]], "沼尻さん"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["どなた"]], "1189370"],
+      [[["です"]]],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "冗談はおやめください。……灯さんでは、ないのですね。": [
+      [[["冗談", "じょうだん"]], "1355540"],
+      [[["は"]]],
+      [[["お"]]],
+      [[["やめ"], ["ください"]], "1310680"],
+      [[["。"]]],
+      [[["…"]]],
+      [[["…"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["で"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["ない"]], "1529520"],
+      [[["の"]]],
+      [[["です"]]],
+      [[["ね"]]],
+      [[["。"]]]
+    ],
+    "灯さん以外の人間から返事が来たのは、初めてです。": [
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["以外", "いがい"]], "1155090"],
+      [[["の"]]],
+      [[["人間", "にんげん"]], "1366770"],
+      [[["から"]]],
+      [[["返事", "へんじ"]], "1512220"],
+      [[["が"]]],
+      [[["来", "き"], ["た"]], "1547720"],
+      [[["の"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["初", "はじ"], ["めて"]], "1342550"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "申し遅れました。わたしは、この先の川に住む河童です。": [
+      [[["申", "もう"], ["し"], ["遅", "おく"], ["れ"], ["まし"], ["た"]], "1362970"],
+      [[["。"]]],
+      [[["わたし"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["この"], ["先", "さき"]], "1725280"],
+      [[["の"]]],
+      [[["川", "かわ"]], "1390020"],
+      [[["に"]]],
+      [[["住", "す"], ["む"]], "1334040"],
+      [[["河童", "かっぱ"]], "1193540"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "証拠に、写真をお送りします。少し照れますが。": [
+      [[["証拠", "しょうこ"]], "1351600"],
+      [[["に"]]],
+      [[["、"]]],
+      [[["写真", "しゃしん"]], "1321900"],
+      [[["を"]]],
+      [[["お"], ["送", "おく"], ["りします"]], "お送りします"],
+      [[["。"]]],
+      [[["少", "すこ"], ["し"]], "1348870"],
+      [[["照", "て"], ["れ"], ["ます"]], "1350880"],
+      [[["が"]]],
+      [[["。"]]]
+    ],
+    "本物の河童ですか？": [
+      [[["本物", "ほんもの"]], "1523180"],
+      [[["の"]]],
+      [[["河童", "かっぱ"]], "1193540"],
+      [[["です"]]],
+      [[["か"]]],
+      [[["？"]]]
+    ],
+    "はい。甲羅も皿も、本物です。": [
+      [[["はい"]], "1010080"],
+      [[["。"]]],
+      [[["甲羅", "こうら"]], "1280310"],
+      [[["も"]]],
+      [[["皿", "さら"]], "1299680"],
+      [[["も"]]],
+      [[["、"]]],
+      [[["本物", "ほんもの"]], "1523180"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "きゅうりは好きですか？": [
+      [[["きゅうり"]], "1591500"],
+      [[["は"]]],
+      [[["好", "す"], ["き"]], "1277450"],
+      [[["です"]]],
+      [[["か"]]],
+      [[["？"]]]
+    ],
+    "大好きです。……いえ、今はその話ではなく。": [
+      [[["大好", "だいす"], ["き"]], "1413660"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["…"]]],
+      [[["…"]]],
+      [[["いえ"]]],
+      [[["、"]]],
+      [[["今", "いま"]], "1288850"],
+      [[["は"]]],
+      [[["その"]], "1006830"],
+      [[["話", "はなし"]], "1600900"],
+      [[["で"]]],
+      [[["は"]]],
+      [[["なく"]], "1529520"],
+      [[["。"]]]
+    ],
+    "実は今、大変困っております。力が入らず、橋の下から動けません。": [
+      [[["実", "じつ"], ["は"]], "1320830"],
+      [[["今", "いま"]], "1288850"],
+      [[["、"]]],
+      [[["大変", "たいへん"]], "大変"],
+      [[["困", "こま"], ["っ"], ["て"], ["おり"], ["ます"]], "1289590"],
+      [[["。"]]],
+      [[["力", "ちから"], ["が"], ["入", "はい"], ["ら"], ["ず"]], "2670990"],
+      [[["、"]]],
+      [[["橋", "はし"]], "1237410"],
+      [[["の"]]],
+      [[["下", "した"]], "1184140"],
+      [[["から"]]],
+      [[["動", "うご"], ["けません"]], "動けません"],
+      [[["。"]]]
+    ],
+    "頭の皿が、すっかり乾いてしまったのです。": [
+      [[["頭", "あたま"], ["の"], ["皿", "さら"]], "頭の皿"],
+      [[["が"]]],
+      [[["、"]]],
+      [[["すっかり"]], "1006110"],
+      [[["乾", "かわ"], ["い"], ["て"], ["しまっ"], ["た"]], "1209650"],
+      [[["の"]]],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "何を入れれば元に戻るのか、頭がぼんやりして、思い出せません。": [
+      [[["何", "なに"]], "1577100"],
+      [[["を"]]],
+      [[["入", "い"], ["れれ"], ["ば"]], "1465610"],
+      [[["元", "もと"], ["に"], ["戻", "もど"], ["る"]], "2840218"],
+      [[["の"]]],
+      [[["か"]]],
+      [[["、"]]],
+      [[["頭", "あたま"]], "1582310"],
+      [[["が"]]],
+      [[["ぼんやり"]]],
+      [[["し"], ["て"]], "1157170"],
+      [[["、"]]],
+      [[["思", "おも"], ["い"], ["出", "だ"], ["せません"]], "思い出せません"],
+      [[["。"]]]
+    ],
+    "水！　そうでした。川の水をすくって……ああ、生き返りました。": [
+      [[["水", "みず"]], "1371260"],
+      [[["！"]]],
+      [[["　"]]],
+      [[["そう"]], "1006610"],
+      [[["でし"]]],
+      [[["た"]]],
+      [[["。"]]],
+      [[["川", "かわ"]], "1390020"],
+      [[["の"]]],
+      [[["水", "みず"]], "1371260"],
+      [[["を"]]],
+      [[["すくっ"], ["て"]], "1226200"],
+      [[["…"]]],
+      [[["…"]]],
+      [[["ああ"]], "ああ"],
+      [[["、"]]],
+      [[["生", "い"], ["き"], ["返", "かえ"], ["り"], ["まし"], ["た"]], "1378600"],
+      [[["。"]]]
+    ],
+    "氷……頭が痛くなりました。「水」とは、点が一つ違うようです。": [
+      [[["氷", "こおり"]], "1488840"],
+      [[["…"]]],
+      [[["…"]]],
+      [[["頭", "あたま"], ["が"], ["痛", "いた"], ["く"]], "1621770"],
+      [[["なり"], ["まし"], ["た"]], "1375610"],
+      [[["。"]]],
+      [[["「"]]],
+      [[["水", "みず"]], "1371260"],
+      [[["」"]]],
+      [[["と"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["点", "てん"]], "1441390"],
+      [[["が"]]],
+      [[["一", "ひと"], ["つ"]], "1160820"],
+      [[["違", "ちが"], ["う"]], "1158880"],
+      [[["よう"]], "1605840"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "「永い」時間、待てという意味でしょうか。もう待てません。": [
+      [[["「"]]],
+      [[["永", "なが"], ["い"]], "1429750"],
+      [[["」"]]],
+      [[["時間", "じかん"]], "1315920"],
+      [[["、"]]],
+      [[["待", "ま"], ["て"]], "1410590"],
+      [[["という"]]],
+      [[["意味", "いみ"]], "1156800"],
+      [[["でしょ"]]],
+      [[["う"]]],
+      [[["か"]]],
+      [[["。"]]],
+      [[["もう"]], "1012480"],
+      [[["待", "ま"], ["てません"]], "待てません"],
+      [[["。"]]]
+    ],
+    "木をのせてみました。鳥が来ました。違うと思います。": [
+      [[["木", "き"]], "1534520"],
+      [[["を"]]],
+      [[["のせ"]]],
+      [[["て"]]],
+      [[["み"]]],
+      [[["まし"]]],
+      [[["た"]]],
+      [[["。"]]],
+      [[["鳥", "とり"]], "1430250"],
+      [[["が"]]],
+      [[["来", "き"], ["まし"], ["た"]], "1547720"],
+      [[["。"]]],
+      [[["違", "ちが"], ["う"]], "1158880"],
+      [[["と"]]],
+      [[["思", "おも"], ["い"], ["ます"]], "1589350"],
+      [[["。"]]]
+    ],
+    "申し訳ありません。それは、皿には入らないようです。": [
+      [[["申", "もう"], ["し"], ["訳", "わけ"], ["あり"], ["ませ"], ["ん"]], "1612030"],
+      [[["。"]]],
+      [[["それ"]], "1006970"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["皿", "さら"]], "1299680"],
+      [[["に"]]],
+      [[["は"]]],
+      [[["入", "はい"], ["ら"], ["ない"]], "1465590"],
+      [[["よう"]], "1605840"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "ですが、またすぐにこぼれてしまいます。おじぎのせいです。": [
+      [[["ですが"]], "2850805"],
+      [[["、"]]],
+      [[["また"]], "1524930"],
+      [[["すぐ"]], "1430610"],
+      [[["に"]]],
+      [[["こぼれ"], ["て"], ["しまい"], ["ます"]], "1557650"],
+      [[["。"]]],
+      [[["おじぎ"]]],
+      [[["の"]]],
+      [[["せい"]], "せい"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "河童は、おじぎをされたら、必ず返さなければなりません。それが決まりです。": [
+      [[["河童", "かっぱ"]], "1193540"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["おじぎ"]]],
+      [[["を"]]],
+      [[["さ"], ["れ"], ["たら"]], "2269820"],
+      [[["、"]]],
+      [[["必", "かなら"], ["ず"]], "1487400"],
+      [[["返", "かえ"], ["さ"], ["なけれ"], ["ば"], ["なり"], ["ませ"], ["ん"]], "1512130"],
+      [[["。"]]],
+      [[["それ"]], "1006970"],
+      [[["が"]]],
+      [[["決", "き"], ["まり"], ["です"]], "1591420"],
+      [[["。"]]]
+    ],
+    "深く頭を下げると、皿の水が全部こぼれてしまうのに、です。": [
+      [[["深", "ふか"], ["く"]], "1362640"],
+      [[["頭", "あたま"]], "1582310"],
+      [[["を"]]],
+      [[["下", "さ"], ["げる"]], "下げる"],
+      [[["と"]]],
+      [[["、"]]],
+      [[["皿", "さら"]], "1299680"],
+      [[["の"]]],
+      [[["水", "みず"]], "1371260"],
+      [[["が"]]],
+      [[["全部", "ぜんぶ"]], "1396130"],
+      [[["こぼれ"], ["て"], ["しまう"]], "1557650"],
+      [[["のに"]]],
+      [[["、"]]],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "だれが、おじぎをしているんですか？": [
+      [[["だれ"]], "だれ"],
+      [[["が"]]],
+      [[["、"]]],
+      [[["おじぎ"]]],
+      [[["を"]]],
+      [[["し"], ["て"], ["いる"]], "1157170"],
+      [[["ん"]]],
+      [[["です"]]],
+      [[["か"]]],
+      [[["？"]]]
+    ],
+    "返さなければ、いいのでは？": [
+      [[["返", "かえ"], ["さ"], ["なけれ"], ["ば"]], "1512130"],
+      [[["、"]]],
+      [[["いい"]], "2820690"],
+      [[["の"]]],
+      [[["で"]]],
+      [[["は"]]],
+      [[["？"]]]
+    ],
+    "それができれば、河童はやっておりません。": [
+      [[["それ"]], "1006970"],
+      [[["が"]]],
+      [[["できれ"], ["ば"]], "1340450"],
+      [[["、"]]],
+      [[["河童", "かっぱ"]], "1193540"],
+      [[["は"]]],
+      [[["やっ"], ["て"], ["おり"], ["ませ"], ["ん"]], "1012980"],
+      [[["。"]]]
+    ],
+    "向こう岸に、人が立っているのです。毎晩、わたしに深く頭を下げています。": [
+      [[["向", "む"], ["こう"], ["岸", "ぎし"]], "1277150"],
+      [[["に"]]],
+      [[["、"]]],
+      [[["人", "ひと"]], "1580640"],
+      [[["が"]]],
+      [[["立", "た"], ["っ"], ["て"], ["いる"]], "1597040"],
+      [[["の"]]],
+      [[["です"]]],
+      [[["。"]]],
+      [[["毎晩", "まいばん"]], "1524730"],
+      [[["、"]]],
+      [[["わたし"]]],
+      [[["に"]]],
+      [[["深", "ふか"], ["く"]], "1362640"],
+      [[["頭", "あたま"]], "1582310"],
+      [[["を"]]],
+      [[["下", "さ"], ["げています"]], "下げています"],
+      [[["。"]]]
+    ],
+    "三月の終わりごろから、ずっとです。雨の日も、風の日も。": [
+      [[["三月", "さんがつ"]], "1300250"],
+      [[["の"]]],
+      [[["終", "お"], ["わり"]], "1589600"],
+      [[["ごろ"]], "1579080"],
+      [[["から"]]],
+      [[["、"]]],
+      [[["ずっと"]], "1006380"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["雨", "あめ"]], "1171900"],
+      [[["の"]]],
+      [[["日", "ひ"]], "1463770"],
+      [[["も"]]],
+      [[["、"]]],
+      [[["風", "かぜ"]], "1499720"],
+      [[["の"]]],
+      [[["日", "ひ"]], "1463770"],
+      [[["も"]]],
+      [[["。"]]]
+    ],
+    "わたしは目が悪く、顔が見えません。写真を撮りましたので、見ていただけますか。": [
+      [[["わたし"]]],
+      [[["は"]]],
+      [[["目", "め"], ["が"], ["悪", "わる"], ["く"]], "1911830"],
+      [[["、"]]],
+      [[["顔", "かお"]], "1217730"],
+      [[["が"]]],
+      [[["見", "み"], ["え"], ["ませ"], ["ん"]], "1259140"],
+      [[["。"]]],
+      [[["写真", "しゃしん"], ["を"], ["撮", "と"], ["り"], ["まし"], ["た"]], "1881690"],
+      [[["ので"]]],
+      [[["、"]]],
+      [[["見", "み"], ["て"]], "1259290"],
+      [[["いただけ"], ["ます"]], "1628260"],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "きっと、灯さんなのです。わたしが何か約束を破って、怒っているのでしょう。": [
+      [[["きっと"]], "1003430"],
+      [[["、"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["な"]]],
+      [[["の"]]],
+      [[["です"]]],
+      [[["。"]]],
+      [[["わたし"]]],
+      [[["が"]]],
+      [[["何", "なに"]], "1577100"],
+      [[["か"]]],
+      [[["約束", "やくそく"], ["を"], ["破", "やぶ"], ["っ"], ["て"]], "2100690"],
+      [[["、"]]],
+      [[["怒", "おこ"], ["っ"], ["て"], ["いる"]], "1445690"],
+      [[["の"]]],
+      [[["でしょ"]]],
+      [[["う"]]],
+      [[["。"]]]
+    ],
+    "怒っている人は、おじぎをしないと思います。": [
+      [[["怒", "おこ"], ["っ"], ["て"], ["いる"]], "1445690"],
+      [[["人", "ひと"]], "1580640"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["おじぎ"]]],
+      [[["を"]]],
+      [[["し"], ["ない"]], "1157170"],
+      [[["と"]]],
+      [[["思", "おも"], ["い"], ["ます"]], "1589350"],
+      [[["。"]]]
+    ],
+    "……言われてみれば、そうですね。": [
+      [[["…"]]],
+      [[["…"]]],
+      [[["言", "い"], ["わ"], ["れ"], ["て"], ["みれ"], ["ば"]], "1587040"],
+      [[["、"]]],
+      [[["そうですね"]], "2008670"],
+      [[["。"]]]
+    ],
+    "話しかけてみましたか？": [
+      [[["話", "はな"], ["しかけ"], ["て"], ["み"], ["まし"], ["た"]], "1562300"],
+      [[["か"]]],
+      [[["？"]]]
+    ],
+    "はい。三時間ほど天気の話をしました。返事はありませんでした。": [
+      [[["はい"]], "1010080"],
+      [[["。"]]],
+      [[["三", "さん"]], "1579350"],
+      [[["時間", "じかん"]], "1315920"],
+      [[["ほど"]]],
+      [[["天気", "てんき"]], "1438690"],
+      [[["の"]]],
+      [[["話", "はなし"], ["を"], ["し"], ["まし"], ["た"]], "2078760"],
+      [[["。"]]],
+      [[["返事", "へんじ"]], "1512220"],
+      [[["は"]]],
+      [[["あり"], ["ませ"], ["ん"], ["でし"], ["た"]], "1296400"],
+      [[["。"]]]
+    ],
+    "その携帯にも、灯さんの写真が残っているはずです。何か分かったら、教えてください。": [
+      [[["その"]], "1006830"],
+      [[["携帯", "けいたい"]], "1250680-1"],
+      [[["に"]]],
+      [[["も"]]],
+      [[["、"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["の"]]],
+      [[["写真", "しゃしん"]], "1321900"],
+      [[["が"]]],
+      [[["残", "のこ"], ["っ"], ["て"], ["いる"]], "1304510"],
+      [[["はず"]], "1476430"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["何", "なに"]], "1577100"],
+      [[["か"]]],
+      [[["分", "わ"], ["かっ"], ["たら"]], "1606560"],
+      [[["、"]]],
+      [[["教", "おし"], ["え"], ["て"], ["ください"]], "1236900"],
+      [[["。"]]]
+    ],
+    "看板……？　では、わたしは毎晩、板に頭を下げていたのですか。": [
+      [[["看板", "かんばん"]], "1213990"],
+      [[["…"]]],
+      [[["…"]]],
+      [[["？"]]],
+      [[["　"]]],
+      [[["では"]], "1008450"],
+      [[["、"]]],
+      [[["わたし"]]],
+      [[["は"]]],
+      [[["毎晩", "まいばん"]], "1524730"],
+      [[["、"]]],
+      [[["板", "いた"]], "1481350"],
+      [[["に"]]],
+      [[["頭", "あたま"]], "1582310"],
+      [[["を"]]],
+      [[["下", "さ"], ["げていた"]], "下げていた"],
+      [[["の"]]],
+      [[["です"]]],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "人形……。おしいような気がします。では、だれが、何のために置いたのでしょう。": [
+      [[["人形", "にんぎょう"]], "1367120"],
+      [[["…"]]],
+      [[["…"]]],
+      [[["。"]]],
+      [[["おしい"]]],
+      [[["よう"], ["な"], ["気", "き"], ["が"], ["し"], ["ます"]], "2839008"],
+      [[["。"]]],
+      [[["では"]], "1008450"],
+      [[["、"]]],
+      [[["だれ"]], "だれ"],
+      [[["が"]]],
+      [[["、"]]],
+      [[["何", "なに"]], "1577100"],
+      [[["の"]]],
+      [[["ため"]], "1157080-1"],
+      [[["に"]]],
+      [[["置", "お"], ["い"], ["た"]], "1421850"],
+      [[["の"]]],
+      [[["でしょ"]]],
+      [[["う"]]],
+      [[["。"]]]
+    ],
+    "幽霊なら、みんな知り合いです。あの方は、町内会でも見たことがありません。": [
+      [[["幽霊", "ゆうれい"]], "1540590"],
+      [[["なら"]]],
+      [[["、"]]],
+      [[["みんな"]], "1202150"],
+      [[["知", "し"], ["り"], ["合", "あ"], ["い"]], "1595070"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["あの"], ["方", "かた"]], "1000450"],
+      [[["は"]]],
+      [[["、"]]],
+      [
+        [
+          ["町内", "ちょうない"],
+          ["会", "かい"]
+        ],
+        "1776790"
+      ],
+      [[["で"]]],
+      [[["も"]]],
+      [[["見", "み"], ["た"]], "1259290"],
+      [[["こと"], ["が"], ["あり"], ["ませ"], ["ん"]], "1004540"],
+      [[["。"]]]
+    ],
+    "案山子？　ここは川です。畑はありません。": [
+      [[["案山子", "かかし"]], "1154840"],
+      [[["？"]]],
+      [[["　"]]],
+      [[["ここ"]], "1288810"],
+      [[["は"]]],
+      [[["川", "かわ"]], "1390020"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["畑", "はたけ"]], "1476520"],
+      [[["は"]]],
+      [[["あり"], ["ませ"], ["ん"]], "1296400"],
+      [[["。"]]]
+    ],
+    "「着」ですか？　手と目で「看」、と灯さんに習いました。": [
+      [[["「"]]],
+      [[["着", "ちゃく"]]],
+      [[["」"]]],
+      [[["です"]]],
+      [[["か"]]],
+      [[["？"]]],
+      [[["　"]]],
+      [[["手", "て"]], "1327190"],
+      [[["と"]]],
+      [[["目", "め"]], "1604890-16"],
+      [[["で"]]],
+      [[["「"]]],
+      [[["看", "み"]], "1213770"],
+      [[["」"]]],
+      [[["、"]]],
+      [[["と"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["に"]]],
+      [[["習", "なら"], ["い"], ["まし"], ["た"]], "1333070"],
+      [[["。"]]]
+    ],
+    "版画の「版」ですね。木でできた「いた」のほうではありませんか。": [
+      [[["版画", "はんが"]], "1481510"],
+      [[["の"]]],
+      [[["「"]]],
+      [[["版", "ばん"]], "1481480"],
+      [[["」"]]],
+      [[["です"]]],
+      [[["ね"]]],
+      [[["。"]]],
+      [[["木", "き"]], "1534520"],
+      [[["で"]]],
+      [[["でき"], ["た"]], "1340450"],
+      [[["「"]]],
+      [[["い"], ["た"]], "1577980"],
+      [[["」"]]],
+      [[["の"]]],
+      [[["ほう"]]],
+      [[["で"]]],
+      [[["は"]]],
+      [[["あり"], ["ませ"], ["ん"]], "1296400"],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "うーん、向こう岸のあれとは、違うようです。灯さんの写真も、見ていただけますか。": [
+      [[["うーん"]], "2002400"],
+      [[["、"]]],
+      [[["向", "む"], ["こう"], ["岸", "ぎし"]], "1277150"],
+      [[["の"]]],
+      [[["あれ"]], "1000580"],
+      [[["と"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["違", "ちが"], ["う"]], "1158880"],
+      [[["よう"]], "1605840"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["の"]]],
+      [[["写真", "しゃしん"]], "1321900"],
+      [[["も"]]],
+      [[["、"]]],
+      [[["見", "み"], ["て"]], "1259290"],
+      [[["いただけ"], ["ます"]], "1628260"],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "礼儀正しい板でしたね。": [
+      [[["礼儀", "れいぎ"], ["正", "ただ"], ["しい"]], "1557490"],
+      [[["板", "いた"]], "1481350"],
+      [[["でし"]]],
+      [[["た"]]],
+      [[["ね"]]],
+      [[["。"]]]
+    ],
+    "なぐさめになっておりません。": [
+      [[["なぐさめ"]]],
+      [[["に"]]],
+      [[["なっ"], ["て"], ["おり"], ["ませ"], ["ん"]], "1375610"],
+      [[["。"]]]
+    ],
+    "だれにも言いません。": [
+      [[["だれ"]], "だれ"],
+      [[["に"]]],
+      [[["も"]]],
+      [[["言", "い"], ["い"], ["ませ"], ["ん"]], "1587040"],
+      [[["。"]]]
+    ],
+    "……ありがとうございます。特に、垢田くんには言わないでください。": [
+      [[["…"]]],
+      [[["…"]]],
+      [[["ありがとう"], ["ござい"], ["ます"]], "1541040"],
+      [[["。"]]],
+      [[["特", "とく"], ["に"]], "1454670"],
+      [[["、"]]],
+      [[["垢田", "あかだ"], ["くん"]], "垢田くん"],
+      [[["に"]]],
+      [[["は"]]],
+      [[["言", "い"], ["わ"], ["ない"], ["で"], ["ください"]], "1587040"],
+      [[["。"]]]
+    ],
+    "しかし、なぜそんなものが、川に立っているのでしょう。": [
+      [[["しかし"]], "1505990"],
+      [[["、"]]],
+      [[["なぜ"]], "1577120"],
+      [[["そんな"], ["もの"]], "そんなもの"],
+      [[["が"]]],
+      [[["、"]]],
+      [[["川", "かわ"]], "1390020"],
+      [[["に"]]],
+      [[["立", "た"], ["っ"], ["て"], ["いる"]], "1597040"],
+      [[["の"]]],
+      [[["でしょ"]]],
+      [[["う"]]],
+      [[["。"]]]
+    ],
+    "工事ですか。なるほど、頭を下げて、みなさんにあやまっているのですね。": [
+      [[["工事", "こうじ"]], "1278130"],
+      [[["です"]]],
+      [[["か"]]],
+      [[["。"]]],
+      [[["なるほど"]], "1375820"],
+      [[["、"]]],
+      [[["頭", "あたま"]], "1582310"],
+      [[["を"]]],
+      [[["下", "さ"], ["げて"]], "下げて"],
+      [[["、"]]],
+      [[["みなさん"]]],
+      [[["に"]]],
+      [[["あやまっ"]]],
+      [[["て"]]],
+      [[["いる"]], "1577980"],
+      [[["の"]]],
+      [[["です"]]],
+      [[["ね"]]],
+      [[["。"]]]
+    ],
+    "撤去……取りのける工事なのですね。それで、頭を下げてあやまっている、と。": [
+      [[["撤去", "てっきょ"]], "1437720"],
+      [[["…"]]],
+      [[["…"]]],
+      [[["取", "と"], ["りのける"]], "2835033"],
+      [[["工事", "こうじ"]], "1278130"],
+      [[["な"]]],
+      [[["の"]]],
+      [[["です"]]],
+      [[["ね"]]],
+      [[["。"]]],
+      [[["それで"]], "1007000"],
+      [[["、"]]],
+      [[["頭", "あたま"]], "1582310"],
+      [[["を"]]],
+      [[["下", "さ"], ["げて"]], "下げて"],
+      [[["あやまっ"]]],
+      [[["て"]]],
+      [[["いる"]], "1577980"],
+      [[["、"]]],
+      [[["と"]]],
+      [[["。"]]]
+    ],
+    "「公示」……みんなに公に知らせること、ですね。読み方は同じですが、何かを作ったり、直したりする字では？": [
+      [[["「"]]],
+      [[["公示", "こうじ"]], "1273810"],
+      [[["」"]]],
+      [[["…"]]],
+      [[["…"]]],
+      [[["みんな"]], "1202150"],
+      [[["に"]]],
+      [[["公", "おおやけ"]], "1273170"],
+      [[["に"]]],
+      [[["知", "し"], ["らせる"]], "1420410"],
+      [[["こと"]], "1313580"],
+      [[["、"]]],
+      [[["です"]]],
+      [[["ね"]]],
+      [[["。"]]],
+      [[["読", "よ"], ["み"], ["方", "かた"]], "1456330"],
+      [[["は"]]],
+      [[["同", "おな"], ["じ"]], "1451750"],
+      [[["です"]]],
+      [[["が"]]],
+      [[["、"]]],
+      [[["何", "なに"]], "1577100"],
+      [[["か"]]],
+      [[["を"]]],
+      [[["作", "つく"], ["っ"]], "1597890"],
+      [[["たり"]]],
+      [[["、"]]],
+      [[["直", "なお"], ["し"]], "1599390"],
+      [[["たり"]]],
+      [[["する"]], "1157170"],
+      [[["字", "じ"]], "1315130"],
+      [[["で"]]],
+      [[["は"]]],
+      [[["？"]]]
+    ],
+    "おしいです。「字」ではなく、「事」ではありませんか。": [
+      [[["おしい"]]],
+      [[["です"]]],
+      [[["。"]]],
+      [[["「"]]],
+      [[["字", "じ"]], "1315130"],
+      [[["」"]]],
+      [[["で"]]],
+      [[["は"]]],
+      [[["なく"]]],
+      [[["、"]]],
+      [[["「"]]],
+      [[["事", "こと"]], "1313580"],
+      [[["」"]]],
+      [[["で"]]],
+      [[["は"]]],
+      [[["あり"], ["ませ"], ["ん"]], "1296400"],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "それは、看板に書いてある言葉でしょうか。もう一度、見ていただけますか。": [
+      [[["それ"]], "1006970"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["看板", "かんばん"]], "1213990"],
+      [[["に"]]],
+      [[["書", "か"], ["い"], ["て"], ["ある"]], "1343950"],
+      [[["言葉", "ことば"]], "1264540-1"],
+      [[["でしょ"]]],
+      [[["う"]]],
+      [[["か"]]],
+      [[["。"]]],
+      [[["もう"], ["一度", "いちど"]], "2005860"],
+      [[["、"]]],
+      [[["見", "み"], ["て"]], "1259290"],
+      [[["いただけ"], ["ます"]], "1628260"],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "四月の終わりまで、あの板は頭を下げ続けるのですね。わたしは、どうすれば……。": [
+      [[["四月", "しがつ"]], "1307180"],
+      [[["の"]]],
+      [[["終", "お"], ["わり"]], "1589600"],
+      [[["まで"]]],
+      [[["、"]]],
+      [[["あの"]], "1000420"],
+      [[["板", "いた"]], "1481350"],
+      [[["は"]]],
+      [[["頭", "あたま"]], "1582310"],
+      [[["を"]]],
+      [[["下", "さ"], ["げ"], ["続", "つづ"], ["ける"]], "下げ続ける"],
+      [[["の"]]],
+      [[["です"]]],
+      [[["ね"]]],
+      [[["。"]]],
+      [[["わたし"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["どう"]], "1008910"],
+      [[["すれ"], ["ば"]], "1157170"],
+      [[["…"]]],
+      [[["…"]]],
+      [[["。"]]]
+    ],
+    "目を閉じて歩いてください。": [
+      [[["目", "め"], ["を"], ["閉", "と"], ["じ"], ["て"]], "2670060"],
+      [[["歩", "ある"], ["い"], ["て"], ["ください"]], "1514320"],
+      [[["。"]]]
+    ],
+    "やってみます。……川に落ちました。河童なので、平気ですが。": [
+      [[["やっ"], ["て"], ["み"], ["ます"]], "2059360"],
+      [[["。"]]],
+      [[["…"]]],
+      [[["…"]]],
+      [[["川", "かわ"]], "1390020"],
+      [[["に"]]],
+      [[["落", "お"], ["ち"], ["まし"], ["た"]], "1548550"],
+      [[["。"]]],
+      [[["河童", "かっぱ"]], "1193540"],
+      [[["な"]]],
+      [[["ので"]]],
+      [[["、"]]],
+      [[["平気", "へいき"]], "1507180"],
+      [[["です"]]],
+      [[["が"]]],
+      [[["。"]]]
+    ],
+    "でも、落ちながら考えました。板は、おじぎを「して」いるのでしょうか。": [
+      [[["でも"]], "1008460"],
+      [[["、"]]],
+      [[["落", "お"], ["ち"]], "1548550"],
+      [[["ながら"]]],
+      [[["考", "かんが"], ["え"], ["まし"], ["た"]], "1281020"],
+      [[["。"]]],
+      [[["板", "いた"]], "1481350"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["おじぎ"]]],
+      [[["を"]]],
+      [[["「"]]],
+      [[["し"], ["て"]], "1157170"],
+      [[["」"]]],
+      [[["いる"]], "1577980"],
+      [[["の"]]],
+      [[["でしょ"]]],
+      [[["う"]]],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "板は、あなたにおじぎをしているわけではありません。": [
+      [[["板", "いた"]], "1481350"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["あなた"]], "1223615"],
+      [[["に"]]],
+      [[["おじぎ"]]],
+      [[["を"]]],
+      [[["し"], ["て"], ["いる"]], "1157170"],
+      [[["わけ"]]],
+      [[["で"]]],
+      [[["は"]]],
+      [[["あり"], ["ませ"], ["ん"]], "1296400"],
+      [[["。"]]]
+    ],
+    "板は、そういう形に作られているだけです。ならば、返さなくてもいい。決まりの外です！": [
+      [[["板", "いた"]], "1481350"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["そういう"]], "1394680"],
+      [[["形", "かたち"]], "1250220"],
+      [[["に"]]],
+      [[["作", "つく"], ["ら"], ["れ"], ["て"], ["いる"]], "1597890"],
+      [[["だけ"]]],
+      [[["です"]]],
+      [[["。"]]],
+      [[["ならば"]], "1009470"],
+      [[["、"]]],
+      [[["返", "かえ"], ["さ"], ["なく"], ["て"]], "1512130"],
+      [[["も"]]],
+      [[["いい"]], "2820690"],
+      [[["。"]]],
+      [[["決", "き"], ["まり"]], "1609660"],
+      [[["の"]]],
+      [[["外", "そと"]], "1203250"],
+      [[["です"]]],
+      [[["！"]]]
+    ],
+    "水が、こぼれません。二週間ぶりに、まっすぐ立っております。": [
+      [[["水", "みず"]], "1371260"],
+      [[["が"]]],
+      [[["、"]]],
+      [[["こぼれ"], ["ませ"], ["ん"]], "1557650"],
+      [[["。"]]],
+      [
+        [
+          ["二", "に"],
+          ["週間", "しゅうかん"]
+        ],
+        "1461990"
+      ],
+      [[["ぶり"]], "ぶり"],
+      [[["に"]]],
+      [[["、"]]],
+      [[["まっすぐ"]], "1580600"],
+      [[["立", "た"], ["っ"], ["て"], ["おり"], ["ます"]], "1597040"],
+      [[["。"]]]
+    ],
+    "お礼に、きゅうりを一本、その携帯につけておきました。": [
+      [[["お"], ["礼", "れい"]], "1270810"],
+      [[["に"]]],
+      [[["、"]]],
+      [[["きゅうり"]], "1591500"],
+      [[["を"]]],
+      [[["一本", "いっぽん"]], "1166600"],
+      [[["、"]]],
+      [[["その"]], "1006830"],
+      [[["携帯", "けいたい"]], "1250680-1"],
+      [[["に"]]],
+      [[["つけ"], ["て"], ["おき"], ["まし"], ["た"]], "1495770"],
+      [[["。"]]]
+    ],
+    "いつの間に？": [[[["いつの"], ["間", "ま"], ["に"]], "2842833"], [[["？"]]]],
+    "河童は、手が長いのです。": [
+      [[["河童", "かっぱ"]], "1193540"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["手", "て"]], "1327190"],
+      [[["が"]]],
+      [[["長", "なが"], ["い"]], "1429750"],
+      [[["の"]]],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "ありがとうございます。ところで、灯さんのことですが。": [
+      [[["ありがとう"], ["ござい"], ["ます"]], "1541040"],
+      [[["。"]]],
+      [[["ところで"]], "1343110"],
+      [[["、"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["の"]]],
+      [[["こと"]], "1313580"],
+      [[["です"]]],
+      [[["が"]]],
+      [[["。"]]]
+    ],
+    "はい。お話ししなければなりません。": [
+      [[["はい"]], "1010080"],
+      [[["。"]]],
+      [[["お"], ["話", "はな"], ["し"]], "お話し"],
+      [[["し"], ["なけれ"], ["ば"], ["なり"], ["ませ"], ["ん"]], "1157170"],
+      [[["。"]]]
+    ],
+    "灯さんは、川の向こうの塔で働いていました。わたしたちのメールが届くのは、灯さんのおかげです。": [
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["川", "かわ"]], "1390020"],
+      [[["の"]]],
+      [[["向", "む"], ["こう"]], "1277140"],
+      [[["の"]]],
+      [[["塔", "とう"]], "1446740"],
+      [[["で"]]],
+      [[["働", "はたら"], ["い"], ["て"], ["い"], ["まし"], ["た"]], "1451150"],
+      [[["。"]]],
+      [[["わたし"]]],
+      [[["たち"]], "1416220"],
+      [[["の"]]],
+      [[["メール"]], "1132620"],
+      [[["が"]]],
+      [[["届", "とど"], ["く"]], "1457200"],
+      [[["の"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["の"]]],
+      [[["おかげ"]], "1001640"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "三月三十一日の夜、古い電波が止まる日でした。灯さんは橋を渡って、塔へ行きました。": [
+      [[["三月", "さんがつ"]], "1300250"],
+      [[["三十一日", "さんじゅういちにち"]], "三十一日"],
+      [[["の"]]],
+      [[["夜", "よる"]], "1536350"],
+      [[["、"]]],
+      [[["古", "ふる"], ["い"]], "1265070"],
+      [[["電波", "でんぱ"]], "1443720"],
+      [[["が"]]],
+      [[["止", "と"], ["まる"]], "1310620"],
+      [[["日", "ひ"]], "1463770"],
+      [[["でし"]]],
+      [[["た"]]],
+      [[["。"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["は"]]],
+      [[["橋", "はし"]], "1237410"],
+      [[["を"]]],
+      [[["渡", "わた"], ["っ"], ["て"]], "1444680"],
+      [[["、"]]],
+      [[["塔", "とう"]], "1446740"],
+      [[["へ"]]],
+      [[["行", "い"], ["き"], ["まし"], ["た"]], "1578850"],
+      [[["。"]]]
+    ],
+    "そして、帰ってきませんでした。": [
+      [[["そして"]], "1006730"],
+      [[["、"]]],
+      [[["帰", "かえ"], ["っ"], ["て"], ["き"], ["ませ"], ["ん"], ["でし"], ["た"]], "1864140"],
+      [[["。"]]]
+    ],
+    "どうして止めなかったんですか？": [
+      [[["どうして"]], "1466940-1"],
+      [[["止", "と"], ["め"], ["なかっ"], ["た"]], "1310670"],
+      [[["ん"]]],
+      [[["です"]]],
+      [[["か"]]],
+      [[["？"]]]
+    ],
+    "止めました。でも、灯さんは笑って、「すぐ戻る」と。": [
+      [[["止", "と"], ["め"], ["まし"], ["た"]], "1310670"],
+      [[["。"]]],
+      [[["でも"]], "1008460"],
+      [[["、"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["は"]]],
+      [[["笑", "わら"], ["っ"], ["て"]], "1351360"],
+      [[["、"]]],
+      [[["「"]]],
+      [[["すぐ"]], "1430610"],
+      [[["戻", "もど"], ["る"]], "1535880"],
+      [[["」"]]],
+      [[["と"]]],
+      [[["。"]]]
+    ],
+    "警察には言いましたか？": [
+      [[["警察", "けいさつ"]], "1252390"],
+      [[["に"]]],
+      [[["は"]]],
+      [[["言", "い"], ["い"], ["まし"], ["た"]], "1587040"],
+      [[["か"]]],
+      [[["？"]]]
+    ],
+    "河童の話を聞いてくれる警察があれば、教えてください。": [
+      [[["河童", "かっぱ"]], "1193540"],
+      [[["の"]]],
+      [[["話", "はなし"]], "1600900"],
+      [[["を"]]],
+      [[["聞", "き"], ["い"], ["て"], ["くれる"]], "1591110-2"],
+      [[["警察", "けいさつ"]], "1252390"],
+      [[["が"]]],
+      [[["あれ"], ["ば"]], "1296400"],
+      [[["、"]]],
+      [[["教", "おし"], ["え"], ["て"], ["ください"]], "1236900"],
+      [[["。"]]]
+    ],
+    "灯さんは、いつもメモを書いていました。でも、四つの数字で鍵がかかっています。": [
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["いつも"]], "1188890"],
+      [[["メモ"]], "1133830"],
+      [[["を"]]],
+      [[["書", "か"], ["い"], ["て"], ["い"], ["まし"], ["た"]], "1343950"],
+      [[["。"]]],
+      [[["でも"]], "1008460"],
+      [[["、"]]],
+      [[["四", "よっ"], ["つ"]], "1307040"],
+      [[["の"]]],
+      [[["数字", "すうじ"]], "1373060"],
+      [[["で"]]],
+      [[["鍵", "かぎ"], ["が"], ["かかっ"], ["て"], ["い"], ["ます"]], "2089720"],
+      [[["。"]]]
+    ],
+    "その数字は、わたしと約束をした日だと聞きました。": [
+      [[["その"]], "1006830"],
+      [[["数字", "すうじ"]], "1373060"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["わたし"]]],
+      [[["と"]]],
+      [[["約束", "やくそく"]], "1538130"],
+      [[["を"]]],
+      [[["し"], ["た"]], "1157170"],
+      [[["日", "ひ"]], "1463770"],
+      [[["だ"]]],
+      [[["と"]]],
+      [[["聞", "き"], ["き"], ["まし"], ["た"]], "1591110-2"],
+      [[["。"]]]
+    ],
+    "花火大会の次の日です。朝から二人で、川のごみを拾いました。": [
+      [[["花火大会", "はなびたいかい"]], "花火大会"],
+      [[["の"]]],
+      [[["次", "つぎ"]], "1316380"],
+      [[["の"]]],
+      [[["日", "ひ"]], "1463770"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["朝", "あさ"]], "1428280"],
+      [[["から"]]],
+      [[["二人", "ふたり"]], "二人"],
+      [[["で"]]],
+      [[["、"]]],
+      [[["川", "かわ"]], "1390020"],
+      [[["の"]]],
+      [[["ごみ"]], "1369900"],
+      [[["を"]]],
+      [[["拾", "ひろ"], ["い"], ["まし"], ["た"]], "1332570"],
+      [[["。"]]]
+    ],
+    "開きましたか。……そうですか。約束を、覚えていてくれたのですね。": [
+      [[["開", "あ"], ["きました"]], "開きました"],
+      [[["か"]]],
+      [[["。"]]],
+      [[["…"]]],
+      [[["…"]]],
+      [[["そう"]], "1006610"],
+      [[["です"]]],
+      [[["か"]]],
+      [[["。"]]],
+      [[["約束", "やくそく"]], "1538130"],
+      [[["を"]]],
+      [[["、"]]],
+      [[["覚", "おぼ"], ["え"], ["て"], ["い"], ["て"], ["くれ"], ["た"]], "1206050"],
+      [[["の"]]],
+      [[["です"]]],
+      [[["ね"]]],
+      [[["。"]]]
+    ],
+    "ほかには、何と書いてありますか。灯さんは、何を集めていたのでしょう。": [
+      [[["ほか"]]],
+      [[["に"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["何", "なん"], ["と"]], "1188410"],
+      [[["書", "か"], ["い"], ["て"], ["あり"], ["ます"]], "1343950"],
+      [[["か"]]],
+      [[["。"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["何", "なに"]], "1577100"],
+      [[["を"]]],
+      [[["集", "あつ"], ["め"], ["て"], ["い"], ["た"]], "1333560"],
+      [[["の"]]],
+      [[["でしょ"]]],
+      [[["う"]]],
+      [[["。"]]]
+    ],
+    "話……。それも、百。": [
+      [[["話", "はなし"]], "1600900"],
+      [[["…"]]],
+      [[["…"]]],
+      [[["。"]]],
+      [[["それ"]], "1006970"],
+      [[["も"]]],
+      [[["、"]]],
+      [[["百", "ひゃく"]], "1488000"],
+      [[["。"]]]
+    ],
+    "「語」も言葉の字ですが、右側が違います。舌のほうではありませんか。": [
+      [[["「"]]],
+      [[["語", "ご"]], "語"],
+      [[["」"]]],
+      [[["も"]]],
+      [[["言葉", "ことば"]], "1264540-1"],
+      [[["の"]]],
+      [[["字", "じ"]], "1315130"],
+      [[["です"]]],
+      [[["が"]]],
+      [[["、"]]],
+      [[["右側", "みぎがわ"]], "1576400"],
+      [[["が"]]],
+      [[["違", "ちが"], ["い"], ["ます"]], "1158880"],
+      [[["。"]]],
+      [[["舌", "した"]], "1387010"],
+      [[["の"]]],
+      [[["ほう"]]],
+      [[["で"]]],
+      [[["は"]]],
+      [[["あり"], ["ませ"], ["ん"]], "1296400"],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "つめるほうの字です。何を箱につめたのですか。": [
+      [[["つめる"]], "つめる"],
+      [[["ほう"]]],
+      [[["の"]]],
+      [[["字", "じ"]], "1315130"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["何", "なに"]], "1577100"],
+      [[["を"]]],
+      [[["箱", "はこ"]], "1585650"],
+      [[["に"]]],
+      [[["つめ"], ["た"]], "1567230"],
+      [[["の"]]],
+      [[["です"]]],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "花も好きな人でした。でも、鍵をかけるほどのことでしょうか。": [
+      [[["花", "はな"]], "1194500"],
+      [[["も"]]],
+      [[["好", "す"], ["き"]], "1277450"],
+      [[["な"]]],
+      [[["人", "ひと"]], "1580640"],
+      [[["でし"]]],
+      [[["た"]]],
+      [[["。"]]],
+      [[["でも"]], "1008460"],
+      [[["、"]]],
+      [[["鍵", "かぎ"], ["を"], ["かける"]], "1260500"],
+      [[["ほど"]]],
+      [[["の"]]],
+      [[["こと"]], "1313580"],
+      [[["でしょ"]]],
+      [[["う"]]],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "それは、メモに書いてありましたか？": [
+      [[["それ"]], "1006970"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["メモ"]], "1133830"],
+      [[["に"]]],
+      [[["書", "か"], ["い"], ["て"], ["あり"], ["まし"], ["た"]], "1343950"],
+      [[["か"]]],
+      [[["？"]]]
+    ],
+    "いけません。百物語は、百まで話してはいけないのです。": [
+      [[["いけ"], ["ませ"], ["ん"]], "1612750"],
+      [[["。"]]],
+      [[["百物語", "ひゃくものがたり"]], "百物語"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["百", "ひゃく"]], "1488000"],
+      [[["まで"]]],
+      [[["話", "はな"], ["し"], ["て"]], "1562350"],
+      [[["は"]]],
+      [[["いけ"]]],
+      [[["ない"]]],
+      [[["の"]]],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "九十九でやめて、朝を待つ。最後の灯りが消えると、本当に「何か」が来ますから。": [
+      [[["九十九", "きゅうじゅうきゅう"]], "九十九"],
+      [[["で"]]],
+      [[["やめ"], ["て"]], "1310680"],
+      [[["、"]]],
+      [[["朝", "あさ"]], "1428280"],
+      [[["を"]]],
+      [[["待", "ま"], ["つ"]], "1410590"],
+      [[["。"]]],
+      [[["最後", "さいご"]], "1293810"],
+      [[["の"]]],
+      [[["灯", "あか"], ["り"]], "1586210"],
+      [[["が"]]],
+      [[["消", "き"], ["える"]], "1350040"],
+      [[["と"]]],
+      [[["、"]]],
+      [[["本当", "ほんとう"], ["に"]], "1611580"],
+      [[["「"]]],
+      [[["何", "なに"]], "1577100"],
+      [[["か"]]],
+      [[["」"]]],
+      [[["が"]]],
+      [[["来", "き"], ["ます"]], "1547720"],
+      [[["から"]]],
+      [[["。"]]]
+    ],
+    "灯さんは、九十八まで集めていました。": [
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["九十八", "きゅうじゅうはち"]], "九十八"],
+      [[["まで"]]],
+      [[["集", "あつ"], ["め"], ["て"], ["い"], ["まし"], ["た"]], "1333560"],
+      [[["。"]]]
+    ],
+    "……あと一つで、九十九ですね。": [
+      [[["…"]]],
+      [[["…"]]],
+      [[["あと"]]],
+      [[["一", "ひと"], ["つ"]], "1160820"],
+      [[["で"]]],
+      [[["、"]]],
+      [[["九十九", "きゅうじゅうきゅう"]], "九十九"],
+      [[["です"]]],
+      [[["ね"]]],
+      [[["。"]]]
+    ],
+    "最後に、一つだけ。四月に入ってから、灯さんのメールをもらった者がいるのです。": [
+      [[["最後", "さいご"]], "1293810"],
+      [[["に"]]],
+      [[["、"]]],
+      [[["一", "ひと"], ["つ"]], "1160820"],
+      [[["だけ"]]],
+      [[["。"]]],
+      [[["四月", "しがつ"]], "1307180"],
+      [[["に"]]],
+      [[["入", "はい"], ["っ"], ["て"]], "1465590"],
+      [[["から"]]],
+      [[["、"]]],
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["の"]]],
+      [[["メール"]], "1132620"],
+      [[["を"]]],
+      [[["もらっ"], ["た"]], "1535910"],
+      [[["者", "もの"]], "1322990"],
+      [[["が"]]],
+      [[["いる"]], "1577980"],
+      [[["の"]]],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "灯さんが消えたのは、三月三十一日です。その携帯は、道に落ちていた。": [
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["が"]]],
+      [[["消", "き"], ["え"], ["た"]], "1350040"],
+      [[["の"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["三月", "さんがつ"]], "1300250"],
+      [[["三十一日", "さんじゅういちにち"]], "三十一日"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["その"]], "1006830"],
+      [[["携帯", "けいたい"]], "1250680-1"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["道", "みち"]], "1454080"],
+      [[["に"]]],
+      [[["落", "お"], ["ち"], ["て"], ["い"], ["た"]], "1548550"],
+      [[["。"]]]
+    ],
+    "では、そのメールは、だれが送ったのでしょう。": [
+      [[["では"]], "1008450"],
+      [[["、"]]],
+      [[["その"]], "1006830"],
+      [[["メール"]], "1132620"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["だれ"]], "だれ"],
+      [[["が"]]],
+      [[["送", "おく"], ["っ"], ["た"]], "1402730"],
+      [[["の"]]],
+      [[["でしょ"]]],
+      [[["う"]]],
+      [[["。"]]]
+    ],
+    "やっほー、灯ちゃん！　垢田だよ。ひま？": [
+      [[["やっ"], ["ほ"], ["ー"]], "2415430"],
+      [[["、"]]],
+      [[["灯", "あかり"], ["ちゃん"]], "灯ちゃん"],
+      [[["！"]]],
+      [[["　"]]],
+      [[["垢田", "あかだ"]], "垢田"],
+      [[["だ"]]],
+      [[["よ"]]],
+      [[["。"]]],
+      [[["ひま"]]],
+      [[["？"]]]
+    ],
+    "灯さんは、今いません。代わりの者です。": [
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["今", "いま"]], "1288850"],
+      [[["い"], ["ませ"], ["ん"]], "1577980"],
+      [[["。"]]],
+      [[["代", "か"], ["わり"]], "1590770"],
+      [[["の"]]],
+      [[["者", "もの"]], "1322990"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "え、代わり？　まあいいや。字、読める人？": [
+      [[["え"]]],
+      [[["、"]]],
+      [[["代", "か"], ["わり"]], "1590770"],
+      [[["？"]]],
+      [[["　"]]],
+      [[["まあ"]], "1012050"],
+      [[["いい"]], "2820690"],
+      [[["や"]]],
+      [[["。"]]],
+      [[["字", "じ"]], "1315130"],
+      [[["、"]]],
+      [[["読", "よ"], ["める"]], "2859455"],
+      [[["人", "ひと"]], "1580640"],
+      [[["？"]]]
+    ],
+    "ひまです。": [[[["ひま"]]], [[["です"]]], [[["。"]]]],
+    "よかった！　あれ、なんか、いつもと感じが違うね。まあいいや。": [
+      [[["よかっ"]]],
+      [[["た"]]],
+      [[["！"]]],
+      [[["　"]]],
+      [[["あれ"]], "1000580"],
+      [[["、"]]],
+      [[["なんか"]]],
+      [[["、"]]],
+      [[["いつも"]], "1188890"],
+      [[["と"]]],
+      [[["感", "かん"], ["じ"]], "1212250"],
+      [[["が"]]],
+      [[["違", "ちが"], ["う"]], "1158880"],
+      [[["ね"]]],
+      [[["。"]]],
+      [[["まあ"]], "1012050"],
+      [[["いい"]], "2820690"],
+      [[["や"]]],
+      [[["。"]]]
+    ],
+    "ぼくね、夜中に銭湯のおふろをなめて、きれいにしてるの。趣味で。": [
+      [[["ぼく"]]],
+      [[["ね"]]],
+      [[["、"]]],
+      [[["夜中", "よなか"]], "夜中"],
+      [[["に"]]],
+      [[["銭湯", "せんとう"]], "1392420"],
+      [[["の"]]],
+      [[["お"]]],
+      [[["ふろ"]]],
+      [[["を"]]],
+      [[["なめ"]]],
+      [[["て"]]],
+      [[["、"]]],
+      [[["きれい"]]],
+      [[["に"]]],
+      [[["し"], ["てる"]], "1157170"],
+      [[["の"]]],
+      [[["。"]]],
+      [[["趣味", "しゅみ"]], "1329000"],
+      [[["で"]]],
+      [[["。"]]]
+    ],
+    "……おなか、こわしませんか？": [
+      [[["…"]]],
+      [[["…"]]],
+      [[["おなか"]]],
+      [[["、"]]],
+      [[["こわし"]]],
+      [[["ませ"]]],
+      [[["ん"]]],
+      [[["か"]]],
+      [[["？"]]]
+    ],
+    "ぜんぜん！　垢嘗だもん。古いおふろほど、味が深いよ。": [
+      [[["ぜんぜん"]]],
+      [[["！"]]],
+      [[["　"]]],
+      [[["垢嘗", "あかなめ"]], "垢嘗"],
+      [[["だ"]]],
+      [[["もん"]], "もん"],
+      [[["。"]]],
+      [[["古", "ふる"], ["い"]], "1265070"],
+      [[["お"]]],
+      [[["ふろ"]]],
+      [[["ほど"]]],
+      [[["、"]]],
+      [[["味", "あじ"]], "1526960"],
+      [[["が"]]],
+      [[["深", "ふか"], ["い"]], "1362640"],
+      [[["よ"]]],
+      [[["。"]]]
+    ],
+    "お店の人は知っていますか？": [
+      [[["お"], ["店", "みせ"]], "2842661"],
+      [[["の"]]],
+      [[["人", "ひと"]], "1580640"],
+      [[["は"]]],
+      [[["知", "し"], ["っ"], ["て"], ["い"], ["ます"]], "1420470"],
+      [[["か"]]],
+      [[["？"]]]
+    ],
+    "朝、ピカピカだねって喜んでる。だれがやったかは、知らないと思う。": [
+      [[["朝", "あさ"]], "1428280"],
+      [[["、"]]],
+      [[["ピカピカ"]], "1010830"],
+      [[["だ"]]],
+      [[["ね"]]],
+      [[["って"]]],
+      [[["喜", "よろこ"], ["ん"], ["でる"]], "1218760"],
+      [[["。"]]],
+      [[["だれ"]], "だれ"],
+      [[["が"]]],
+      [[["やっ"], ["た"]], "1012980"],
+      [[["か"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["知", "し"], ["ら"], ["ない"]], "1420420"],
+      [[["と"]]],
+      [[["思", "おも"], ["う"]], "1589350"],
+      [[["。"]]]
+    ],
+    "でもね、三日前から「亀の湯」が真っ暗なんだ。入口に紙がはってある。": [
+      [[["でも"]], "1008460"],
+      [[["ね"]]],
+      [[["、"]]],
+      [[["三日", "みっか"]], "1301330"],
+      [[["前", "まえ"]], "1392580"],
+      [[["から"]]],
+      [[["「"]]],
+      [[["亀", "かめ"], ["の"], ["湯", "ゆ"]], "亀の湯"],
+      [[["」"]]],
+      [[["が"]]],
+      [[["真", "ま"], ["っ"], ["暗", "くら"]], "1363190"],
+      [[["な"]]],
+      [[["ん"]]],
+      [[["だ"]]],
+      [[["。"]]],
+      [[["入口", "いりぐち"]], "1582820"],
+      [[["に"]]],
+      [[["紙", "かみ"]], "1311530"],
+      [[["が"]]],
+      [[["はっ"], ["て"]], "はって"],
+      [[["ある"]], "1296400"],
+      [[["。"]]]
+    ],
+    "ぼく、漢字が苦手でさ。もう二度と開かないって意味だったら、どうしよう。": [
+      [[["ぼく"]]],
+      [[["、"]]],
+      [[["漢字", "かんじ"]], "1213170"],
+      [[["が"]]],
+      [[["苦手", "にがて"]], "1244470"],
+      [[["で"]]],
+      [[["さ"]]],
+      [[["。"]]],
+      [[["もう"]], "1012480"],
+      [[["二度", "にど"], ["と"]], "2110850"],
+      [[["開", "あ"], ["かない"]], "開かない"],
+      [[["って"]]],
+      [[["意味", "いみ"]], "1156800"],
+      [[["だっ"]]],
+      [[["たら"]]],
+      [[["、"]]],
+      [[["どう"], ["しよ"], ["う"]], "2089660"],
+      [[["。"]]]
+    ],
+    "きゅうぎょう……休むってこと？　じゃあ、また開くの？": [
+      [[["きゅう"], ["ぎょ"], ["う"]], "きゅうぎょう"],
+      [[["…"]]],
+      [[["…"]]],
+      [[["休", "やす"], ["むってこと"]], "休むってこと"],
+      [[["？"]]],
+      [[["　"]]],
+      [[["じゃあ"]], "1005900"],
+      [[["、"]]],
+      [[["また"]], "1524930"],
+      [[["開", "あ"], ["く"]], "開く"],
+      [[["の"]]],
+      [[["？"]]]
+    ],
+    "それ、「からだ」って字じゃない？　ぼくでも分かるよ。線が一本多いもん。": [
+      [[["それ"]], "1006970"],
+      [[["、"]]],
+      [[["「"]]],
+      [[["から"]]],
+      [[["だ"]]],
+      [[["」"]]],
+      [[["って"]]],
+      [[["字", "じ"]], "1315130"],
+      [[["じゃ"]]],
+      [[["ない"]]],
+      [[["？"]]],
+      [[["　"]]],
+      [[["ぼく"]]],
+      [[["で"]]],
+      [[["も"]]],
+      [[["分", "わ"], ["かる"]], "1606560"],
+      [[["よ"]]],
+      [[["。"]]],
+      [[["線", "せん"]], "線"],
+      [[["が"]]],
+      [[["一本", "いっぽん"]], "1166600"],
+      [[["多", "おお"], ["い"]], "1407460"],
+      [[["もん"]]],
+      [[["。"]]]
+    ],
+    "はいぎょうって……もう終わりってこと？　うそだ。ねえ、もう一回、紙を見て。": [
+      [[["はい"], ["ぎょ"], ["うっ"], ["て"]], "はいぎょうって"],
+      [[["…"]]],
+      [[["…"]]],
+      [[["もう"]], "1012480"],
+      [[["終", "お"], ["わり"]], "1589600"],
+      [[["って"]]],
+      [[["こと"]], "1313580"],
+      [[["？"]]],
+      [[["　"]]],
+      [[["うそ"]], "うそ"],
+      [[["だ"]]],
+      [[["。"]]],
+      [[["ねえ"]], "2029080"],
+      [[["、"]]],
+      [[["もう"], ["一回", "いっかい"]], "2123250"],
+      [[["、"]]],
+      [[["紙", "かみ"]], "1311530"],
+      [[["を"]]],
+      [[["見", "み"], ["て"]], "1259290"],
+      [[["。"]]]
+    ],
+    "営業中？　でも、真っ暗だよ。": [
+      [
+        [
+          ["営業", "えいぎょう"],
+          ["中", "ちゅう"]
+        ],
+        "1173470"
+      ],
+      [[["？"]]],
+      [[["　"]]],
+      [[["でも"]], "1008460"],
+      [[["、"]]],
+      [[["真", "ま"], ["っ"], ["暗", "くら"]], "1363190"],
+      [[["だ"]]],
+      [[["よ"]]],
+      [[["。"]]]
+    ],
+    "そんなこと書いてある？　写真、大きくして見てみて。": [
+      [[["そんな"]], "1007130"],
+      [[["こと"]], "1313580"],
+      [[["書", "か"], ["い"], ["て"], ["ある"]], "1343950"],
+      [[["？"]]],
+      [[["　"]]],
+      [[["写真", "しゃしん"]], "1321900"],
+      [[["、"]]],
+      [[["大", "おお"], ["きく"]], "1588880"],
+      [[["し"], ["て"]], "1157170"],
+      [[["見", "み"], ["て"], ["み"], ["て"]], "1259290"],
+      [[["。"]]]
+    ],
+    "やったー！　舌をみがいて待ってる。": [
+      [[["やっ"], ["た"], ["ー"]], "2016840"],
+      [[["！"]]],
+      [[["　"]]],
+      [[["舌", "した"]], "1387010"],
+      [[["を"]]],
+      [[["みがい"]]],
+      [[["て"]]],
+      [[["待", "ま"], ["っ"], ["てる"]], "1410590"],
+      [[["。"]]]
+    ],
+    "おふろと再会かあ。それもいいけど、「会う」じゃなくて「開く」のほうじゃない？": [
+      [[["お"]]],
+      [[["ふろ"]]],
+      [[["と"]]],
+      [[["再会", "さいかい"]], "1292390"],
+      [[["か"]]],
+      [[["あ"]]],
+      [[["。"]]],
+      [[["それ"]], "1006970"],
+      [[["も"]]],
+      [[["いい"]], "2820690"],
+      [[["けど"]]],
+      [[["、"]]],
+      [[["「"]]],
+      [[["会", "あ"], ["う"]], "1198180"],
+      [[["」"]]],
+      [[["じゃ"]]],
+      [[["なく"]]],
+      [[["て"]]],
+      [[["「"]]],
+      [[["開", "あ"], ["く"]], "開く"],
+      [[["」"]]],
+      [[["の"]]],
+      [[["ほう"]]],
+      [[["じゃ"]]],
+      [[["ない"]]],
+      [[["？"]]]
+    ],
+    "門の中が、なんか違わない？　ぼく、門だけは得意なんだ。毎晩通るから。": [
+      [[["門", "もん"]], "1584800"],
+      [[["の"]]],
+      [[["中", "なか"]], "1423310"],
+      [[["が"]]],
+      [[["、"]]],
+      [[["なんか"]]],
+      [[["違", "ちが"], ["わ"], ["ない"]], "1158880"],
+      [[["？"]]],
+      [[["　"]]],
+      [[["ぼく"]]],
+      [[["、"]]],
+      [[["門", "もん"]], "1584800"],
+      [[["だけ"]]],
+      [[["は"]]],
+      [[["得意", "とくい"]], "得意"],
+      [[["な"]]],
+      [[["ん"]]],
+      [[["だ"]]],
+      [[["。"]]],
+      [[["毎晩", "まいばん"]], "1524730"],
+      [[["通", "とお"], ["る"]], "1433030"],
+      [[["から"]]],
+      [[["。"]]]
+    ],
+    "んー、それじゃ意味が分かんない。紙に何て書いてあるの？": [
+      [[["ん"]]],
+      [[["ー"]]],
+      [[["、"]]],
+      [[["それ"]], "1006970"],
+      [[["じゃ"]]],
+      [[["意味", "いみ"]], "1156800"],
+      [[["が"]]],
+      [[["分", "わ"], ["かん"], ["ない"]], "2158960"],
+      [[["。"]]],
+      [[["紙", "かみ"]], "1311530"],
+      [[["に"]]],
+      [[["何", "なに"]], "1577100"],
+      [[["て"]]],
+      [[["書", "か"], ["い"], ["て"], ["ある"]], "1343950"],
+      [[["の"]]],
+      [[["？"]]]
+    ],
+    "お礼に、ぼくの好きな着メロを送るね。おふろで聞くと最高だよ。": [
+      [[["お"], ["礼", "れい"]], "1270810"],
+      [[["に"]]],
+      [[["、"]]],
+      [[["ぼく"]]],
+      [[["の"]]],
+      [[["好", "す"], ["き"]], "1277450"],
+      [[["な"]]],
+      [[["着メロ", "ちゃくメロ"]], "着メロ"],
+      [[["を"]]],
+      [[["送", "おく"], ["る"]], "1402730"],
+      [[["ね"]]],
+      [[["。"]]],
+      [[["お"]]],
+      [[["ふろ"]]],
+      [[["で"]]],
+      [[["聞", "き"], ["く"]], "1591110-2"],
+      [[["と"]]],
+      [[["最高", "さいこう"]], "1293850"],
+      [[["だ"]]],
+      [[["よ"]]],
+      [[["。"]]]
+    ],
+    "あ、そうだ。今月のはじめに、灯ちゃんからメールが来たんだ。「お湯は、あたたかい？」って。": [
+      [[["あ"]], "2394370"],
+      [[["、"]]],
+      [[["そう"], ["だ"]], "1006650"],
+      [[["。"]]],
+      [[["今月", "こんげつ"]], "1289100"],
+      [[["の"]]],
+      [[["はじめ"]]],
+      [[["に"]]],
+      [[["、"]]],
+      [[["灯", "あかり"], ["ちゃん"]], "灯ちゃん"],
+      [[["から"]]],
+      [[["メール"]], "1132620"],
+      [[["が"]]],
+      [[["来", "き"], ["た"]], "1547720"],
+      [[["ん"]]],
+      [[["だ"]]],
+      [[["。"]]],
+      [[["「"]]],
+      [[["お"], ["湯", "ゆ"]], "1002510"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["あたたかい"]]],
+      [[["？"]]],
+      [[["」"]]],
+      [[["って"]]],
+      [[["。"]]]
+    ],
+    "いつもは最後に顔文字があるのに、あの日はなかったんだよね。元気だといいな。": [
+      [[["いつも"]], "1188890"],
+      [[["は"]]],
+      [[["最後", "さいご"]], "1293810"],
+      [[["に"]]],
+      [[["顔文字", "かおもじ"]], "顔文字"],
+      [[["が"]]],
+      [[["ある"]], "1296400"],
+      [[["のに"]]],
+      [[["、"]]],
+      [[["あの"]], "1000420"],
+      [[["日", "ひ"]], "1463770"],
+      [[["は"]]],
+      [[["なかっ"], ["た"]], "1529520"],
+      [[["ん"]]],
+      [[["だ"]]],
+      [[["よ"]]],
+      [[["ね"]]],
+      [[["。"]]],
+      [[["元気", "げんき"]], "1260720"],
+      [[["だ"]]],
+      [[["と"]]],
+      [[["いい"]]],
+      [[["な"]]],
+      [[["。"]]]
+    ],
+    "そのメールは、だれが送ったのでしょう。": [
+      [[["その"]], "1006830"],
+      [[["メール"]], "1132620"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["だれ"]], "だれ"],
+      [[["が"]]],
+      [[["送", "おく"], ["っ"], ["た"]], "1402730"],
+      [[["の"]]],
+      [[["でしょ"]]],
+      [[["う"]]],
+      [[["。"]]]
+    ],
+    "あなたは、だれですか。": [
+      [[["あなた"]], "1223615"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["だれ"]], "だれ"],
+      [[["です"]]],
+      [[["か"]]],
+      [[["。"]]]
+    ],
+    "まねをしないでください。": [
+      [[["まね"]]],
+      [[["を"]]],
+      [[["し"], ["ない"], ["で"], ["ください"]], "1157170"],
+      [[["。"]]]
+    ],
+    "灯さんですか？": [
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["です"]]],
+      [[["か"]]],
+      [[["？"]]]
+    ],
+    "……つぎは、小梅の家。": [
+      [[["…"]]],
+      [[["…"]]],
+      [[["つぎ"]]],
+      [[["は"]]],
+      [[["、"]]],
+      [[["小梅", "こうめ"]], "小梅"],
+      [[["の"]]],
+      [[["家", "いえ"]], "1191730"],
+      [[["。"]]]
+    ],
+    "あたたかい手。もう少し、持っていて。": [
+      [[["あたたかい"]]],
+      [[["手", "て"]], "1327190"],
+      [[["。"]]],
+      [[["もう"], ["少", "すこ"], ["し"]], "2005870"],
+      [[["、"]]],
+      [[["持", "も"], ["っ"], ["て"], ["い"], ["て"]], "1315720"],
+      [[["。"]]]
+    ],
+    "去年の花火大会。": [
+      [[["去年", "きょねん"]], "1231690"],
+      [[["の"]]],
+      [[["花火大会", "はなびたいかい"]], "花火大会"],
+      [[["。"]]]
+    ],
+    "川辺の花火大会": [
+      [[["川辺", "かわべ"]], "川辺"],
+      [[["の"]]],
+      [[["花火大会", "はなびたいかい"]], "花火大会"]
+    ],
+    "八月四日　午後七時": [
+      [[["八月", "はちがつ"]], "1476730"],
+      [[["四日", "よっか"]], "1307320"],
+      [[["　"]]],
+      [[["午後", "ごご"]], "1268990"],
+      [[["七時", "しちじ"]], "2845363"]
+    ],
+    "向こう岸。とうとう来た。": [
+      [[["向", "む"], ["こう"], ["岸", "ぎし"]], "1277150"],
+      [[["。"]]],
+      [[["とうとう"]], "1449890"],
+      [[["来", "き"], ["た"]], "1547720"],
+      [[["。"]]]
+    ],
+    "工事のお知らせ": [
+      [[["工事", "こうじ"]], "1278130"],
+      [[["の"]]],
+      [[["お"], ["知", "し"], ["らせ"]], "1002420"]
+    ],
+    "旧携帯電話基地局の撤去工事": [
+      [[["旧", "きゅう"]], "1230380"],
+      [
+        [
+          ["携帯", "けいたい"],
+          ["電話", "でんわ"]
+        ],
+        "1250690"
+      ],
+      [[["基地局", "きちきょく"]], "基地局"],
+      [[["の"]]],
+      [[["撤去", "てっきょ"]], "1437720"],
+      [[["工事", "こうじ"]], "1278130"]
+    ],
+    "三月二十五日から四月三十日まで": [
+      [[["三月", "さんがつ"]], "1300250"],
+      [[["二十五日", "にじゅうごにち"]], "二十五日"],
+      [[["から"]]],
+      [[["四月", "しがつ"]], "1307180"],
+      [[["三十日", "さんじゅうにち"]], "三十日"],
+      [[["まで"]]]
+    ],
+    "ご迷惑をおかけします": [
+      [[["ご"], ["迷惑", "めいわく"]], "1270660"],
+      [[["を"]]],
+      [[["おかけ"]]],
+      [[["し"], ["ます"]], "1157170"]
+    ],
+    "沼尻さんが撮ってくれた。": [
+      [[["沼尻", "ぬまじり"], ["さん"]], "沼尻さん"],
+      [[["が"]]],
+      [[["撮", "と"], ["っ"], ["て"], ["くれ"], ["た"]], "1298790"],
+      [[["。"]]]
+    ],
+    "沼尻さんから": [[[["沼尻", "ぬまじり"], ["さん"]], "沼尻さん"], [[["から"]]]],
+    "沼尻さんから。向こう岸の夜。": [
+      [[["沼尻", "ぬまじり"], ["さん"]], "沼尻さん"],
+      [[["から"]]],
+      [[["。"]]],
+      [[["向", "む"], ["こう"], ["岸", "ぎし"]], "1277150"],
+      [[["の"]]],
+      [[["夜", "よる"]], "1536350"],
+      [[["。"]]]
+    ],
+    "沼尻さんから。川の向こうの塔。": [
+      [[["沼尻", "ぬまじり"], ["さん"]], "沼尻さん"],
+      [[["から"]]],
+      [[["。"]]],
+      [[["川", "かわ"]], "1390020"],
+      [[["の"]]],
+      [[["向", "む"], ["こう"]], "1277140"],
+      [[["の"]]],
+      [[["塔", "とう"]], "1446740"],
+      [[["。"]]]
+    ],
+    "垢田くんから": [[[["垢田", "あかだ"], ["くん"]], "垢田くん"], [[["から"]]]],
+    "垢田くんから。亀の湯の入口。": [
+      [[["垢田", "あかだ"], ["くん"]], "垢田くん"],
+      [[["から"]]],
+      [[["。"]]],
+      [[["亀", "かめ"], ["の"], ["湯", "ゆ"]], "亀の湯"],
+      [[["の"]]],
+      [[["入口", "いりぐち"]], "1582820"],
+      [[["。"]]]
+    ],
+    "お客様へ": [[[["お"], ["客様", "きゃくさま"]], "1001770"], [[["へ"]]]],
+    "ボイラー修理のため、当分の間、休業いたします。": [
+      [[["ボイラー"]], "1123730"],
+      [[["修理", "しゅうり"]], "1332400"],
+      [[["の"]]],
+      [[["ため"]], "1157080-1"],
+      [[["、"]]],
+      [[["当分", "とうぶん"], ["の"], ["間", "あいだ"]], "2135470"],
+      [[["、"]]],
+      [[["休業", "きゅうぎょう"]], "1227700"],
+      [[["いたし"], ["ます"]], "1421900"],
+      [[["。"]]]
+    ],
+    "再開は四月十五日の予定です。": [
+      [[["再開", "さいかい"]], "1292400"],
+      [[["は"]]],
+      [[["四月", "しがつ"]], "1307180"],
+      [[["十五日", "じゅうごにち"]], "十五日"],
+      [[["の"]]],
+      [[["予定", "よてい"]], "1543240"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "亀の湯": [[[["亀", "かめ"], ["の"], ["湯", "ゆ"]], "亀の湯"]],
+    "沼尻さんと約束。花火の次の日は、毎年いっしょに川のごみ拾い。": [
+      [[["沼尻", "ぬまじり"], ["さん"]], "沼尻さん"],
+      [[["と"]]],
+      [[["約束", "やくそく"]], "1538130"],
+      [[["。"]]],
+      [[["花火", "はなび"]], "1194580"],
+      [[["の"]]],
+      [[["次", "つぎ"]], "1316380"],
+      [[["の"]]],
+      [[["日", "ひ"]], "1463770"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["毎年", "まいとし"]], "1584360"],
+      [[["いっしょ"]]],
+      [[["に"]]],
+      [[["川", "かわ"]], "1390020"],
+      [[["の"]]],
+      [[["ごみ"]], "1369900"],
+      [[["拾", "ひろ"], ["い"]], "1332570"],
+      [[["。"]]]
+    ],
+    "数字を忘れたら、沼尻さんに聞くこと。": [
+      [[["数字", "すうじ"]], "1373060"],
+      [[["を"]]],
+      [[["忘", "わす"], ["れ"], ["たら"]], "1519210"],
+      [[["、"]]],
+      [[["沼尻", "ぬまじり"], ["さん"]], "沼尻さん"],
+      [[["に"]]],
+      [[["聞", "き"], ["く"]], "1591110-2"],
+      [[["こと"]], "1313580"],
+      [[["。"]]]
+    ],
+    "集めた話は、九十八。あと二つで百になる。": [
+      [[["集", "あつ"], ["め"], ["た"]], "1333560"],
+      [[["話", "はなし"]], "1600900"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["九十八", "きゅうじゅうはち"]], "九十八"],
+      [[["。"]]],
+      [[["あと"]]],
+      [[["二", "ふた"], ["つ"]], "1461160"],
+      [[["で"]]],
+      [[["百", "ひゃく"]], "1488000"],
+      [[["に"]]],
+      [[["なる"]], "1375610"],
+      [[["。"]]]
+    ],
+    "百になったら、どうなるのだろう。みんなは「やめておけ」と言う。": [
+      [[["百", "ひゃく"]], "1488000"],
+      [[["に"]]],
+      [[["なっ"], ["たら"]], "1375610"],
+      [[["、"]]],
+      [[["どう"]], "1008910"],
+      [[["なる"]], "1375610"],
+      [[["の"]]],
+      [[["だろ"]]],
+      [[["う"]]],
+      [[["。"]]],
+      [[["みんな"]], "1202150"],
+      [[["は"]]],
+      [[["「"]]],
+      [[["やめ"], ["て"], ["おけ"]], "2084750"],
+      [[["」"]]],
+      [[["と"]]],
+      [[["言", "い"], ["う"]], "1587040"],
+      [[["。"]]]
+    ],
+    "このごろ、携帯が夜中に一人で光る。": [
+      [[["このごろ"]]],
+      [[["、"]]],
+      [[["携帯", "けいたい"]], "1250680-1"],
+      [[["が"]]],
+      [[["夜中", "よなか"]], "夜中"],
+      [[["に"]]],
+      [[["一人", "ひとり"]], "一人"],
+      [[["で"]]],
+      [[["光", "ひか"], ["る"]], "1272820"],
+      [[["。"]]]
+    ],
+    "名前を呼ぶと、少しあたたかくなる。気のせいだと思う。": [
+      [[["名前", "なまえ"]], "1531710"],
+      [[["を"]]],
+      [[["呼", "よ"], ["ぶ"]], "1266440"],
+      [[["と"]]],
+      [[["、"]]],
+      [[["少", "すこ"], ["し"]], "1348870"],
+      [[["あたたかく"]]],
+      [[["なる"]], "1375610"],
+      [[["。"]]],
+      [[["気", "き"], ["の"], ["せい"]], "1221750"],
+      [[["だ"]]],
+      [[["と"]]],
+      [[["思", "おも"], ["う"]], "1589350"],
+      [[["。"]]]
+    ],
+    "電波が止まっても、みんなの線は切らせない。": [
+      [[["電波", "でんぱ"]], "1443720"],
+      [[["が"]]],
+      [[["止", "と"], ["まっ"], ["て"]], "1310620"],
+      [[["も"]]],
+      [[["、"]]],
+      [[["みんな"]], "1202150"],
+      [[["の"]]],
+      [[["線", "せん"]], "線"],
+      [[["は"]]],
+      [[["切", "き"], ["ら"], ["せ"], ["ない"]], "1384830"],
+      [[["。"]]]
+    ],
+    "終点まで行ってくる。すぐ戻る。": [
+      [[["終点", "しゅうてん"]], "1332950"],
+      [[["まで"]]],
+      [[["行", "い"], ["っ"], ["て"], ["くる"]], "2172760"],
+      [[["。"]]],
+      [[["すぐ"]], "1430610"],
+      [[["戻", "もど"], ["る"]], "1535880"],
+      [[["。"]]]
+    ],
+    "川や池に住む妖怪。頭の皿の水がなくなると、力も消える。": [
+      [[["川", "かわ"]], "1390020"],
+      [[["や"]]],
+      [[["池", "いけ"]], "1421700"],
+      [[["に"]]],
+      [[["住", "す"], ["む"]], "1334040"],
+      [[["妖怪", "ようかい"]], "妖怪"],
+      [[["。"]]],
+      [[["頭", "あたま"], ["の"], ["皿", "さら"]], "頭の皿"],
+      [[["の"]]],
+      [[["水", "みず"]], "1371260"],
+      [[["が"]]],
+      [[["なくなる"]], "1529550"],
+      [[["と"]]],
+      [[["、"]]],
+      [[["力", "ちから"]], "1554820"],
+      [[["も"]]],
+      [[["消", "き"], ["える"]], "1350040"],
+      [[["。"]]]
+    ],
+    "約束を守り、おじぎには必ずおじぎを返す。": [
+      [[["約束", "やくそく"], ["を"], ["守", "まも"], ["り"]], "2100680"],
+      [[["、"]]],
+      [[["おじぎ"]]],
+      [[["に"]]],
+      [[["は"]]],
+      [[["必", "かなら"], ["ず"]], "1487400"],
+      [[["おじぎ"]]],
+      [[["を"]]],
+      [[["返", "かえ"], ["す"]], "1512130"],
+      [[["。"]]]
+    ],
+    "古い風呂場に夜出て、長い舌で垢をなめる妖怪。": [
+      [[["古", "ふる"], ["い"]], "1265070"],
+      [[["風呂場", "ふろば"]], "1500140"],
+      [[["に"]]],
+      [[["夜", "よる"]], "1536350"],
+      [[["出", "で"], ["て"]], "1338240"],
+      [[["、"]]],
+      [[["長", "なが"], ["い"]], "1429750"],
+      [[["舌", "した"]], "1387010"],
+      [[["で"]]],
+      [[["垢", "あか"]], "1277420"],
+      [[["を"]]],
+      [[["なめる"]]],
+      [[["妖怪", "ようかい"]], "妖怪"],
+      [[["。"]]]
+    ],
+    "鳥山石燕が江戸時代にえがいた。": [
+      [[["鳥山石燕", "とりやませきえん"]], "鳥山石燕"],
+      [[["が"]]],
+      [
+        [
+          ["江戸", "えど"],
+          ["時代", "じだい"]
+        ],
+        "1279890"
+      ],
+      [[["に"]]],
+      [[["えがい"]]],
+      [[["た"]]],
+      [[["。"]]]
+    ],
+    "今から塔へ行きます。すぐ戻るね(^^)": [
+      [[["今", "いま"]], "1288850"],
+      [[["から"]]],
+      [[["塔", "とう"]], "1446740"],
+      [[["へ"]]],
+      [[["行", "い"], ["き"], ["ます"]], "1578850"],
+      [[["。"]]],
+      [[["すぐ"]], "1430610"],
+      [[["戻", "もど"], ["る"]], "1535880"],
+      [[["ね"]]],
+      [[["(^^)"]]]
+    ],
+    "お湯は、あたたかい？": [
+      [[["お"], ["湯", "ゆ"]], "1002510"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["あたたかい"]]],
+      [[["？"]]]
+    ],
+    "わたしは元気です。心配しないで。": [
+      [[["わたし"]]],
+      [[["は"]]],
+      [[["元気", "げんき"]], "1260720"],
+      [[["です"]]],
+      [[["。"]]],
+      [[["心配", "しんぱい"]], "1360930"],
+      [[["し"], ["ない"], ["で"]], "1157170"],
+      [[["。"]]]
+    ],
+    "雨の夜。川沿いの道で、古い携帯電話を拾った。": [
+      [[["雨", "あめ"]], "1171900"],
+      [[["の"]]],
+      [[["夜", "よる"]], "1536350"],
+      [[["。"]]],
+      [[["川沿", "かわぞ"], ["い"]], "川沿い"],
+      [[["の"]]],
+      [[["道", "みち"]], "1454080"],
+      [[["で"]]],
+      [[["、"]]],
+      [[["古", "ふる"], ["い"]], "1265070"],
+      [
+        [
+          ["携帯", "けいたい"],
+          ["電話", "でんわ"]
+        ],
+        "1250690"
+      ],
+      [[["を"]]],
+      [[["拾", "ひろ"], ["っ"], ["た"]], "1332570"],
+      [[["。"]]]
+    ],
+    "電波は、七日前に止まったはずだった。": [
+      [[["電波", "でんぱ"]], "1443720"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["七日", "なのか"]], "1579630"],
+      [[["前", "まえ"]], "1392580"],
+      [[["に"]]],
+      [[["止", "と"], ["まっ"], ["た"]], "1310620"],
+      [[["はず"]], "1476430"],
+      [[["だっ"]]],
+      [[["た"]]],
+      [[["。"]]]
+    ],
+    "お皿に、水を入れてください。": [
+      [[["お"], ["皿", "さら"]], "1299685"],
+      [[["に"]]],
+      [[["、"]]],
+      [[["水", "みず"]], "1371260"],
+      [[["を"]]],
+      [[["入", "い"], ["れ"], ["て"], ["ください"]], "1465610"],
+      [[["。"]]]
+    ],
+    "向こう岸の人は、人間ではなく看板です。": [
+      [[["向", "む"], ["こう"], ["岸", "ぎし"]], "1277150"],
+      [[["の"]]],
+      [[["人", "ひと"]], "1580640"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["人間", "にんげん"]], "1366770"],
+      [[["で"]]],
+      [[["は"]]],
+      [[["なく"]]],
+      [[["看板", "かんばん"]], "1213990"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "工事のお知らせです。": [
+      [[["工事", "こうじ"]], "1278130"],
+      [[["の"]]],
+      [[["お"], ["知", "し"], ["らせ"]], "1002420"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "撤去のお知らせです。": [
+      [[["撤去", "てっきょ"]], "1437720"],
+      [[["の"]]],
+      [[["お"], ["知", "し"], ["らせ"]], "1002420"],
+      [[["です"]]],
+      [[["。"]]]
+    ],
+    "灯さんは、話を百、集めようとしていました。": [
+      [[["灯", "あかり"], ["さん"]], "灯さん"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["話", "はなし"]], "1600900"],
+      [[["を"]]],
+      [[["百", "ひゃく"]], "1488000"],
+      [[["、"]]],
+      [[["集", "あつ"], ["めよ"], ["う"]], "1333560"],
+      [[["と"]]],
+      [[["し"], ["て"], ["い"], ["まし"], ["た"]], "1157170"],
+      [[["。"]]]
+    ],
+    "当分の間、休業いたします、と書いてあります。": [
+      [[["当分", "とうぶん"], ["の"], ["間", "あいだ"]], "2135470"],
+      [[["、"]]],
+      [[["休業", "きゅうぎょう"]], "1227700"],
+      [[["いたし"], ["ます"]], "1421900"],
+      [[["、"]]],
+      [[["と"]]],
+      [[["書", "か"], ["い"], ["て"], ["あり"], ["ます"]], "1343950"],
+      [[["。"]]]
+    ],
+    "はい。再開は、四月十五日の予定です。": [
+      [[["はい"]], "1010080"],
+      [[["。"]]],
+      [[["再開", "さいかい"]], "1292400"],
+      [[["は"]]],
+      [[["、"]]],
+      [[["四月", "しがつ"]], "1307180"],
+      [[["十五日", "じゅうごにち"]], "十五日"],
+      [[["の"]]],
+      [[["予定", "よてい"]], "1543240"],
+      [[["です"]]],
+      [[["。"]]]
+    ]
+  }
+}

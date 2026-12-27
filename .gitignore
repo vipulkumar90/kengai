@@ -1,0 +1,13 @@
+node_modules/
+dist/
+plan.md
+changes.md
+test-report.md
+.agents/
+.env*
+*.log
+.wrangler
+art/raw/
+shots/
+docs/story/
+art/*.png

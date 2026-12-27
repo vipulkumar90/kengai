@@ -1,0 +1,151 @@
+{
+  "photos": {
+    "poster": {
+      "date": "8/4",
+      "caption": "去年の花火大会。",
+      "en": "Last year's fireworks festival.",
+      "found": true,
+      "lines": ["川辺の花火大会", "八月四日　午後七時"],
+      "alt": "A festival poster on a wooden notice board"
+    },
+    "notice": {
+      "date": "3/25",
+      "caption": "向こう岸。とうとう来た。",
+      "en": "The far bank. It has finally come.",
+      "found": true,
+      "lines": [
+        "工事のお知らせ",
+        "旧携帯電話基地局の撤去工事",
+        "三月二十五日から四月三十日まで",
+        "ご迷惑をおかけします"
+      ],
+      "alt": "A bowing construction worker made of flat board, beside a white notice"
+    },
+    "akari": {
+      "date": "8/4",
+      "caption": "沼尻さんが撮ってくれた。",
+      "en": "Numajiri-san took this.",
+      "found": true,
+      "alt": "A woman in a work jacket, seen from behind on a bridge"
+    },
+    "numajiri": {
+      "date": "圏外",
+      "caption": "沼尻さんから",
+      "en": "From Numajiri",
+      "alt": "An elderly kappa in round glasses under a bridge"
+    },
+    "bank": {
+      "date": "圏外",
+      "caption": "沼尻さんから。向こう岸の夜。",
+      "en": "From Numajiri. The far bank at night.",
+      "alt": "A blurry figure bowing on a foggy riverbank"
+    },
+    "tower": {
+      "date": "圏外",
+      "caption": "沼尻さんから。川の向こうの塔。",
+      "en": "From Numajiri. The tower across the river.",
+      "alt": "A radio tower on a hill at night, one small light at its base"
+    },
+    "akada": {
+      "date": "圏外",
+      "caption": "垢田くんから",
+      "en": "From Akada",
+      "alt": "A grinning akaname with a towel on their head in a dark bathhouse"
+    },
+    "bath": {
+      "date": "圏外",
+      "caption": "垢田くんから。亀の湯の入口。",
+      "en": "From Akada. The door of the Kame-no-yu.",
+      "lines": [
+        "お客様へ",
+        "ボイラー修理のため、当分の間、休業いたします。",
+        "再開は四月十五日の予定です。",
+        "亀の湯"
+      ],
+      "alt": "A paper notice on a dark bathhouse door"
+    }
+  },
+  "memos": [
+    {
+      "date": "3/2",
+      "text": [
+        "沼尻さんと約束。花火の次の日は、毎年いっしょに川のごみ拾い。",
+        "数字を忘れたら、沼尻さんに聞くこと。"
+      ],
+      "en": "A promise with Numajiri-san: every year, on the day after the fireworks, we pick up litter at the river together. If I forget the number, ask Numajiri-san."
+    },
+    {
+      "date": "3/18",
+      "text": [
+        "集めた話は、九十八。あと二つで百になる。",
+        "百になったら、どうなるのだろう。みんなは「やめておけ」と言う。"
+      ],
+      "en": ""
+    },
+    {
+      "date": "3/30",
+      "text": [
+        "このごろ、携帯が夜中に一人で光る。",
+        "名前を呼ぶと、少しあたたかくなる。気のせいだと思う。"
+      ],
+      "en": "Lately the phone lights up by itself at night. When I call its name, it gets a little warm. I think I'm imagining it."
+    },
+    {
+      "date": "3/31",
+      "text": ["電波が止まっても、みんなの線は切らせない。", "終点まで行ってくる。すぐ戻る。"],
+      "en": "Even if the signal stops, I won't let everyone's line be cut. I'm going to the last stop. I'll be right back."
+    }
+  ],
+  "sent": [
+    {
+      "date": "3/31 23:41",
+      "to": "沼尻さん",
+      "text": "今から塔へ行きます。すぐ戻るね(^^)",
+      "en": "I'm going to the tower now. I'll be right back (^^)"
+    },
+    {
+      "date": "4/2 02:02",
+      "to": "垢田くん",
+      "text": "お湯は、あたたかい？",
+      "en": "Is the water warm?"
+    },
+    {
+      "date": "4/3 02:02",
+      "to": "小梅ちゃん",
+      "text": "わたしは元気です。心配しないで。",
+      "en": "I am fine. Don't worry."
+    }
+  ],
+  "dex": {
+    "kappa": {
+      "name": "河童",
+      "reading": "かっぱ",
+      "art": "sekien-kappa",
+      "text": [
+        "川や池に住む妖怪。頭の皿の水がなくなると、力も消える。",
+        "約束を守り、おじぎには必ずおじぎを返す。"
+      ],
+      "en": "A yokai of rivers and ponds. When the water in the dish on its head is gone, so is its strength. It keeps promises, and always returns a bow."
+    },
+    "akaname": {
+      "name": "垢嘗",
+      "reading": "あかなめ",
+      "art": "sekien-akaname",
+      "text": ["古い風呂場に夜出て、長い舌で垢をなめる妖怪。", "鳥山石燕が江戸時代にえがいた。"],
+      "en": "A yokai that comes out at night in old bathrooms and licks the grime with its long tongue. Toriyama Sekien drew it in the Edo period."
+    }
+  },
+  "contacts": {
+    "numajiri": { "name": "沼尻さん", "photo": "numajiri" },
+    "akada": { "name": "垢田くん", "photo": "akada" },
+    "unknown": { "name": "差出人不明" }
+  },
+  "straps": {
+    "cucumber": { "name": "きゅうりのストラップ", "en": "A cucumber strap, from Numajiri" }
+  },
+  "tones": { "sento": { "name": "湯けむり", "en": "Yukemuri (Bath steam), from Akada" } },
+  "opening": [
+    "雨の夜。川沿いの道で、古い携帯電話を拾った。",
+    "電波は、七日前に止まったはずだった。"
+  ]
+}
