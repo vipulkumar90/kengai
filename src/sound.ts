@@ -1,7 +1,6 @@
 let context: AudioContext | undefined;
 let master: GainNode | undefined;
 let volume = 0.8;
-const loops = new Map<string, GainNode>();
 const levels: Record<string, number> = { rain: 0.35, night: 0.16 };
 
 /** Browsers allow sound only after a tap, so this runs on the first one. */
@@ -13,7 +12,12 @@ export function startSound() {
   master.gain.value = volume;
   master.connect(context.destination);
   void loop('rain', '/audio/rain.m4a');
-  void loop('night', '/audio/night.mp3');
+  // Streamed, because five minutes of decoded music would take about 60 MB.
+  const music = new Audio('/audio/night.mp3');
+  music.loop = true;
+  const gain = new GainNode(context, { gain: levels.night });
+  context.createMediaElementSource(music).connect(gain).connect(master);
+  music.play().catch(() => {});
   document.addEventListener('visibilitychange', () =>
     document.hidden ? context?.suspend() : context?.resume(),
   );
@@ -29,7 +33,6 @@ async function loop(id: string, url: string) {
     gain.gain.linearRampToValueAtTime(levels[id], context!.currentTime + 3);
     source.connect(gain).connect(master!);
     source.start();
-    loops.set(id, gain);
   } catch {
     // The game is fully playable without the background sound.
   }

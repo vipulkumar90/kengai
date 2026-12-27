@@ -8,7 +8,7 @@ import {
   useRef,
   useState,
 } from 'react';
-import type { PointerEvent, ReactNode } from 'react';
+import type { MouseEvent, PointerEvent, ReactNode } from 'react';
 import { collect, createGame, docs, gaps, readGame, writeSave } from './game';
 import type { Game, Thread } from './game';
 import { Compose } from './Compose';
@@ -39,6 +39,7 @@ const menu = [
   ['dex', '妖', '図鑑'], ['words', '語', '単語'], ['settings', '設', '設定'],
 ] as const; // prettier-ignore
 
+const lowScreen = '(max-height: 520px) and (orientation: landscape)';
 const settingsKey = 'kengai-settings';
 function readSettings(): Settings {
   const base = { furigana: false, english: false, volume: 0.8 };
@@ -81,12 +82,16 @@ const rows = [
 ]; // prettier-ignore
 
 export function App() {
-  const [game, setGame] = useState<Game>(() => readGame(storage) ?? createGame());
-  const [fresh] = useState(() => !storage.getItem('kengai-save'));
+  const [loaded] = useState(() => readGame(storage));
+  const fresh = !loaded;
+  const [game, setGame] = useState<Game>(() => loaded ?? createGame());
   const [, redraw] = useState(0);
   const [shown, setShown] = useState(() => (fresh ? 0 : game.save.log.length));
   const [phase, setPhase] = useState<'shut' | 'opening' | 'open'>('shut');
-  const [flat, setFlat] = useState(() => !canDraw());
+  const [broken, setBroken] = useState(() => !canDraw());
+  // Too short for a flip phone: screen and keypad go side by side, drawn with CSS.
+  const [low, setLow] = useState(() => matchMedia(lowScreen).matches);
+  const flat = broken || low;
   const [stack, setStack] = useState<Screen[]>([{ name: 'home' }]);
   const [settings, setSettings] = useState(readSettings);
   const [memory, setMemory] = useState(() => readMemory(storage));
@@ -114,7 +119,9 @@ export function App() {
     change();
     game.resume();
     // Mail from others may still be on its way. The chat the player just answered goes first.
-    save.log.splice(shown, 0, ...save.log.splice(before));
+    const added = save.log.splice(before);
+    const waiting = save.log.findLastIndex((message) => message.thread === added[0]?.thread);
+    save.log.splice(Math.max(shown, waiting + 1), 0, ...added);
     writeSave(storage, save);
     redraw((n) => n + 1);
   };
@@ -160,35 +167,56 @@ export function App() {
 
   useEffect(() => setVolume(settings.volume), [settings.volume]);
 
-  // Messages arrive one at a time, at about the speed of someone typing.
+  // Messages arrive one at a time, at about the speed of someone typing. A tap brings the next at once.
   const next = save.log[shown];
+  const arrive = () => {
+    if (!next) return;
+    setShown(shown + 1);
+    if (next.me) return sound.send();
+    if (next.thread === 'unknown') {
+      live.spirit = 1.6;
+      sound.haunt();
+    } else live.spirit = Math.max(live.spirit, 0.75);
+    const gift = next.strap
+      ? docs.straps[next.strap].name
+      : next.tone
+        ? `着メロ「${docs.tones[next.tone].name}」`
+        : next.dex
+          ? `図鑑「${docs.dex[next.dex].name}」`
+          : null;
+    if (gift) {
+      setToast(`${gift}を手に入れた`);
+      sound.item();
+    } else if (next.thread !== thread) {
+      setToast(`新着メール　${docs.contacts[next.thread].name}`);
+      ring('basic');
+    } else sound.key();
+  };
+  const arriveRef = useRef(arrive);
+  useEffect(() => {
+    arriveRef.current = arrive;
+  });
   useEffect(() => {
     if (phase !== 'open' || !next) return;
     const wait = next.me ? 0 : Math.min(2000, 700 + next.text.length * 26);
-    const timer = setTimeout(() => {
-      setShown(shown + 1);
-      if (next.me) return sound.send();
-      if (next.thread === 'unknown') {
-        live.spirit = 1.6;
-        sound.haunt();
-      } else live.spirit = Math.max(live.spirit, 0.75);
-      const gift = next.strap
-        ? docs.straps[next.strap].name
-        : next.tone
-          ? `着メロ「${docs.tones[next.tone].name}」`
-          : next.dex
-            ? `図鑑「${docs.dex[next.dex].name}」`
-            : null;
-      if (gift) {
-        setToast(`${gift}を手に入れた`);
-        sound.item();
-      } else if (next.thread !== thread) {
-        setToast(`新着メール　${docs.contacts[next.thread].name}`);
-        ring('basic');
-      } else sound.key();
-    }, wait);
+    const timer = setTimeout(() => arriveRef.current(), wait);
     return () => clearTimeout(timer);
-  }, [phase, next, shown, thread]);
+  }, [phase, next, shown]);
+
+  useEffect(() => {
+    const query = matchMedia(lowScreen);
+    const update = () => setLow(query.matches);
+    query.addEventListener('change', update);
+    return () => query.removeEventListener('change', update);
+  }, []);
+  useEffect(() => {
+    if (flat) setPhase((old) => (old === 'opening' ? 'open' : old));
+  }, [flat]);
+  // A new screen replaces the button that had the focus, so give it back to the screen.
+  useEffect(() => {
+    if (phase === 'open' && document.activeElement === document.body)
+      lcd.current?.focus({ preventScroll: true });
+  }, [phase, stack, shown]);
 
   useEffect(() => {
     if (!toast) return;
@@ -208,10 +236,15 @@ export function App() {
     log.current?.scrollTo({ top: log.current.scrollHeight });
   }, [shown, thread]);
 
-  const press = (key: string) => {
+  const press = (key: string, held = false) => {
     if (phase !== 'open') return;
-    if (typing.current?.(key)) return;
-    if (key === 'back') return back();
+    startSound();
+    if (typing.current?.(key)) {
+      // After typing, Enter should convert, not press whatever was used last.
+      if (key !== 'ok' && lcd.current?.contains(document.activeElement)) lcd.current.focus();
+      return;
+    }
+    if (key === 'back') return held ? undefined : back();
     if (key === 'home') return home();
     const items = [
       ...(lcd.current?.querySelectorAll<HTMLElement>('[data-nav]:not(:disabled)') ?? []),
@@ -228,17 +261,22 @@ export function App() {
   useEffect(() => {
     const down = (event: KeyboardEvent) => {
       if (event.ctrlKey || event.metaKey || event.altKey || phase !== 'open') return;
-      const letter = /^Key([A-Z])$/.exec(event.code)?.[1].toLowerCase();
+      // With a Japanese IME on, `key` is "Process", so fall back to the physical key.
+      const letter = /^[a-z]$/i.test(event.key)
+        ? event.key.toLowerCase()
+        : /^Key([A-Z])$/.exec(event.code)?.[1].toLowerCase();
       const map: Record<string, string> = {
         ArrowUp: 'up', ArrowDown: 'down', Escape: 'back', Backspace: 'back', '*': '*', '#': '#', '-': '-',
       }; // prettier-ignore
       const typed = typing.current && letter;
       const key = map[event.key] ?? (/^\d$/.test(event.key) ? event.key : typed || null);
-      if ((event.key === 'Enter' || event.key === ' ') && typing.current?.('ok'))
+      const target = event.target as HTMLElement;
+      const onButton = target.matches?.('button, [role="button"]');
+      if ((event.key === 'Enter' || event.key === ' ') && !onButton && typing.current?.('ok'))
         return event.preventDefault();
-      if (!key || (event.target as HTMLElement).matches?.('input')) return;
+      if (!key || target.matches?.('input')) return;
       event.preventDefault();
-      press(key);
+      press(key, event.repeat);
     };
     addEventListener('keydown', down);
     return () => removeEventListener('keydown', down);
@@ -257,6 +295,10 @@ export function App() {
     },
     onPointerUp: () => live.pressed.delete(id),
     onPointerCancel: () => live.pressed.delete(id),
+    // Assistive technology clicks without a pointer.
+    onClick: (event: MouseEvent) => {
+      if (event.detail === 0) press(id);
+    },
   });
 
   const openPhone = () => {
@@ -284,12 +326,7 @@ export function App() {
     <ReadingContext.Provider value={reading}>
       <main className={`${phase} ${flat ? 'flat' : ''}`}>
         {!flat && (
-          <Safe
-            onFail={() => {
-              setFlat(true);
-              setPhase((old) => (old === 'opening' ? 'open' : old));
-            }}
-          >
+          <Safe onFail={() => setBroken(true)}>
             <Suspense fallback={null}>
               <Phone3D strap={found.straps.length > 0} onOpen={() => setPhase('open')} />
             </Suspense>
@@ -300,6 +337,7 @@ export function App() {
             <div
               className={`lcd ${thread === 'unknown' ? 'haunted' : ''}`}
               data-part="lcd"
+              tabIndex={-1}
               ref={lcd}
             >
               <header>
@@ -356,7 +394,7 @@ export function App() {
                         <span className="nobody">送</span>
                         <span>
                           <b>送信済み</b>
-                          <small>灯さんが送ったメール</small>
+                          <small>この携帯から送ったメール</small>
                         </span>
                       </button>
                     </li>
@@ -386,7 +424,8 @@ export function App() {
                   <div
                     className="log"
                     ref={log}
-                    onClick={() => next && !next.me && setShown(shown + 1)}
+                    role="log"
+                    onClick={() => next && !next.me && arrive()}
                   >
                     {visible.map((message, index) =>
                       message.thread === thread ? (
@@ -426,6 +465,7 @@ export function App() {
                       gap={gaps[pending.gap]}
                       english={english}
                       bind={bind}
+                      onPhotos={() => go({ name: 'photos' })}
                       onHelp={() => act(() => game.help(pending.gap!))}
                       onSend={(word) =>
                         act(() => {
@@ -487,6 +527,7 @@ export function App() {
                   <Memos
                     unlocked={save.memo}
                     english={english}
+                    asked={game.pending('numajiri').code === 'memo'}
                     bind={bind}
                     onUnlock={(code) => {
                       let right = false;

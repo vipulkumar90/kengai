@@ -16,7 +16,7 @@
       "lines": [
         "工事のお知らせ",
         "旧携帯電話基地局の撤去工事",
-        "三月二十五日から四月三十日まで",
+        "四月一日から四月三十日まで",
         "ご迷惑をおかけします"
       ],
       "alt": "A bowing construction worker made of flat board, beside a white notice"
@@ -68,11 +68,8 @@
   "memos": [
     {
       "date": "3/2",
-      "text": [
-        "沼尻さんと約束。花火の次の日は、毎年いっしょに川のごみ拾い。",
-        "数字を忘れたら、沼尻さんに聞くこと。"
-      ],
-      "en": "A promise with Numajiri-san: every year, on the day after the fireworks, we pick up litter at the river together. If I forget the number, ask Numajiri-san."
+      "text": ["沼尻さんと約束。花火の次の日は、毎年いっしょに川のごみ拾い。"],
+      "en": "A promise with Numajiri-san: every year, on the day after the fireworks, we pick up litter at the river together."
     },
     {
       "date": "3/18",
@@ -97,6 +94,12 @@
     }
   ],
   "sent": [
+    {
+      "date": "3/28 20:15",
+      "to": "垢田くん",
+      "text": "今日もおふろがピカピカだね(^o^)",
+      "en": "The bath is sparkling again today (^o^)"
+    },
     {
       "date": "3/31 23:41",
       "to": "沼尻さん",
@@ -136,16 +139,37 @@
     }
   },
   "contacts": {
-    "numajiri": { "name": "沼尻さん", "photo": "numajiri" },
-    "akada": { "name": "垢田くん", "photo": "akada" },
-    "unknown": { "name": "差出人不明" }
+    "numajiri": {
+      "name": "沼尻さん",
+      "photo": "numajiri"
+    },
+    "akada": {
+      "name": "垢田くん",
+      "photo": "akada"
+    },
+    "unknown": {
+      "name": "差出人不明"
+    }
   },
   "straps": {
-    "cucumber": { "name": "きゅうりのストラップ", "en": "A cucumber strap, from Numajiri" }
+    "cucumber": {
+      "name": "きゅうりのストラップ",
+      "en": "A cucumber strap, from Numajiri"
+    }
   },
-  "tones": { "sento": { "name": "湯けむり", "en": "Yukemuri (Bath steam), from Akada" } },
+  "tones": {
+    "sento": {
+      "name": "湯けむり",
+      "en": "Yukemuri (Bath steam), from Akada"
+    }
+  },
   "opening": [
     "雨の夜。川沿いの道で、古い携帯電話を拾った。",
-    "電波は、七日前に止まったはずだった。"
-  ]
+    "電波は、七日前に止まったはずだった。",
+    "時計は、三月三十一日で止まっている。"
+  ],
+  "lock": {
+    "text": "数字を忘れたら、沼尻さんに聞くこと。",
+    "en": "If I forget the number, ask Numajiri-san."
+  }
 }

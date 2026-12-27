@@ -9,13 +9,17 @@ type Props = {
   english: boolean;
   /** Receives keypad and keyboard presses; returns true when it used one. */
   bind: (handler: KeyHandler | null) => void;
+  onPhotos: () => void;
   onHelp: () => void;
   onSend: (word: string) => void;
 };
 
+/** Typed kana survive a wrong pick or a look at the photos. */
+const drafts = new Map<string, string>();
+
 /** The heart of the game: type a reading, convert it, and recognise the right kanji. */
-export function Compose({ gap, english, bind, onHelp, onSend }: Props) {
-  const [kana, setKana] = useState('');
+export function Compose({ gap, english, bind, onPhotos, onHelp, onSend }: Props) {
+  const [kana, setKana] = useState(() => drafts.get(gap.text) ?? '');
   const [letters, setLetters] = useState('');
   const [found, setFound] = useState<string[] | null>(null);
   const [unknown, setUnknown] = useState(false);
@@ -35,6 +39,11 @@ export function Compose({ gap, english, bind, onHelp, onSend }: Props) {
     if (!list) sound.wrong();
   };
 
+  const send = (word: string) => {
+    onSend(word);
+    if (word in gap.ok) drafts.delete(gap.text);
+  };
+
   const press: KeyHandler = (key) => {
     if (key === 'back') {
       if (found) setFound(null);
@@ -51,7 +60,7 @@ export function Compose({ gap, english, bind, onHelp, onSend }: Props) {
     }
     if (found) {
       const pick = found[Number(key) - 1];
-      if (pick) onSend(pick);
+      if (pick) send(pick);
       return pick !== undefined;
     }
     setUnknown(false);
@@ -89,6 +98,7 @@ export function Compose({ gap, english, bind, onHelp, onSend }: Props) {
     return () => bind(null);
   });
   useEffect(() => first.current?.focus(), [found]);
+  useEffect(() => void drafts.set(gap.text, kana), [gap.text, kana]);
 
   return (
     <div className="compose">
@@ -110,7 +120,7 @@ export function Compose({ gap, english, bind, onHelp, onSend }: Props) {
               ref={index ? undefined : first}
               data-nav
               lang="ja"
-              onClick={() => onSend(word)}
+              onClick={() => send(word)}
             >
               <small>{index + 1}</small>
               {word}
@@ -132,6 +142,9 @@ export function Compose({ gap, english, bind, onHelp, onSend }: Props) {
           >
             {hint ? '読み方を見る' : 'ヒント'}
           </button>
+          <button data-nav onClick={onPhotos}>
+            写真
+          </button>
         </div>
       )}
       {unknown && <p className="tip">「{kana}」は変換できません。ほかの言葉をためしてください。</p>}
@@ -142,7 +155,11 @@ export function Compose({ gap, english, bind, onHelp, onSend }: Props) {
         </p>
       )}
       {!kana && !letters && !hint && (
-        <p className="tip">読み方をひらがなで打って、「変換」。＊で「゛゜小」。</p>
+        <p className="tip">
+          {english
+            ? 'Type the reading, then press 変換. # starts the next letter on the same key. * adds ゛, ゜ or makes it small. On a computer you can type romaji.'
+            : '読み方を打って「変換」。同じキーの字が続くときは＃。＊で「゛゜小」。パソコンはローマ字でもOK。'}
+        </p>
       )}
     </div>
   );

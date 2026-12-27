@@ -55,6 +55,11 @@ export const docs = {
   straps: docsJson.straps as Record<string, { name: string; en: string }>,
   tones: docsJson.tones as Record<string, { name: string; en: string }>,
 };
+const isMessage = (value: unknown) =>
+  typeof value === 'object' &&
+  value !== null &&
+  (value as Message).thread in docs.contacts &&
+  typeof (value as Message).text === 'string';
 export const memoCode = '0805';
 
 const itemTags = ['en', 'photo', 'dex', 'strap', 'tone', 'goal', 'end'] as const;
@@ -187,15 +192,17 @@ type Store = { getItem(key: string): string | null; setItem(key: string, value: 
 export const writeSave = (storage: Store, save: Save) =>
   storage.setItem(saveKey, JSON.stringify(save));
 
-/** A damaged or outdated save starts a new game instead of crashing. */
+/** A damaged or outdated save starts a new game instead of crashing. The old data is kept aside. */
 export function readGame(storage: Store): Game | null {
   const raw = storage.getItem(saveKey);
   if (!raw) return null;
   try {
     const save = JSON.parse(raw) as Save;
-    if (save.version !== 1 || !Array.isArray(save.log) || !save.log.length) return null;
-    return createGame({ ...save, read: save.read ?? {}, tries: save.tries ?? {} });
+    if (save.version === 1 && save.log.length && save.log.every(isMessage))
+      return createGame({ ...save, read: save.read ?? {}, tries: save.tries ?? {} });
   } catch {
-    return null;
+    // Handled below, like any other save that cannot be used.
   }
+  storage.setItem(`${saveKey}-broken`, raw);
+  return null;
 }

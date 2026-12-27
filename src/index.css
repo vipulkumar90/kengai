@@ -42,6 +42,14 @@ button:disabled {
   cursor: default;
   opacity: 0.45;
 }
+
+.lcd :focus-visible {
+  outline: 2px solid var(--ink) !important;
+  outline-offset: -2px !important;
+}
+.lcd:focus {
+  outline: 0;
+}
 :focus-visible {
   outline: 2px solid var(--lamp);
   outline-offset: 2px;
@@ -887,5 +895,27 @@ time {
   *::after {
     animation: none !important;
     transition: none !important;
+  }
+}
+
+.stuck {
+  background: var(--card);
+  border: 1px solid var(--teal);
+  padding: 6px 14px;
+}
+.compose .tools button {
+  padding: 4px 10px;
+}
+/* A phone on its side: the screen beside the keypad. */
+@media (max-height: 520px) and (orientation: landscape) {
+  .phone {
+    width: min(100%, 900px);
+    grid-template: minmax(0, 1fr) / 1.5fr 1fr;
+  }
+  .base {
+    align-content: center;
+  }
+  .start p {
+    display: none;
   }
 }

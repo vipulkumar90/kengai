@@ -64,7 +64,9 @@ export function fromRomaji(input: string, finish = false) {
     } else if (/^([^aiueon])\1/.test(rest)) {
       kana += 'っ';
       rest = rest.slice(1);
-    } else break;
+    } else if ([...romaji.keys()].some((key) => key.startsWith(rest))) break;
+    // Letters that can never become kana, such as l or q, are ignored.
+    else rest = rest.slice(1);
   }
   return { kana, rest };
 }

@@ -2,59 +2,127 @@
   "water": {
     "text": "お皿に、＿を入れてください。",
     "en": "Please put ＿ in the dish.",
-    "ok": { "水": "みず" },
+    "ok": {
+      "水": "みず",
+      "川の水": "かわのみず"
+    },
     "hint": "Kappa live in it. The dish must always be full of it.",
     "words": {
       "みず": ["氷", "水", "永", "木"],
       "こおり": ["氷"],
       "きゅうり": ["きゅうり"],
-      "さけ": ["酒"]
+      "さけ": ["酒"],
+      "かわのみず": ["川の水"],
+      "おちゃ": ["お茶"]
     }
   },
   "sign": {
-    "text": "向こう岸の人は、人間ではなく＿です。",
-    "en": "The one on the far bank isn't a person, but a ＿.",
-    "ok": { "看板": "かんばん" },
+    "text": "向こう岸に立っているのは、＿です。",
+    "en": "What is standing on the far bank is a ＿.",
+    "ok": {
+      "看板": "かんばん"
+    },
     "hint": "Open Akari's daytime photo of the same bank. It is a word for a board that tells people something.",
     "words": {
-      "かんばん": ["看版", "着板", "看板"],
+      "かんばん": ["看版", "看板", "着板"],
       "にんぎょう": ["人形"],
       "ゆうれい": ["幽霊"],
       "かかし": ["案山子"],
-      "いた": ["板"]
+      "いた": ["板"],
+      "さぎょういん": ["作業員"],
+      "ひょうしき": ["標識"],
+      "ろぼっと": ["ロボット"],
+      "ひと": ["人"]
     }
   },
   "work": {
     "text": "＿のお知らせです。",
     "en": "It's a notice about ＿.",
-    "ok": { "工事": "こうじ", "撤去": "てっきょ" },
+    "ok": {
+      "工事": "こうじ",
+      "撤去": "てっきょ",
+      "撤去工事": "てっきょこうじ"
+    },
     "hint": "Read the title on the white board in Akari's photo.",
-    "words": { "こうじ": ["公示", "工字", "工事"], "てっきょ": ["撤去"], "でんぱ": ["電波"] }
+    "words": {
+      "こうじ": ["工事", "公示", "工字"],
+      "てっきょ": ["撤去"],
+      "でんぱ": ["電波"],
+      "てっきょこうじ": ["撤去工事"]
+    }
   },
   "tales": {
     "text": "灯さんは、＿を百、集めようとしていました。",
     "en": "Akari was trying to collect a hundred ＿.",
-    "ok": { "話": "はなし" },
+    "ok": {
+      "話": "はなし"
+    },
     "hint": "Akari's second memo gives the number ninety-eight, and what she counted.",
-    "words": { "はなし": ["語", "詰", "話"], "はな": ["花"], "きゅうり": ["きゅうり"] }
+    "words": {
+      "はなし": ["話", "語", "詰"],
+      "はな": ["花"],
+      "きゅうり": ["きゅうり"],
+      "ものがたり": ["物語"],
+      "かいだん": ["階段", "怪談"],
+      "こわいはなし": ["怖い話"]
+    }
   },
   "bath": {
     "text": "当分の間、＿いたします、と書いてあります。",
     "en": "It says they will be ＿ for the time being.",
-    "ok": { "休業": "きゅうぎょう" },
+    "ok": {
+      "休業": "きゅうぎょう"
+    },
     "hint": "Look at the paper on the door. A person rests beside a tree.",
     "words": {
-      "きゅうぎょう": ["体業", "休業"],
+      "きゅうぎょう": ["休業", "体業", "休行"],
       "はいぎょう": ["廃業"],
       "えいぎょう": ["営業"],
-      "やすみ": ["休み"]
+      "やすみ": ["休み"],
+      "しゅうり": ["修理"],
+      "へいてん": ["閉店"]
     }
   },
   "reopen": {
     "text": "はい。＿は、四月十五日の予定です。",
     "en": "Yes. ＿ is planned for April 15th.",
-    "ok": { "再開": "さいかい" },
+    "ok": {
+      "再開": "さいかい"
+    },
     "hint": "The last line of the paper: to open again.",
-    "words": { "さいかい": ["再会", "再関", "再開"] }
+    "words": {
+      "さいかい": ["再会", "再開", "再関"],
+      "かいてん": ["開店"],
+      "えいぎょう": ["営業"]
+    }
+  },
+  "heart": {
+    "text": "板には、＿がありません。だから、返さなくてもいいんです。",
+    "en": "A board has no ＿. So you don't have to bow back.",
+    "ok": {
+      "心": "こころ",
+      "気持ち": "きもち",
+      "命": "いのち"
+    },
+    "hint": "What must a person put into a bow? Reread Numajiri's rule.",
+    "words": {
+      "こころ": ["必", "心"],
+      "きもち": ["気持ち"],
+      "いのち": ["命"]
+    }
+  },
+  "face": {
+    "text": "四月のメールには、いつもの＿がありません。",
+    "en": "The April mails don't have the usual ＿.",
+    "ok": {
+      "顔文字": "かおもじ"
+    },
+    "hint": "Open sent mail and compare how the March and April mails end. The word is \"face\" plus \"letters\".",
+    "words": {
+      "かおもじ": ["頭文字", "顔文字", "顔文学"],
+      "えもじ": ["絵文字"],
+      "かお": ["顔"],
+      "なまえ": ["名前"]
+    }
   }
 }

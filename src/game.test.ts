@@ -22,7 +22,7 @@ function play(game: Game, thread: Thread, pick: number, wrongFirst = false) {
       const answers = Object.keys(gap.ok);
       expect(game.submit(thread, answers[pick % answers.length])).toBe(true);
     } else if (next.replies.length) {
-      game.choose(thread, next.replies[pick % next.replies.length].index);
+      game.choose(thread, next.replies[(pick + turn) % next.replies.length].index);
     } else return next;
   }
   throw new Error(`${thread} never ends`);
@@ -72,8 +72,16 @@ describe('chapter 1', () => {
     expect(again.pending('akada')).toEqual(game.pending('akada'));
     play(again, 'akada', 0);
     expect(play(again, 'numajiri', 0).code).toBe('memo');
-    store.set('kengai-save', '{broken');
-    expect(readGame(storage)).toBeNull();
+    for (const bad of [
+      '{broken',
+      'null',
+      '{"version":1,"log":[null]}',
+      '{"version":1,"ink":"{}","log":[{"thread":"nobody","text":""}]}',
+    ]) {
+      store.set('kengai-save', bad);
+      expect(readGame(storage)).toBeNull();
+      expect(store.get('kengai-save-broken')).toBe(bad);
+    }
   });
 
   it('offers every right word among the candidates, typable on the keypad', () => {
@@ -102,6 +110,9 @@ describe('typing', () => {
   ])('%s', (input, kana) => {
     expect(fromRomaji(input, true)).toEqual({ kana, rest: '' });
   }); // prettier-ignore
+  it('ignores letters that are not romaji', () => {
+    expect(fromRomaji('lmiqzu', true)).toEqual({ kana: 'みず', rest: '' });
+  });
   it('keeps an unfinished syllable', () => {
     expect(fromRomaji('kan')).toEqual({ kana: 'か', rest: 'n' });
     expect(fromRomaji('kany')).toEqual({ kana: 'か', rest: 'ny' });

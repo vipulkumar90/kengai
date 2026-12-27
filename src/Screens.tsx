@@ -79,11 +79,14 @@ export function PhotoView({ id, english }: { id: string; english: boolean }) {
 export function Memos({
   unlocked,
   english,
+  asked,
   bind,
   onUnlock,
 }: {
   unlocked: boolean;
   english: boolean;
+  /** Numajiri has already said which day it is. */
+  asked: boolean;
   bind: (handler: KeyHandler | null) => void;
   onUnlock: (code: string) => boolean;
 }) {
@@ -112,6 +115,10 @@ export function Memos({
   if (!unlocked)
     return (
       <div className="lock">
+        <p className="stuck">
+          <Line text={docs.lock.text} />
+          {english && <span className="en">{docs.lock.en}</span>}
+        </p>
         <p>四つの数字を入れてください。</p>
         <p className="code" aria-live="polite" aria-label={`${code.length} / 4`}>
           {Array.from({ length: 4 }, (_, i) => (
@@ -119,7 +126,11 @@ export function Memos({
           ))}
         </p>
         <p className="tip">
-          {wrong ? 'ちがいます。もう一度、どうぞ。' : '下の数字キーを使います。'}
+          {!wrong
+            ? '下の数字キーを使います。'
+            : asked && code === '0804'
+              ? 'それは花火の日です。約束は、次の日。'
+              : 'ちがいます。もう一度、どうぞ。'}
         </p>
         {english && <p className="en">Enter the four digits with the number keys.</p>}
       </div>
@@ -134,7 +145,7 @@ export function Memos({
               <Line text={line} />
             </p>
           ))}
-          {english && memo.en && <p className="en">{memo.en}</p>}
+          {english && <p className="en">{memo.en || '(A clue. Read this one in Japanese.)'}</p>}
         </li>
       ))}
     </ul>
